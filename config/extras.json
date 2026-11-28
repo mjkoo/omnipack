@@ -301,6 +301,15 @@
     "additionalSettings": {}
   },
   {
+    "id": "io.github.iosue_iulianus.retrods",
+    "url": "https://github.com/iosue-iulianus/retro-ds",
+    "name": "RetroDS",
+    "author": "iosue-iulianus",
+    "categories": ["Emulator"],
+    "dualScreen": true,
+    "additionalSettings": {}
+  },
+  {
     "id": "com.ast.cubeevil4",
     "url": "https://github.com/Andiweli/CubeEvil4-Android",
     "name": "Resident Evil 4 Prototype (CubeEvil4)",

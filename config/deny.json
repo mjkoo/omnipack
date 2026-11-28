@@ -137,6 +137,11 @@
     "packs": ["single"]
   },
   {
+    "url": "https://github.com/iosue-iulianus/retro-ds",
+    "reason": "Exists for its second screens; on one display it is a bsnes and SwanStation shell, which the single-screen pack's RetroArch already covers.",
+    "packs": ["single"]
+  },
+  {
     "url": "https://github.com/SibiryakovSA/SephiriaCompanion",
     "reason": "A second-screen companion that does not run the game, so it has no use on one display.",
     "packs": ["single"]
