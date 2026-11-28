@@ -108,6 +108,10 @@
     "packs": ["single"]
   },
   {
+    "url": "https://buildbot.libretro.com/stable",
+    "reason": "Stable and nightly RetroArch AArch64 share one package id and cannot coexist, so the packs pick one channel and track nightly."
+  },
+  {
     "url": "https://github.com/Raekwon1603/RetroArch",
     "reason": "MetroidArch exists for its second-screen panel; on one screen it is a stripped RetroArch, which the single-screen pack already carries.",
     "packs": ["single"]
