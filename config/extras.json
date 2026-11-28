@@ -456,6 +456,22 @@
     }
   },
   {
+    "id": "com.retroarch",
+    "url": "https://buildbot.libretro.com/nightly/android/",
+    "name": "RetroArch (Nightly)",
+    "author": "buildbot.libretro.com",
+    "categories": ["Emulator"],
+    "overrideSource": "HTML",
+    "additionalSettings": {
+      "customLinkFilterRegex": "/nightly/android/[0-9]{4}-[0-9]{2}-[0-9]{2}-RetroArch[.]apk$",
+      "versionExtractionRegEx": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
+      "matchGroupToUse": "0",
+      "versionDetection": false,
+      "trackOnly": false,
+      "about": "Multi-system emulator (universal nightly builds; installs beside the stable AArch64 build)"
+    }
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
