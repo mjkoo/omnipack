@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://buildbot.libretro.com/stable",
-    "patch": {
-      "id": "com.retroarch.aarch64"
-    }
-  },
-  {
     "url": "https://github.com/999sian/melee-pc",
     "patch": {
       "name": "Melee PC",

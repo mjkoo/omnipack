@@ -456,19 +456,19 @@
     }
   },
   {
-    "id": "com.retroarch",
+    "id": "com.retroarch.aarch64",
     "url": "https://buildbot.libretro.com/nightly/android/",
-    "name": "RetroArch (Nightly)",
+    "name": "RetroArch (AArch64, Nightly)",
     "author": "buildbot.libretro.com",
     "categories": ["Emulator"],
     "overrideSource": "HTML",
     "additionalSettings": {
-      "customLinkFilterRegex": "/nightly/android/[0-9]{4}-[0-9]{2}-[0-9]{2}-RetroArch[.]apk$",
+      "customLinkFilterRegex": "/nightly/android/[0-9]{4}-[0-9]{2}-[0-9]{2}-RetroArch_aarch64[.]apk$",
       "versionExtractionRegEx": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
       "matchGroupToUse": "0",
       "versionDetection": false,
       "trackOnly": false,
-      "about": "Multi-system emulator (universal nightly builds; installs beside the stable AArch64 build)"
+      "about": "Multi-system emulator (nightly builds)"
     }
   },
   {

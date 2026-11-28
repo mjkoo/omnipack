@@ -141,7 +141,9 @@ the rendered id; selection, families and the build report's selections keep the
 catalog's id. A correction for a project the packs do not select is not
 configured: BBoi's Pokémon Red/Blue Recomp build lists
 `com.bryanthaboi.pokemonredblue` while its APK declares
-`com.theboisclub.pokemonred`, but the curated extra outranks it.
+`com.theboisclub.pokemonred`, but the curated extra outranks it. Neither is
+RetroArch's: the packs deny its stable buildbot entry and track a nightly
+extra that lists `com.retroarch.aarch64` itself.
 
 | App | Original catalog ID | Verified APK ID |
 | --- | --- | --- |
