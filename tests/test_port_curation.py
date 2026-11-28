@@ -326,13 +326,7 @@ def test_hollow_knight_codm_builds_reach_both_packs_with_their_curation(
         assert app.data["categories"] == ["PC Ports"]
         about = app.data["additionalSettings"]["about"]
         assert "user-supplied" in about
-        if app.data["id"] == "igawa6.dualsouls":
-            assert "second screen" in about
-        else:
-            assert "Android 13 only" in app.data["additionalSettings"]["about"]
-            assert (
-                "Android 15 is unsupported" in app.data["additionalSettings"]["about"]
-            )
+        assert "second screen" in about
     catalog = generate_catalog(
         render(result.apps[Variant.SINGLE]).encode(),
         render(result.apps[Variant.DUAL]).encode(),

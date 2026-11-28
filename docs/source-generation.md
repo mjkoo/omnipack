@@ -87,7 +87,10 @@ of listing order, as a canonical catalog:
   `https` URL wins over an `http` one, then the smallest in code point order),
   and the id is an Obtainium placeholder: the first
   twelve hex characters of the SHA-256 of the normalized URL. Obtainium
-  replaces it with the APK's package id on first install.
+  replaces it with the APK's package id on first install, and re-importing a
+  pack then adds the placeholder entry again beside the installed app, so every
+  installable entry the packs select gets its real package id from an overlay
+  `id` patch, read from the released APK's manifest.
 - `overrideSource` is GitHub for a github.com repository and GitLab for a
   gitlab.com project; any other URL leaves it unset, and Obtainium detects the
   source.

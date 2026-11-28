@@ -194,7 +194,7 @@
     "patch": {
       "name": "Hollow Knight: Silksong",
       "additionalSettings": {
-        "about": "Requires user-supplied Linux game files and compiles the port on-device. The upstream setup currently documents Android 13 only; Android 15 is unsupported. Uses the second screen for inventory and maps."
+        "about": "Requires user-supplied Linux game files and compiles the port on-device. Uses the second screen for inventory and maps."
       }
     }
   },
@@ -219,12 +219,14 @@
   {
     "url": "https://github.com/Maddex712/WiiDS",
     "patch": {
+      "id": "io.github.maddex712.wiids",
       "name": "WiiDS"
     }
   },
   {
     "url": "https://github.com/mabencs/Dragon-Age-Origins-Recomp-Android-Duo",
     "patch": {
+      "id": "prod.daorecompandroid.duo",
       "additionalSettings": {
         "includePrereleases": true
       }
@@ -353,6 +355,7 @@
   {
     "url": "https://github.com/StoneColdOS/pt-pc",
     "patch": {
+      "id": "com.ptport.app",
       "additionalSettings": {
         "includePrereleases": true
       }
@@ -441,6 +444,78 @@
     "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
     "patch": {
       "id": "org.wwhdrecomp.wwhd"
+    }
+  },
+  {
+    "url": "https://github.com/freefrank/LostOdysseyRecomp",
+    "patch": {
+      "id": "io.github.freefrank.lostodyssey"
+    }
+  },
+  {
+    "url": "https://github.com/HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-",
+    "patch": {
+      "id": "org.rerac.android.ui035test"
+    }
+  },
+  {
+    "url": "https://github.com/silentsudin/RoadTripAdventure-recomp",
+    "patch": {
+      "id": "io.github.silentsudin.roadtrip"
+    }
+  },
+  {
+    "url": "https://github.com/wyattabuntjer/AYN-Thor-WoW-Launcher",
+    "patch": {
+      "id": "app.aynthorwow"
+    }
+  },
+  {
+    "url": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android",
+    "patch": {
+      "id": "io.github.sirbilliams.fallout2ce.dualscreen.debug"
+    }
+  },
+  {
+    "url": "https://github.com/rsigristc/OpenFusion-Pocket",
+    "patch": {
+      "id": "com.openfusion.android"
+    }
+  },
+  {
+    "url": "https://github.com/harmssi/thor-d2",
+    "patch": {
+      "id": "de.harmssi.thord2"
+    }
+  },
+  {
+    "url": "https://christt105.itch.io/poketch",
+    "patch": {
+      "id": "com.christt105.Poketch"
+    }
+  },
+  {
+    "url": "https://github.com/harmssi/thor-halflife",
+    "patch": {
+      "id": "de.harmssi.thorhalflife"
+    }
+  },
+  {
+    "url": "https://github.com/BrianJr03/GrandTheftCompanion",
+    "patch": {
+      "id": "jr.brian.thorhud"
+    }
+  },
+  {
+    "url": "https://github.com/Gamersmood/SA-Companion",
+    "patch": {
+      "id": "app.sacompanion"
+    }
+  },
+  {
+    "url": "https://github.com/SibiryakovSA/SephiriaCompanion",
+    "patch": {
+      "id": "ru.sephiria.companion"
     }
   }
 ]

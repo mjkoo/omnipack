@@ -481,6 +481,14 @@
     }
   },
   {
+    "id": "com.community.am2r.patcher",
+    "url": "https://github.com/PatchDev-AM2ARM/AM2R-Autopatcher-Android",
+    "name": "AM2R-Autopatcher",
+    "author": "PatchDev-AM2ARM",
+    "categories": ["PC Ports"],
+    "additionalSettings": {}
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
