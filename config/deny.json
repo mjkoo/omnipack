@@ -190,5 +190,9 @@
     "url": "https://github.com/Skifchara/terraria-dualscreen-companion",
     "reason": "A second-screen companion that does not run the game, so it has no use on one display.",
     "packs": ["single"]
+  },
+  {
+    "url": "https://github.com/lidor30/pokedaisy",
+    "reason": "The project moved: releases are on pokedaisy.com, which extras lists until codm follows, and the code is on GitLab."
   }
 ]
