@@ -58,7 +58,7 @@
     "url": "https://github.com/HarbourMasters/Ghostship",
     "name": "Ghostship",
     "author": "HarbourMasters",
-    "categories": ["PC Ports"],
+    "categories": ["Decomps/Recomps"],
     "additionalSettings": {
       "includePrereleases": false,
       "fallbackToOlderReleases": true,
@@ -347,7 +347,7 @@
     "url": "https://github.com/codepdbh/nfsu2-recompiled",
     "name": "Need for Speed: Underground 2 (nfsu2-recompiled)",
     "author": "codepdbh",
-    "categories": ["Decomps/Recomps"],
+    "categories": ["PC Ports"],
     "additionalSettings": {}
   },
   {
@@ -355,7 +355,7 @@
     "url": "https://github.com/codepdbh/nfsu1-recompiled",
     "name": "Need for Speed: Underground (nfsu1-recompiled)",
     "author": "codepdbh",
-    "categories": ["Decomps/Recomps"],
+    "categories": ["PC Ports"],
     "additionalSettings": {}
   },
   {
@@ -381,7 +381,7 @@
     "url": "https://github.com/ZinexDa/sonic-r-android",
     "name": "Sonic R (sonic-r-android)",
     "author": "ZinexDa",
-    "categories": ["Decomps/Recomps"]
+    "categories": ["PC Ports"]
   },
   {
     "id": "jr.brian.commandpannel",
@@ -432,7 +432,7 @@
     "url": "https://github.com/VinTeRuS/spore-re",
     "name": "Spore (spore-re)",
     "author": "VinTeRuS",
-    "categories": ["Decomps/Recomps"],
+    "categories": ["PC Ports"],
     "additionalSettings": {
       "versionDetection": false
     }

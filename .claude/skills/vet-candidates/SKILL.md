@@ -146,7 +146,11 @@ tracking entry. Follow the existing entries:
 - **Names** follow the pack style: the game first, the project in parentheses
   when the project name differs (`Halo: Combat Evolved (OpenCE)`).
 - **Categories** use the approved taxonomy with upstream spellings: Emulator,
-  Decomps/Recomps, PC Ports, Frontend, Utilities, Streaming, Track Only.
+  Decomps/Recomps, PC Ports, PC Emulation, Frontend, Utilities, Streaming,
+  Track Only. Choose by what runs the game, as
+  [categories](../../../docs/composition.md#categories) defines each one;
+  ports split between Decomps/Recomps and PC Ports by the version they are
+  built from.
 - **Settings stay at Obtainium defaults** unless the release shape requires
   otherwise. Add a filter only when a release carries more than one APK, and
   make it exclude the unwanted asset rather than name the wanted one, so an

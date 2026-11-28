@@ -157,6 +157,31 @@ spell them so that imported categories merge with the ones users already have:
 Emulator, PC Emulation, Decomps/Recomps, PC Ports, Frontend, Utilities,
 Streaming and Track Only.
 
+A category says what runs the game on the device, not which game it is or
+whether the app adds a second screen:
+
+- **Emulator**: an emulator core runs the original binary, including a fork
+  built around one game.
+- **Decomps/Recomps**: native code rebuilt from a console or handheld version
+  of a game, by decompilation, static recompilation or reverse-engineered
+  reimplementation.
+- **PC Ports**: native code for a game whose port is built from its PC version:
+  source ports, engine reimplementations, wrappers, and decompilations or
+  recompilations of a PC executable.
+- **PC Emulation**: Windows binaries run through a compatibility layer such as
+  Wine or Box64.
+- **Frontend**: a launcher for many games or emulators.
+- **Utilities**: an app that ships no game runtime of its own, such as a
+  companion, a host for a separately installed game, or a system tool.
+- **Streaming**: a client for games running on another machine.
+- **Track Only**: every track-only entry, assigned by the build.
+
+Decomps/Recomps and PC Ports split on the version a port is built from, not on
+its technique: a recompiled PC executable is a PC port, and a decompiled
+console game is a decomp even when its repository calls itself a PC port. A
+game released on several platforms takes the version whose files the port
+requires.
+
 The policy's optional `categories` object maps a family name, an `app:<name>` or
 a normalized project URL, to one category from the set other than Track Only:
 
