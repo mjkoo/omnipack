@@ -16,6 +16,15 @@ normal RetroArch. With shared storage access both apps default to
 controller remaps. Give MetroidArch its own writable directories as described
 in [MetroidArch setup](metroidarch.md#separate-the-writable-directories).
 
+## RetroArch (Nightly)
+
+The pack ships both stable RetroArch (AArch64) and the universal nightly build,
+which has its own package id so the two install side by side. Obtainium shows
+the nightly's version as the build's date. With shared storage access both
+default to `/storage/emulated/0/RetroArch/`, so they share configuration,
+saves, states and remaps; point one at its own directories if you want the
+channels kept apart.
+
 ## Kanto Gear (mod updates)
 
 Track-only: Obtainium reports Kanto Gear's releases but cannot install the Lua
