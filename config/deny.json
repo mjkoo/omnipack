@@ -203,5 +203,9 @@
   {
     "url": "https://github.com/lidor30/pokedaisy",
     "reason": "The project moved: releases are on pokedaisy.com, which extras lists until codm follows, and the code is on GitLab."
+  },
+  {
+    "url": "https://github.com/am2r-android/AM2R-Autopatcher-Android",
+    "reason": "The repository moved to PatchDev-AM2ARM, which extras lists until codm follows."
   }
 ]
