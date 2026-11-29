@@ -207,5 +207,15 @@
   {
     "url": "https://github.com/am2r-android/AM2R-Autopatcher-Android",
     "reason": "The repository moved to PatchDev-AM2ARM, which extras lists until codm follows."
+  },
+  {
+    "url": "https://github.com/harmssi/thor-heroes3",
+    "reason": "Moves VCMI's adventure map panel and town and battle controls to the AYN Thor's second screen, leaving the top screen without them; the single-screen pack carries VCMI.",
+    "packs": ["single"]
+  },
+  {
+    "url": "https://github.com/harmssi/thor-kknd2",
+    "reason": "Its build menus, research and commands live only on the AYN Thor's second screen, and the top screen has no sidebar, so it is unusable on one display.",
+    "packs": ["single"]
   }
 ]

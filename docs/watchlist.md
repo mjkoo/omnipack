@@ -57,18 +57,16 @@ they are not re-proposed unless something material changes.
   successor, so a sweep keeps it while the original stays gone: search for a
   re-hosted repository or a maintained fork. Promote when one publishes Android
   APK releases and passes the usual checks.
+- **a3DO** - https://github.com/izzy2lost/a3DO.
+  An MIT 3DO emulator from izzy2lost, whose work is in the packs, with no
+  releases yet. Promote when a release carries an Android APK.
+- **DualPlay** - https://github.com/Darkaxt/DualPlay.
+  A dual-screen libretro frontend for the AYN Thor from Darkaxt, whose work is
+  in the packs, hosting DualDex in-process, with no releases yet. Promote when a
+  release carries an Android APK.
 
 ## Provenance or maturity
 
-- **Super Mario Galaxy (Nebula)** - https://github.com/keepvaibin/nebula.
-  A GPL Petari-based native port, playable to the end on Windows, with an
-  Android app in its source tree that keeps game data in app-private storage.
-  Its next version adds native-code mods, whose camera, microphone and network
-  access are granted per mod, and an install permission that serves a
-  self-updater checking its own release-key signature. The Android build has
-  separate stable and beta APK asset names. Releases carry only a Windows
-  installer so far. Promote when a release carries an Android APK and it passes
-  the usual checks.
 - **Pathfinder** - https://github.com/KaitonGxx/thor-pathfinder.
   An open-source AYN Thor utility in the spirit of Wayfinder, not a replacement
   for it: a smaller feature set, a short AI-written history, and accessibility
@@ -90,13 +88,16 @@ they are not re-proposed unless something material changes.
   versions forked jbcgames/sms-android), from a brand-new single-repository
   account with a burst of commits and releases. It requests all-files storage,
   and its install permission serves a self-updater that verifies its own
-  signature. Promote when it has a sustained history and outside use.
+  signature. A separate prerelease holds mod files and native mod plugins the
+  app fetches, kept only when they match digests pinned in the APK. Promote when
+  it has a sustained history and outside use.
 - **Lightning Returns: Final Fantasy XIII (ff13-lr-recomp)** - https://github.com/Lazaer-YZY/ff13-lr-recomp.
-  An Xbox 360 recomp published as snapshot commits from a brand-new pseudonymous
-  account, with little outside use. It requests all-files storage, downloads
-  GPU drivers without a digest check and is debug-signed. A catalog lists it,
-  so it is denied meanwhile. Promote, by removing the denial and categorizing
-  it, when it has a sustained history and outside use.
+  An Xbox 360 recomp from a brand-new pseudonymous account whose history is
+  release snapshot commits, with little outside use. Releases carry one APK
+  under a stable asset name. It requests all-files storage, downloads GPU
+  drivers without a digest check and is debug-signed. A catalog lists it, so it
+  is denied meanwhile. Promote, by removing the denial and categorizing it, when
+  it has a sustained history and outside use.
 - **Need for Speed: Underground 2 (NFSU2-Revived-Android)** - https://github.com/mininxd/NFSU2-Revived-Android.
   A continuation of codepdbh's Underground 2 port, which is in the packs, by
   another author. It signs its releases with a keystore whose password is
@@ -109,11 +110,6 @@ they are not re-proposed unless something material changes.
   has changed between releases.
   Promote when several releases have installed over one another with no further
   key change.
-- **Final Fantasy Tactics Advance Recomp** - https://github.com/james2doyle/ffta-recomp.
-  A gbarecomp-based recomp under a noncommercial license from an established
-  account, with one APK per release, but a short, heavily agent-driven history
-  and debug-signed APKs built locally.
-  Promote when releases have kept installing over one another for about a month.
 - **Retro Launcher** - https://github.com/RetroPortingToolKit/Retro-Launcher.
   An MIT frontend for static recomps with one APK per release, all-files storage
   and a self-updater limited to its own package. Its own documentation calls
@@ -124,24 +120,20 @@ they are not re-proposed unless something material changes.
   A GPL fork of gow3_pc (now SpartanPort) on FEXCore and the shadPS4 renderer
   with wide outside use. Its standalone APK releases changed package id and
   signing key repeatedly and have stopped; the port now ships as a package
-  imported into the author's nixport host app, whose alpha APK releases come
-  from a repository with no published source yet, under the package id
-  `ro.cobrabm.fexdroid`, whose origin is unclear, and request all-files storage
-  and package installation. Promote when a release carries a trackable Android
-  APK whose package id and signing key hold across several releases.
-- **Ninja Gaiden Black Recompiled** - https://github.com/gamboozino/ngbrecomp.
-  A GPL static recomp of the Xbox game with outside interest and a few outside
-  contributors, but a young, heavily AI-assisted history. Releases that are not
-  prereleases now carry the APK, but the README still calls Android
-  experimental and tested on a single phone. Promote when Android is no longer
-  described as experimental and releases keep installing over one another.
+  imported into the author's nixport host app
+  (https://github.com/zFitness/nixport). nixport's alpha APK releases come from
+  a repository whose main branch carries only documentation and says the source
+  is not public yet; it keeps the package id `ro.cobrabm.fexdroid`, inherited
+  from an earlier FEX launcher, and requests all-files storage and package
+  installation. Promote when nixport publishes its source and its releases have
+  kept installing over one another for a sustained period.
 - **Sin and Punishment (snprecomp)** - https://github.com/wootbeer/snprecomp.
-  A GPL N64Recomp port with one APK per release and a private signing key, from
-  a brand-new account with a rapid stream of almost entirely AI-written ports.
-  The same account's other Android ports (Descent-Android, Descent2-Android,
-  gsrandroid and its DOS ports) wait on the same terms.
-  Promote when the account has a sustained history and Android releases have
-  kept installing over one another for about a month.
+  A GPL N64Recomp port with one APK per release and a private signing key that
+  has held across its releases, from a young account with a rapid stream of
+  almost entirely AI-written recomps and ports. The same account's other Android
+  ports (Descent-Android, Descent2-Android, gsrandroid and its DOS ports,
+  warecomp) wait on the same terms. Promote when the account has a sustained
+  history beyond its initial burst.
 - **Pokemon Snap (Snap64Recomp)** - https://github.com/JackandBeans/Snap64Recomp.
   A GPL N64 recomp from a dedicated, heavily AI-assisted account, with one APK
   per release signed with a private key. It requests all-files storage, and its
@@ -149,22 +141,14 @@ they are not re-proposed unless something material changes.
   Promote when several releases have installed over one another and Android
   leaves beta.
 - **Dragon Ball Z: Budokai Tenkaichi 3 (Dragon Rage)** - https://github.com/dfdx047/Tenkaichi3DecompAndroid.
-  An Android fork of the Tenkaichi3Decomp PC port with outside interest and one
-  APK per release beside a nightly prerelease stream. Releases are signed with a
-  test keystore whose password is committed to the public repository, and its
-  install permission serves a self-updater that installs from its own releases
-  without a digest check. Promote when the history is sustained and releases
-  keep installing over one another.
-- **Midnight Club: Los Angeles (mcla-recomp-rv)** - https://github.com/gabrielbskk/mcla-recomp-rv.
-  A GPL Android port built on holdmysocks/mcla-recomp, moved to a new
-  repository after the earlier one was deleted, with a short, single-author
-  history; its source now lives in a separate repository,
-  https://github.com/gabrielbskk/mcla-recomp-source. Its regular release is
-  signed with a debug certificate, experimental, diagnostic and device-specific
-  builds share the repository, development was announced as paused and then
-  resumed, and it supports Snapdragon and Adreno only, tested mainly on one
-  phone. Promote when it has a sustained history with versioned
-  releases signed with a release key.
+  An Android fork of the Tenkaichi3Decomp PC port with outside interest, a
+  sustained history and one APK per release beside a nightly prerelease stream;
+  releases have kept installing over one another. Its test signing keystore and
+  password were committed to the public repository, so anyone can sign an APK
+  that installs over it, and the keystore has since been removed, which suggests
+  a key change. Its install permission serves a self-updater that installs from
+  its own releases without a digest check. Promote when releases are signed with
+  a private key and keep installing over one another.
 - **Elder Scrolls 3 Morrowind (OpenMW-DS Duo Lite)** - https://github.com/SergeShack/OpenMW-DS.
   A GPL fork of Josh-Daniels/OpenMW-DS, the dual-screen OpenMW build already in
   the packs, tuned for the Retroid Pocket Duo Lite (a 30 fps cap, tuned view
@@ -195,10 +179,11 @@ they are not re-proposed unless something material changes.
   Kingdom fork of it) waits on the same terms.
   Promote when a release that is not a prerelease carries the APK.
 - **Super Mario All-Stars (SuperMarioAllStars)** - https://github.com/Darhkfox/SuperMarioAllStars.
-  An MIT native port that runs from the user's own SNES ROM, with an Android
-  APK beside PC builds in each release, signed with a debug certificate, from a
-  small account in a single burst of commits. Promote when it has a sustained
-  history.
+  An MIT single-game SNES emulator that runs the user's own ROM with widescreen
+  and co-op additions, from an author with a steady series of similar ports,
+  with one APK per release signed with a debug certificate that has held across
+  releases. The repository itself saw a single burst of commits and releases.
+  Promote when the project itself shows sustained development.
 - **Banjo-Tooie (Tooie Recompiled)** - https://github.com/Frostie77/Tooie-Recompiled.
   An N64Recomp and RT64 port, well documented with device reports and only the
   internet permission, but from a brand-new account in a single burst of
@@ -206,9 +191,9 @@ they are not re-proposed unless something material changes.
   Promote when it has a sustained history and outside use.
 - **Fable II (FableDroid)** - https://github.com/hardsilinder/FableDroid.
   An MIT Android port of the Fable-2-Recomp Xbox 360 recomp that keeps upstream
-  history and requests only internet and vibrate, with one APK per release;
-  every release is a beta. Promote when releases carrying the APK have a
-  sustained history.
+  history and requests only internet and vibrate, with one APK per release under
+  a stable signing key; it left beta only recently. Promote when releases
+  carrying the APK have a sustained history.
 - **Raitchi** - https://github.com/igawa6/Raitchi.
   An experimental runtime that runs Switch games natively with an Eden-derived
   frontend, with one APK per release beside source and documentation files,
@@ -233,16 +218,18 @@ they are not re-proposed unless something material changes.
   categorizing it, when it has a sustained history and the updater verifies
   what it installs.
 - **Star Wars: Rogue Squadron (Rogue Squadron 64 Recompiled)** - https://github.com/MikeSemicolonD/RogueSquadron64Recomp.
-  A GPL N64Recomp port with a long single-author, heavily AI-assisted history,
-  an Android build in its source tree that requests only internet and vibrate,
-  and release builds signed with a debug key. It publishes no releases.
-  Promote when a release carries an Android APK signed with a private key.
+  A GPL N64Recomp port with a long single-author, heavily AI-assisted history
+  and an Android build that requests only internet, vibrate and Wi-Fi Direct
+  permissions. Its releases carry one Android APK beside desktop builds, signed
+  with the debug key of the author's build machine. Promote when releases are
+  signed with a private release key.
 - **Delphis** - https://github.com/HiramRG/Delphis.
   An AYN Thor companion that sets Dolphin controls per game and shows a button
   guide on the bottom screen, from a brand-new, entirely AI-written repository
   with no stated license. It publishes rolling `latest` and `beta` releases,
   each carrying one APK with a checksum file, and it requests an accessibility
-  service plus self-update permissions. Promote when it states a license,
+  service plus self-update permissions. Its original signing key was once
+  public; releases now rotate to a new key. Promote when it states a license,
   publishes versioned releases and has a sustained history.
 - **Boxshelf** - https://github.com/sassiestrhihno/boxshelf-beta.
   A GPL 3D box-art frontend for emulators and PC ports, with source published
@@ -254,10 +241,11 @@ they are not re-proposed unless something material changes.
 - **Doubutsu no Mori e+ (afe-port)** - https://github.com/cailet0422/afe-port.
   A native port of the Japanese GameCube release on the author's afe-decomp and
   ACGC-PC-Port, run from the user's own disc image, with one APK per release
-  beside desktop builds. It has a young, heavily AI-written history with little
-  outside use, no top-level license, and an Android build its README describes
-  as tested only on an emulator. Promote when Android is tested on real
-  devices, a license is stated and the history is sustained.
+  beside desktop builds and a self-updater for its own releases; the port is MIT
+  and the decompilation CC0. It has a young, heavily AI-written history with
+  little outside use, and an Android build its README describes as tested only
+  on an emulator. Promote when Android is tested on real devices and the history
+  is sustained.
 - **Command & Conquer: Generals and Zero Hour (GeneralsZH-Android-Port)** - https://github.com/MYSOREZ/GeneralsZH-Android-Port.
   A GPL Android port built on EA's source release and the community engine
   projects, with one APK per release, wide outside use and an almost entirely
@@ -281,13 +269,13 @@ they are not re-proposed unless something material changes.
   the package id holds across several releases, releases are built from the
   published source, and the ownership is settled.
 - **Resident Evil 4 Wii (RE4Wii-Android)** - https://github.com/PotatoRecomp/RE4Wii-Android.
-  A GPL static recomp on WiiCompiled, run from the user's own disc, with one
-  APK per release, from a brand-new organization with an entirely AI-written
+  A GPL static recomp on WiiCompiled, run from the user's own disc, with one APK
+  per release, from a brand-new organization with an entirely AI-written
   history. Release builds are signed with a debug key, it requests all-files
-  storage, and its install permission serves a self-updater that checks
-  GitHub's asset digest. The same organization's DefJam-FFNY-Android waits on
-  the same terms. Promote when the history is sustained and releases keep
-  installing over one another.
+  storage, and its install permission serves a self-updater that checks GitHub's
+  asset digest. The same organization's DefJam-FFNY-Android and B2HWii-Android
+  wait on the same terms. Promote when the history is sustained and releases
+  keep installing over one another.
 - **Metroid: Samus Returns (msr2ds)** - https://github.com/gminustwo/msr2ds.
   A GPL native port recompiled from the user's own 3DS dump, with one APK per
   release beside desktop builds and only the vibrate permission, from a very
@@ -304,6 +292,43 @@ they are not re-proposed unless something material changes.
   held across releases. Its install permission serves a self-updater that
   checks GitHub's asset digest, the package name and the installed signer.
   Promote when it has a sustained release history.
+- **Dragon Ball Z: Budokai 3 HD and Budokai HD (Dragon Fury)** - https://github.com/dfdx047/DBZ3-Android.
+  A port on a ReXGlue PC recomp from the author of Dragon Rage, with one APK per
+  release, game code unlocked by the user's own copy and an AI-assisted history.
+  It states no license, signs releases with a debug key, and its install
+  permission serves a self-updater that installs from its own releases without a
+  digest check. Promote when releases are signed with a private key, a license
+  is stated and releases keep installing over one another.
+- **Naruto Shippuden: Ultimate Ninja 5 (Hidden Leaf)** - https://github.com/dfdx047/HiddenLeaf.
+  A PS2 static recomp from the author of Dragon Rage with one APK per release
+  and no stated license. Releases are signed with a test keystore whose password
+  is committed to the public repository, and its install permission serves a
+  self-updater. Promote when releases are signed with the private release key
+  its build already supports and the history is sustained.
+- **Shadow of the Colossus (Colossus Recomp)** - https://github.com/GhostScitSMT/Shadow-of-the-Colossus-Android-Port.
+  A closed-source port crediting the Celosia port and PS2Recomp, from a
+  brand-new account, tested mainly on the AYN Thor. Releases carry one large APK
+  bundling a texture pack, the current one called a preview, and asset names
+  have changed between releases. Promote when source is published or the account
+  has a sustained history, and the asset name and package id hold.
+- **Duo Launcher** - https://github.com/GenKnot/DuoLauncher.
+  An MIT dual-screen 3DS-style launcher for the Retroid Pocket Duo from a new
+  Android author, with one APK per release signed with a locally generated key.
+  It requests all-files storage, usage access and the microphone, and runs a LAN
+  web server for file and API-key transfer. Promote when it has a sustained
+  release history and outside use; it would also need a single-scoped denial.
+- **Pokemon Platinum (pokeplatinum-thor)** - https://github.com/SilasMayes/pokeplatinum-thor.
+  A fork of the pokeplatinum decomp with a lower-screen companion, from a
+  brand-new account. Releases are signed with a keystore committed with its
+  password, and the repository mixes numbered Android builds, a rolling
+  prerelease and PC builds. Promote when releases are signed with a private key
+  and the history is sustained.
+- **ShulkDS** - https://github.com/NaiSenshin/ShulkDS.
+  An LGPL dual-screen Minecraft Java client on Horizon and Starling with one APK
+  per release, from a young project. It signs in to a Microsoft account and
+  requests all-files storage, the microphone and package installation, for a
+  self-updater that checks the release's checksum file. Promote when it has a
+  sustained history and outside use.
 
 ## Declined
 
@@ -347,3 +372,6 @@ they are not re-proposed unless something material changes.
 - **Final Fantasy IX deck (Thor FF IX)** - https://github.com/harmssi/thor-ffix.
   Needs a patched game DLL shipped in each release and installed by script,
   beyond an APK.
+- **Diablo III (Thor Edition for D3)** - https://github.com/harmssi/thor-d3.
+  A one-off fork of Diablo III Mobile, which is in the packs, that reuses its
+  package id.

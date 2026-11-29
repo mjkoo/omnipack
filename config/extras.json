@@ -489,6 +489,80 @@
     "additionalSettings": {}
   },
   {
+    "id": "dev.nebula.galaxy",
+    "url": "https://github.com/keepvaibin/nebula",
+    "name": "Super Mario Galaxy (Nebula)",
+    "author": "keepvaibin",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "org.gbarecomp.fftarecomp",
+    "url": "https://github.com/james2doyle/ffta-recomp",
+    "name": "Final Fantasy Tactics Advance (FFTARecomp)",
+    "author": "james2doyle",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "io.github.gamboozino.ngbrecomp",
+    "url": "https://github.com/gamboozino/ngbrecomp",
+    "name": "Ninja Gaiden Black Recompiled",
+    "author": "gamboozino",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "com.codepdbh.cbfdrecomp",
+    "url": "https://github.com/codepdbh/CBFD-Recompiled-Android-Evolved",
+    "name": "Conker's Bad Fur Day (CBFD-Recompiled-Android-Evolved)",
+    "author": "codepdbh",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "apkFilterRegEx": "^(?!.*-armeabi-v7a[.]apk$).*[.]apk$"
+    }
+  },
+  {
+    "id": "com.codepdbh.hotd2evolved",
+    "url": "https://github.com/codepdbh/hotd2re-android-evolved",
+    "name": "The House of the Dead 2 (HOTD2RE Android Evolved)",
+    "author": "codepdbh",
+    "categories": ["PC Ports"]
+  },
+  {
+    "id": "org.diablo3.port",
+    "url": "https://github.com/Desm0nt/diablo3-port",
+    "name": "Diablo III (Diablo III Mobile)",
+    "author": "Desm0nt",
+    "categories": ["Emulator"],
+    "additionalSettings": {
+      "apkFilterRegEx": "^(?!.*-android10[.]apk$).*[.]apk$"
+    }
+  },
+  {
+    "id": "org.doom.port",
+    "url": "https://github.com/Desm0nt/doom-port",
+    "name": "DOOM 2016 (DOOM Mobile)",
+    "author": "Desm0nt",
+    "categories": ["Emulator"],
+    "additionalSettings": {
+      "apkFilterRegEx": "^(?!.*-android10[.]apk$).*[.]apk$"
+    }
+  },
+  {
+    "id": "de.harmssi.thorheroes",
+    "url": "https://github.com/harmssi/thor-heroes3",
+    "name": "Heroes of Might and Magic III (Thor Heroes3)",
+    "author": "harmssi",
+    "categories": ["PC Ports"],
+    "dualScreen": true
+  },
+  {
+    "id": "de.harmssi.thorkknd2",
+    "url": "https://github.com/harmssi/thor-kknd2",
+    "name": "Krush Kill 'N Destroy 2 (KKND2 Thor)",
+    "author": "harmssi",
+    "categories": ["PC Ports"],
+    "dualScreen": true
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
