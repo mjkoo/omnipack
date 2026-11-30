@@ -288,13 +288,6 @@ they are not re-proposed unless something material changes.
   GitHub's asset digest. The same organization's DefJam-FFNY-Android waits on
   the same terms. Promote when the history is sustained and releases keep
   installing over one another.
-- **Metroid: Samus Returns (msr2ds)** - https://github.com/gminustwo/msr2ds.
-  A GPL native port recompiled from the user's own 3DS dump, with one APK per
-  release beside desktop builds and only the vibrate permission, from a very
-  new, heavily AI-assisted account with a few outside contributors. Its README
-  says the developers have no Android device to test on, and the Android game
-  code is built on a PC first. Promote when Android is tested and the history
-  is sustained.
 - **hakuX-Advanced** - https://github.com/Jdewitz/hakuX-Advanced.
   An unofficial fork of hakuX, which is in both packs, adding shaders, themes,
   mods and trainers, from a young single-author repository that is largely
