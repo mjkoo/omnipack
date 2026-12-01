@@ -521,8 +521,7 @@
   {
     "url": "https://github.com/kirby-letsgo/oracles-decomp",
     "patch": {
-      "id": "org.oracles",
-      "name": "The Legend of Zelda: Oracle of Ages and Seasons (Oracles-Decomp)"
+      "id": "org.oracles"
     }
   },
   {
@@ -535,23 +534,30 @@
   {
     "url": "https://github.com/lucdubois/KnightOfLodisRecomp",
     "patch": {
-      "id": "com.totkol.game",
-      "name": "Tactics Ogre: The Knight of Lodis (KnightOfLodisRecomp)"
+      "id": "com.totkol.game"
+    }
+  },
+  {
+    "url": "https://github.com/Oxide-Shift/FightNight3OGX",
+    "patch": {
+      "id": "org.oxideshift.corner"
     }
   },
   {
     "url": "https://github.com/mrmushrooms11/FTLDS",
     "patch": {
-      "id": "com.pocketwormhole.thordeck13",
-      "name": "FTL: Faster Than Light (FTLDS)"
+      "id": "com.pocketwormhole.thordeck13"
     }
   },
   {
-    "url": "https://gitlab.com/pokedaisy/pokedaisy",
+    "url": "https://github.com/HighDrexler/RACiT",
     "patch": {
-      "id": "com.pokedaisy.app",
+      "id": "com.racit.android.independent",
       "additionalSettings": {
-        "apkFilterRegEx": "^(?!.*-(?:alpha|beta|rc)[.0-9]*[.]apk$).*[.]apk$"
+        "apkFilterRegEx": "^RACiT_Android_.*[.]zip$",
+        "includeZips": true,
+        "fallbackToOlderReleases": false,
+        "versionDetection": false
       }
     }
   }

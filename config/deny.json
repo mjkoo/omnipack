@@ -201,8 +201,8 @@
     "packs": ["single"]
   },
   {
-    "url": "https://github.com/elliott-groves/peanuts-native",
-    "reason": "A one-off fork of Peanuts Native with no outside use; the packs carry the upstream igawa6/peanuts-native."
+    "url": "https://gitlab.com/pokedaisy/pokedaisy",
+    "reason": "Extras tracks PokeDaisy through pokedaisy.com, the feed the project's own Obtainium link uses, which offers stable releases only; the GitLab releases also carry betas that default settings would install."
   },
   {
     "url": "https://github.com/am2r-android/AM2R-Autopatcher-Android",
@@ -219,19 +219,15 @@
     "packs": ["single"]
   },
   {
-    "url": "https://github.com/HighDrexler/RACiT",
-    "reason": "Ships its Android build only as an APK inside a zip or 7z archive whose name changes between releases, and the app's Android layer, which requests all-files storage and package installation, is not published; revisit once releases carry a bare APK and the layer is public."
+    "url": "https://github.com/bhuiyah/ff8-recomp-android",
+    "reason": "A days-old project sharing FF7Recomp's unencrypted Steam token storage, undigested self-updater and third-party APK installer, plus all-files storage; revisit once it has a sustained history."
   },
   {
     "url": "https://github.com/NaiSenshin/ShulkDS",
-    "reason": "A young fork from an author with little track record that holds Microsoft account tokens, requests all-files storage and installs packages; revisit once it has a sustained history and outside use."
+    "reason": "A days-old project from a small account that combines Microsoft account sign-in, all-files storage, the microphone and package installation; revisit once it has a sustained history and outside use."
   },
   {
-    "url": "https://github.com/Oxide-Shift/FightNight3OGX",
-    "reason": "A week-old single-repository account with an unlicensed burst of commits and little outside use, which self-installs updates and sends telemetry to a bare-IP server; revisit once it has a sustained history."
-  },
-  {
-    "url": "https://github.com/bhuiyah/ff8-recomp-android",
-    "reason": "A days-old project sharing FF7Recomp's unencrypted Steam token storage, undigested self-updater and third-party APK installer, plus all-files storage; revisit once it has a sustained history."
+    "url": "https://github.com/elliott-groves/peanuts-native",
+    "reason": "A one-person fork of Peanuts Native, which both packs carry, whose releases are all prerelease test builds for a third-party online service."
   }
 ]

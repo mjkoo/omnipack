@@ -189,11 +189,18 @@ they are not re-proposed unless something material changes.
   installer for a third-party guide app, and it requests all-files storage. A
   catalog lists it, so it is denied meanwhile. Promote, by removing the denial
   and categorizing it, when it has a sustained history and outside use.
-- **Final Fantasy VIII and IX (FF8Recomp, FF9Recomp)** - https://github.com/bhuiyah/ff8-recomp-android, https://github.com/bhuiyah/ff9-recomp-android.
-  GPL ports from the FF7Recomp author with the same code: they store a Steam
-  refresh token unencrypted, their self-updaters have no digest check and also
-  install a third-party app, and they request all-files storage. A catalog
-  lists them, so they are denied meanwhile. Promote, by removing the denial and
+- **Final Fantasy IX (FF9Recomp)** - https://github.com/bhuiyah/ff9-recomp-android.
+  A GPL port from the FF7Recomp author with the same code: it stores a Steam
+  refresh token unencrypted, its self-updater has no digest check and also
+  installs a third-party app, and it requests all-files storage. A catalog
+  lists it, so it is denied meanwhile. Promote, by removing the denial and
+  categorizing it, when it has a sustained history and the updater verifies
+  what it installs.
+- **Final Fantasy VIII (FF8Recomp)** - https://github.com/bhuiyah/ff8-recomp-android.
+  A GPL port from the FF7Recomp author with the same code: it stores a Steam
+  refresh token unencrypted, its self-updater has no digest check and also
+  installs a third-party app, and it requests all-files storage. A catalog
+  lists it, so it is denied meanwhile. Promote, by removing the denial and
   categorizing it, when it has a sustained history and the updater verifies
   what it installs.
 - **Delphis** - https://github.com/HiramRG/Delphis.
@@ -293,20 +300,6 @@ they are not re-proposed unless something material changes.
   self-updater that checks the release's checksum file. A catalog lists it, so
   it is denied meanwhile. Promote, by removing the denial and categorizing it,
   when it has a sustained history and outside use.
-- **Ratchet & Clank Future: A Crack in Time (RACiT)** - https://github.com/HighDrexler/RACiT.
-  An MIT PS3 static recomp with real community use, whose Android build ships
-  only as an APK inside a zip or 7z archive beside desktop builds, and whose
-  Android app layer, which requests all-files storage and package
-  installation, is not published. A catalog lists it, so it is denied
-  meanwhile. Promote, by removing the denial and categorizing it, when releases
-  carry a bare APK and the Android layer is public.
-- **Fight Night Round 3 (FightNight3OGX)** - https://github.com/Oxide-Shift/FightNight3OGX.
-  An original Xbox recomp built on the device from the user's own disc, with
-  one APK per release, from a brand-new single-repository account with no
-  license. Its self-updater checks GitHub's asset digest, and it sends an
-  opt-out heartbeat and crash reports to a bare-IP server. A catalog lists it,
-  so it is denied meanwhile. Promote, by removing the denial and categorizing
-  it, when it has a sustained history and outside use.
 
 ## Declined
 
@@ -353,3 +346,6 @@ they are not re-proposed unless something material changes.
 - **Diablo III (Thor Edition for D3)** - https://github.com/harmssi/thor-d3.
   A one-off fork of Diablo III Mobile, which is in the packs, that reuses its
   package id.
+- **Super Smash Bros. Ultimate DS (peanuts-native fork)** - https://github.com/elliott-groves/peanuts-native.
+  A one-person fork of Peanuts Native, which the packs carry, whose releases are
+  prerelease test builds for a third-party online service. Denied.
