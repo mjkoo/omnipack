@@ -563,6 +563,15 @@
     "dualScreen": true
   },
   {
+    "id": "io.github.gminustwo.msrnative",
+    "url": "https://github.com/gminustwo/msr2ds",
+    "name": "Metroid: Samus Returns (msr2ds)",
+    "author": "gminustwo",
+    "categories": ["Decomps/Recomps"],
+    "dualScreen": true,
+    "additionalSettings": {}
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
