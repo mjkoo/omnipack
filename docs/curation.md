@@ -146,6 +146,13 @@ an upstream rename surfaces as a missing-asset error rather than a fallback, and
 `versionDetection: false`, because its `build-N` tags do not match the APK's
 version name.
 
+Ratchet & Clank: A Crack in Time (RACiT) ships its APK inside
+`RACiT_Android_<version>.zip`, beside desktop launcher zips, so its overlay
+record sets `includeZips` and names that zip, as Halo does. It sets
+`fallbackToOlderReleases: false`, because older releases ship the Android build
+as a 7z or not at all, and `versionDetection: false`, because the APK's version
+name does not follow the release tags.
+
 Candidates that do not yet meet the bar for addition are recorded in the
 [watchlist](watchlist.md) with what would promote them.
 
