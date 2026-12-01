@@ -223,10 +223,6 @@
     "reason": "A days-old project sharing FF7Recomp's unencrypted Steam token storage, undigested self-updater and third-party APK installer, plus all-files storage; revisit once it has a sustained history."
   },
   {
-    "url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp",
-    "reason": "A pseudonymous account publishing snapshot commits, like its denied FF13-LR recomp, with all-files storage, GPU driver downloads without a digest check and debug signing; revisit once it has a sustained history."
-  },
-  {
     "url": "https://github.com/NaiSenshin/ShulkDS",
     "reason": "A days-old project from a small account that combines Microsoft account sign-in, all-files storage, the microphone and package installation; revisit once it has a sustained history and outside use."
   },

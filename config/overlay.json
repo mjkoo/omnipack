@@ -525,6 +525,13 @@
     }
   },
   {
+    "url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp",
+    "patch": {
+      "id": "com.ds2recomp.android",
+      "name": "Dark Souls II: Scholar of the First Sin (ds2-sotfs-recomp)"
+    }
+  },
+  {
     "url": "https://github.com/lucdubois/KnightOfLodisRecomp",
     "patch": {
       "id": "com.totkol.game"
