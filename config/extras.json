@@ -572,6 +572,46 @@
     "additionalSettings": {}
   },
   {
+    "id": "com.dfdx047.dragonrage",
+    "url": "https://github.com/dfdx047/Tenkaichi3DecompAndroid",
+    "name": "Dragon Ball Z: Budokai Tenkaichi 3 (Dragon Rage)",
+    "author": "dfdx047",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {}
+  },
+  {
+    "id": "com.rs64recomp.app",
+    "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp",
+    "name": "Star Wars: Rogue Squadron (Rogue Squadron 64 Recompiled)",
+    "author": "MikeSemicolonD",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {}
+  },
+  {
+    "id": "io.github.wootbeer.snprecomp",
+    "url": "https://github.com/wootbeer/snprecomp",
+    "name": "Sin and Punishment (snprecomp)",
+    "author": "wootbeer",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {}
+  },
+  {
+    "id": "com.darhkfox.allstars",
+    "url": "https://github.com/Darhkfox/SuperMarioAllStars",
+    "name": "Super Mario All-Stars (SuperMarioAllStars)",
+    "author": "Darhkfox",
+    "categories": ["Emulator"],
+    "additionalSettings": {}
+  },
+  {
+    "id": "org.fable2.recomp",
+    "url": "https://github.com/hardsilinder/FableDroid",
+    "name": "Fable II (FableDroid)",
+    "author": "hardsilinder",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {}
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",

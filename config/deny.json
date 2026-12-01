@@ -223,10 +223,6 @@
     "reason": "Ships its Android build only as an APK inside a zip or 7z archive whose name changes between releases, and the app's Android layer, which requests all-files storage and package installation, is not published; revisit once releases carry a bare APK and the layer is public."
   },
   {
-    "url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp",
-    "reason": "From ff13-lr-recomp's brand-new pseudonymous account, publishing release snapshot commits and requesting all-files storage; revisit once it has a sustained history."
-  },
-  {
     "url": "https://github.com/NaiSenshin/ShulkDS",
     "reason": "A young fork from an author with little track record that holds Microsoft account tokens, requests all-files storage and installs packages; revisit once it has a sustained history and outside use."
   },
