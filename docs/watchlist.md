@@ -64,6 +64,12 @@ they are not re-proposed unless something material changes.
   A dual-screen libretro frontend for the AYN Thor from Darkaxt, whose work is
   in the packs, hosting DualDex in-process, with no releases yet. Promote when a
   release carries an Android APK.
+- **Ratchet & Clank: A Crack in Time (RACiT)** - https://github.com/HighDrexler/RACiT.
+  An MIT ps3recomp static recomp from HighDrexler, whose ReRAC-DS is in the
+  packs. Its releases ship the Android APK only inside zip or 7z archives, and
+  the Android app layer is not in the repository. A catalog lists it, so it is
+  denied meanwhile. Promote, by removing the denial and categorizing it, when a
+  release carries a bare APK.
 
 ## Provenance or maturity
 
@@ -98,6 +104,12 @@ they are not re-proposed unless something material changes.
   drivers without a digest check and is debug-signed. A catalog lists it, so it
   is denied meanwhile. Promote, by removing the denial and categorizing it, when
   it has a sustained history and outside use.
+- **Dark Souls II: Scholar of the First Sin (ds2-sotfs-recomp)** - https://github.com/Lazaer-YZY/ds2-sotfs-recomp.
+  A GPL Xbox 360 recomp on the ReXGlue SDK from the ff13-lr-recomp account,
+  whose history is the same release snapshot commits. It requests all-files
+  storage, downloads GPU drivers without a digest check and is debug-signed.
+  A catalog lists it, so it is denied meanwhile. Promote, by removing the denial and categorizing
+  it, when it has a sustained history.
 - **Need for Speed: Underground 2 (NFSU2-Revived-Android)** - https://github.com/mininxd/NFSU2-Revived-Android.
   A continuation of codepdbh's Underground 2 port, which is in the packs, by
   another author. It signs its releases with a keystore whose password is
@@ -217,6 +229,13 @@ they are not re-proposed unless something material changes.
   lists it, so it is denied meanwhile. Promote, by removing the denial and
   categorizing it, when it has a sustained history and the updater verifies
   what it installs.
+- **Final Fantasy VIII (FF8Recomp)** - https://github.com/bhuiyah/ff8-recomp-android.
+  A GPL port from the FF7Recomp author with the same code: it stores a Steam
+  refresh token unencrypted, its self-updater has no digest check and also
+  installs a third-party app, and it requests all-files storage. A catalog
+  lists it, so it is denied meanwhile. Promote, by removing the denial and
+  categorizing it, when it has a sustained history and the updater verifies
+  what it installs.
 - **Star Wars: Rogue Squadron (Rogue Squadron 64 Recompiled)** - https://github.com/MikeSemicolonD/RogueSquadron64Recomp.
   A GPL N64Recomp port with a long single-author, heavily AI-assisted history
   and an Android build that requests only internet, vibrate and Wi-Fi Direct
@@ -320,8 +339,9 @@ they are not re-proposed unless something material changes.
   An LGPL dual-screen Minecraft Java client on Horizon and Starling with one APK
   per release, from a young project. It signs in to a Microsoft account and
   requests all-files storage, the microphone and package installation, for a
-  self-updater that checks the release's checksum file. Promote when it has a
-  sustained history and outside use.
+  self-updater that checks the release's checksum file. A catalog lists it, so
+  it is denied meanwhile. Promote, by removing the denial and categorizing it,
+  when it has a sustained history and outside use.
 
 ## Declined
 
@@ -368,3 +388,6 @@ they are not re-proposed unless something material changes.
 - **Diablo III (Thor Edition for D3)** - https://github.com/harmssi/thor-d3.
   A one-off fork of Diablo III Mobile, which is in the packs, that reuses its
   package id.
+- **Super Smash Bros. Ultimate DS (peanuts-native fork)** - https://github.com/elliott-groves/peanuts-native.
+  A one-person fork of Peanuts Native, which the packs carry, whose releases are
+  prerelease test builds for a third-party online service. Denied.

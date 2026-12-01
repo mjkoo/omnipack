@@ -517,5 +517,29 @@
     "patch": {
       "id": "ru.sephiria.companion"
     }
+  },
+  {
+    "url": "https://github.com/kirby-letsgo/oracles-decomp",
+    "patch": {
+      "id": "org.oracles"
+    }
+  },
+  {
+    "url": "https://github.com/lucdubois/KnightOfLodisRecomp",
+    "patch": {
+      "id": "com.totkol.game"
+    }
+  },
+  {
+    "url": "https://github.com/Oxide-Shift/FightNight3OGX",
+    "patch": {
+      "id": "org.oxideshift.corner"
+    }
+  },
+  {
+    "url": "https://github.com/mrmushrooms11/FTLDS",
+    "patch": {
+      "id": "com.pocketwormhole.thordeck13"
+    }
   }
 ]
