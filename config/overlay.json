@@ -517,5 +517,35 @@
     "patch": {
       "id": "ru.sephiria.companion"
     }
+  },
+  {
+    "url": "https://github.com/kirby-letsgo/oracles-decomp",
+    "patch": {
+      "id": "org.oracles",
+      "name": "The Legend of Zelda: Oracle of Ages and Seasons (Oracles-Decomp)"
+    }
+  },
+  {
+    "url": "https://github.com/lucdubois/KnightOfLodisRecomp",
+    "patch": {
+      "id": "com.totkol.game",
+      "name": "Tactics Ogre: The Knight of Lodis (KnightOfLodisRecomp)"
+    }
+  },
+  {
+    "url": "https://github.com/mrmushrooms11/FTLDS",
+    "patch": {
+      "id": "com.pocketwormhole.thordeck13",
+      "name": "FTL: Faster Than Light (FTLDS)"
+    }
+  },
+  {
+    "url": "https://gitlab.com/pokedaisy/pokedaisy",
+    "patch": {
+      "id": "com.pokedaisy.app",
+      "additionalSettings": {
+        "apkFilterRegEx": "^(?!.*-(?:alpha|beta|rc)[.0-9]*[.]apk$).*[.]apk$"
+      }
+    }
   }
 ]

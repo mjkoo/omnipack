@@ -138,6 +138,11 @@ keep every alternative, so Obtainium asks which one to install. Filters exclude
 the unwanted asset rather than spell out the wanted name, so an upstream rename
 surfaces as an install prompt instead of a silent fallback to an older release.
 
+PokeDaisy publishes betas as ordinary GitLab releases, distinguished only by a
+`-beta` (or similar) suffix on the APK name. Its overlay record excludes those
+APKs, and the catalog's `fallbackToOlderReleases` then settles on the newest
+stable release, as the rest of the pack does by excluding prereleases.
+
 Halo: Combat Evolved (OpenCE) ships its APK inside `halo-android-release.zip`,
 beside debug and other platforms' zips, so it sets `includeZips` and names that
 zip. Naming the asset is the exception to the rule above: every asset is a zip,

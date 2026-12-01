@@ -591,18 +591,5 @@
       "versionDetection": false,
       "trackOnly": true
     }
-  },
-  {
-    "id": "com.pokedaisy.app",
-    "url": "https://pokedaisy.com/releases/latest",
-    "name": "PokeDaisy",
-    "author": "PokeDaisy",
-    "categories": [],
-    "overrideSource": "HTML",
-    "additionalSettings": {
-      "versionExtractionRegEx": "PokeDaisy-([0-9.]+)\\.apk",
-      "matchGroupToUse": "1",
-      "apkFilterRegEx": "PokeDaisy-[0-9.]+\\.apk"
-    }
   }
 ]
