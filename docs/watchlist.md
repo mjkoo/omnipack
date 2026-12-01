@@ -64,12 +64,6 @@ they are not re-proposed unless something material changes.
   A dual-screen libretro frontend for the AYN Thor from Darkaxt, whose work is
   in the packs, hosting DualDex in-process, with no releases yet. Promote when a
   release carries an Android APK.
-- **Ratchet & Clank: A Crack in Time (RACiT)** - https://github.com/HighDrexler/RACiT.
-  An MIT ps3recomp static recomp from HighDrexler, whose ReRAC-DS is in the
-  packs. Its releases ship the Android APK only inside zip or 7z archives, and
-  the Android app layer is not in the repository. A catalog lists it, so it is
-  denied meanwhile. Promote, by removing the denial and categorizing it, when a
-  release carries a bare APK.
 
 ## Provenance or maturity
 

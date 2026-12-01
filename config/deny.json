@@ -231,16 +231,7 @@
     "reason": "A days-old project from a small account that combines Microsoft account sign-in, all-files storage, the microphone and package installation; revisit once it has a sustained history and outside use."
   },
   {
-    "url": "https://github.com/HighDrexler/RACiT",
-    "reason": "Publishes its Android APK only inside zip and 7z archives, so Obtainium has no APK to track."
-  },
-  {
     "url": "https://github.com/elliott-groves/peanuts-native",
     "reason": "A one-person fork of Peanuts Native, which both packs carry, whose releases are all prerelease test builds for a third-party online service."
-  },
-  {
-    "url": "https://github.com/mrmushrooms11/FTLDS",
-    "reason": "Its layout puts enemy targeting and the flight deck on the AYN Thor's second screen, and its README describes no single-screen layout.",
-    "packs": ["single"]
   }
 ]

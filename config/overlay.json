@@ -541,5 +541,17 @@
     "patch": {
       "id": "com.pocketwormhole.thordeck13"
     }
+  },
+  {
+    "url": "https://github.com/HighDrexler/RACiT",
+    "patch": {
+      "id": "com.racit.android.independent",
+      "additionalSettings": {
+        "apkFilterRegEx": "^RACiT_Android_.*[.]zip$",
+        "includeZips": true,
+        "fallbackToOlderReleases": false,
+        "versionDetection": false
+      }
+    }
   }
 ]
