@@ -146,6 +146,11 @@ an upstream rename surfaces as a missing-asset error rather than a fallback, and
 `versionDetection: false`, because its `build-N` tags do not match the APK's
 version name.
 
+RACiT ships its Android APK inside a zip beside macOS and Windows zips in the
+same release, so it sets `includeZips` with a filter that excludes the desktop
+zips, and `versionDetection: false`, because its release tags do not match the
+APK's version name.
+
 Candidates that do not yet meet the bar for addition are recorded in the
 [watchlist](watchlist.md) with what would promote them.
 

@@ -217,5 +217,25 @@
     "url": "https://github.com/harmssi/thor-kknd2",
     "reason": "Its build menus, research and commands live only on the AYN Thor's second screen, and the top screen has no sidebar, so it is unusable on one display.",
     "packs": ["single"]
+  },
+  {
+    "url": "https://github.com/bhuiyah/ff8-recomp-android",
+    "reason": "A days-old project from the FF7Recomp author with the same unencrypted Steam refresh token storage, undigested self-updater and third-party APK installer, plus all-files storage; revisit once it has a sustained history and the updater verifies what it installs."
+  },
+  {
+    "url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp",
+    "reason": "A pseudonymous new account publishing snapshot commits, with debug-signed releases, all-files storage and GPU driver downloads without a digest check; revisit once it has a sustained history and outside use."
+  },
+  {
+    "url": "https://github.com/NaiSenshin/ShulkDS",
+    "reason": "A young single-author project that signs in to a Microsoft account and requests all-files storage, the microphone and package installation; revisit once it has a sustained history and outside use."
+  },
+  {
+    "url": "https://github.com/elliott-groves/peanuts-native",
+    "reason": "A test fork of Peanuts Native far behind upstream, shipping only debug-signed prerelease builds for a third-party online service; the packs carry upstream Peanuts Native."
+  },
+  {
+    "url": "https://gitlab.com/pokedaisy/pokedaisy",
+    "reason": "Duplicates the PokeDaisy extra, which tracks pokedaisy.com with the settings from the project's own Obtainium link; the GitLab releases link to the same APK there."
   }
 ]

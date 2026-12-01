@@ -98,6 +98,12 @@ they are not re-proposed unless something material changes.
   drivers without a digest check and is debug-signed. A catalog lists it, so it
   is denied meanwhile. Promote, by removing the denial and categorizing it, when
   it has a sustained history and outside use.
+- **Dark Souls II: Scholar of the First Sin (ds2-sotfs-recomp)** - https://github.com/Lazaer-YZY/ds2-sotfs-recomp.
+  An Xbox 360 recomp from the ff13-lr-recomp account, with the same pseudonymous
+  snapshot history, debug-signed releases, all-files storage and GPU driver
+  downloads without a digest check. A catalog lists it, so it is denied
+  meanwhile. Promote, by removing the denial and categorizing it, when it has a
+  sustained history and outside use.
 - **Need for Speed: Underground 2 (NFSU2-Revived-Android)** - https://github.com/mininxd/NFSU2-Revived-Android.
   A continuation of codepdbh's Underground 2 port, which is in the packs, by
   another author. It signs its releases with a keystore whose password is
@@ -217,6 +223,13 @@ they are not re-proposed unless something material changes.
   lists it, so it is denied meanwhile. Promote, by removing the denial and
   categorizing it, when it has a sustained history and the updater verifies
   what it installs.
+- **Final Fantasy VIII (FF8Recomp)** - https://github.com/bhuiyah/ff8-recomp-android.
+  A GPL static recomp of the Steam PC game from the FF7Recomp author with the
+  same code: it stores a Steam refresh token unencrypted, its self-updater has
+  no digest check and also installs a third-party app, and it requests
+  all-files storage. A catalog lists it, so it is denied meanwhile. Promote, by
+  removing the denial and categorizing it, when it has a sustained history and
+  the updater verifies what it installs.
 - **Star Wars: Rogue Squadron (Rogue Squadron 64 Recompiled)** - https://github.com/MikeSemicolonD/RogueSquadron64Recomp.
   A GPL N64Recomp port with a long single-author, heavily AI-assisted history
   and an Android build that requests only internet, vibrate and Wi-Fi Direct
@@ -320,8 +333,9 @@ they are not re-proposed unless something material changes.
   An LGPL dual-screen Minecraft Java client on Horizon and Starling with one APK
   per release, from a young project. It signs in to a Microsoft account and
   requests all-files storage, the microphone and package installation, for a
-  self-updater that checks the release's checksum file. Promote when it has a
-  sustained history and outside use.
+  self-updater that checks the release's checksum file. A catalog lists it, so
+  it is denied meanwhile. Promote, by removing the denial and categorizing it,
+  when it has a sustained history and outside use.
 
 ## Declined
 
@@ -334,6 +348,9 @@ they are not re-proposed unless something material changes.
 - **Zelda: A Link to the Past (moonpearl)** - https://github.com/DoutorRaposo/moonpearl.
   Duplicates the zelda3 port already in both packs, from a single burst of
   commits and releases.
+- **Peanuts Native (elliott-groves fork, SSMBU-DS)** - https://github.com/elliott-groves/peanuts-native.
+  A test fork of Peanuts Native far behind upstream, for a third-party online
+  service, with only debug-signed prerelease builds; the packs carry upstream.
 - **Vita3K-Plus** - https://github.com/nckstwrt/Vita3K-Plus. A single-author
   fork that does not follow upstream Vita3K. Its releases now ship their own
   package id, so it could sit beside the official entry; whether it should is
