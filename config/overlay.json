@@ -560,5 +560,35 @@
         "versionDetection": false
       }
     }
+  },
+  {
+    "url": "https://github.com/gabew100/GR2port-android",
+    "patch": {
+      "id": "org.gr2port.android"
+    }
+  },
+  {
+    "url": "https://github.com/PhyroPhyro/thor-xiv-companion",
+    "patch": {
+      "id": "com.phyro.thorxiv",
+      "additionalSettings": {
+        "versionDetection": false
+      }
+    }
+  },
+  {
+    "url": "https://github.com/erpiopio/LegacyTrilogy-Thor",
+    "patch": {
+      "id": "org.erpiopio.legacytrilogy.thor",
+      "additionalSettings": {
+        "versionDetection": false
+      }
+    }
+  },
+  {
+    "url": "https://github.com/dylosama/EarthboundDS",
+    "patch": {
+      "id": "com.ebthor.app"
+    }
   }
 ]

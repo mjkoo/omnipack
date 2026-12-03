@@ -201,6 +201,11 @@
     "packs": ["single"]
   },
   {
+    "url": "https://github.com/PhyroPhyro/thor-xiv-companion",
+    "reason": "A second-screen companion for Final Fantasy XIV running on a PC; it does not run the game, so it has no use on a one-display handheld.",
+    "packs": ["single"]
+  },
+  {
     "url": "https://gitlab.com/pokedaisy/pokedaisy",
     "reason": "Extras tracks PokeDaisy through pokedaisy.com, the feed the project's own Obtainium link uses, which offers stable releases only; the GitLab releases also carry betas that default settings would install."
   },
