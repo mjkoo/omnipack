@@ -26,22 +26,22 @@ pack = "omnipack.cli:main"
 
 [dependency-groups]
 archive = [
-    "boto3>=1.44.6",
+    "boto3>=1.44.12",
 ]
 dev = [{ include-group = "lint" }, { include-group = "test" }]
 lint = [
-    "ruff>=0.17.5",
-    "ty>=0.0.107",
+    "ruff>=0.17.6",
+    "ty>=0.0.111",
 ]
 test = [
     { include-group = "archive" },
     "pytest>=9.2.0",
     "pytest-cov>=7",
-    "pyyaml>=6.0.3",
+    "pyyaml>=6.0.4",
 ]
 
 [build-system]
-requires = ["uv_build>=0.13.9,<0.14.0"]
+requires = ["uv_build>=0.13.10,<0.14.0"]
 build-backend = "uv_build"
 
 [tool.uv]
