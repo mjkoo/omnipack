@@ -1,6 +1,6 @@
 ---
 name: vet-candidates
-description: Vet candidate Android apps for inclusion in the omnipack packs - a user's list, newly released projects found by discovery, the docs/watchlist.md sweep, or a new catalog arrival flagged by an uncategorized-family alert. Use when the user lists apps to consider, asks whether an app belongs in the pack, a scheduled run asks for the weekly sweep and discovery, or an omnipack-alert issue reports an uncategorized family.
+description: Vet candidate Android apps for inclusion in the omnipack packs - a user's list, newly released projects found by discovery, the docs/watchlist.md sweep, or a new catalog arrival listed by a codm or Quiver catalog proposal PR or flagged by an uncategorized-family alert. Use when the user lists apps to consider, asks whether an app belongs in the pack, a scheduled run asks for the weekly sweep and discovery, a catalog proposal PR adds apps, or an omnipack-alert issue reports an uncategorized family.
 ---
 
 # Vetting pack candidates
@@ -14,9 +14,10 @@ This skill covers four modes:
 - **Discovery**: find projects released recently that no pack, denial or
   watchlist entry covers yet, so vetted additions land before the catalogs
   pick them up. The scheduled weekly run does discovery, then the sweep.
-- **Arrival triage**: a catalog brought a new family into the packs and the
-  nightly build raised a `build/uncategorized/<family>` alert. Vet the arrival
-  and categorize or deny it (section 6).
+- **Arrival triage**: a catalog is bringing a new family into the packs. A
+  codm or Quiver catalog proposal lists it as added, or the nightly build
+  raised a `build/uncategorized/<family>` alert. Vet the arrival and
+  categorize or deny it (section 6).
 
 Intake, sweep and discovery end with the same output: additions in
 `config/extras.json`, an updated `docs/watchlist.md`, and a report.
@@ -191,10 +192,12 @@ meanwhile reached a pack through a catalog, and remove it from the doc if so.
 
 ## 5. Deliver
 
-- Work on a branch off main (`feat/feed-additions-<date>` for intake,
-  `chore/watchlist-sweep-<date>` for a sweep or discovery run, unless the
-  request names a branch), confirming the branch before each
-  commit. Never commit on main. Stage files by name. Conventional commit with
+- Work on a branch (`feat/feed-additions-<date>` for intake,
+  `chore/watchlist-sweep-<date>` for a sweep or discovery run,
+  `claude/arrival-triage-<date>` for arrival triage, unless the request names
+  a branch), confirming the branch before each commit. Branch off main, except
+  that triage of a catalog proposal branches from the proposal as section 6
+  says. Never commit on main. Stage files by name. Conventional commit with
   the co-author trailer.
 - Do not push, open a PR or merge unless the request (or the scheduled task's
   prompt) explicitly authorizes it. A PR body carries a "## Specs" section
@@ -208,38 +211,69 @@ meanwhile reached a pack through a catalog, and remove it from the doc if so.
 
 ## 6. Arrival triage
 
-An issue labeled `omnipack-alert` whose first body line is
-`<!-- omnipack-alert-key: build/uncategorized/<family> -->` means a family in
-the built packs has no category. Usually a catalog (RJNY, BBoi, Quiver or codm)
-added an app that nobody has reviewed. The family is a normalized project URL
-(`github.com/<owner>/<repo>`) or an `app:<label>` family from
-`config/composition.json`.
+A catalog (RJNY, BBoi, Quiver or codm) added an app that nobody has reviewed.
+Triage it before it is published where that is possible, and after the fact
+otherwise. Both entry points do the same work.
 
-1. Find the family's entries in `dist/*.json` and the app's project.
+**From a catalog proposal.** The reviewed source workflow proposes each codm
+and Quiver catalog change as a PR from `automation/codm-catalog` or
+`automation/quiver-catalog`, whose body lists the arriving project URLs under
+`Added:`. Triage those arrivals on top of the proposal, so one merge brings
+them in already categorized, patched and vetted:
+
+- A proposal with nothing under `Added:` needs no triage.
+- Branch from the proposal's head commit, not from main
+  (`git fetch origin automation/<source>-catalog`, then branch from
+  `FETCH_HEAD`), so the triage branch carries the catalog commit. Never commit
+  to the automation branch itself: the workflow overwrites it.
+- `uv run pack build` on that branch reports each arrival under
+  `uncategorizedFamilies` in `.build/report.json`, which gives the family key.
+- The PR title names the proposal it replaces, as in
+  `chore(curation): triage four codm arrivals (replaces #182)`. The body says
+  first that it includes the catalog update from the proposal PR, links it,
+  and asks the owner to merge this PR in its place. The workflow closes the
+  proposal on its next run, once main carries the same catalog.
+- When the proposal changes while a triage PR for it is open, leave that PR as
+  it is. After it merges, the workflow rebuilds the proposal with what remains,
+  and that gets its own triage.
+
+**From an alert.** An issue labeled `omnipack-alert` whose first body line is
+`<!-- omnipack-alert-key: build/uncategorized/<family> -->` means a family in
+the published packs has no category. RJNY and BBoi are read live, so their
+arrivals have no proposal to triage, and a proposal merged without triage ends
+up here too. Branch from main and link each issue in the PR body. Do not close
+the issue: the next nightly build closes it when the warning stops. Several
+alerts open at once go into one PR. An issue already closed, or a family
+already categorized on main or in an open PR, needs nothing.
+
+The family is a normalized project URL (`github.com/<owner>/<repo>`) or an
+`app:<label>` family from `config/composition.json`.
+
+1. Find the family's entries in the built `dist/*.json` and the app's project.
 2. Vet it with section 2 and the bar, as any candidate.
 3. If it clears, add a category for the family to the `categories` map in
-   `config/composition.json`, keyed as the alert names it, using the taxonomy in
-   section 3.
+   `config/composition.json`, keyed as the build report names it, using the
+   taxonomy in section 3. A newly generated catalog entry carries a
+   placeholder id, so set `patch.id` to the app's package id in a `config/overlay.json`
+   record, and put there any setting the release shape requires under section
+   3's settings rule.
 4. If its only builds are dual-screen builds (every codm arrival, for one), it
    reaches the single-screen pack too, so decide whether it belongs there. A
    build's kind shows in the family's `selections` in `.build/report.json` (an
    origin of `codm-generated`, or a dual winner with reason `dual-preferred`),
    or in its entry in `config/catalogs/codm.json` or `"dualScreen": true` in
    `config/extras.json`. When it is pointless or broken on one display (a
-   second-screen panel, a companion that does not run the game, a mod that only
-   draws on the second screen) or duplicates an app single already carries, add
-   a single-scoped denial, `"packs": ["single"]`, with a reason, beside the
-   category. Read its README or code for a single-screen layout or fallback
-   before deciding it runs on one display. Denials are owner decisions: say so
-   prominently in the PR body so the owner reviews it before merging.
+   second-screen panel for a game on the same device, a mod that only draws on
+   the second screen) or duplicates an app single already carries, add a
+   single-scoped denial, `"packs": ["single"]`, with a reason, beside the
+   category. A companion that reaches a game running on another machine stays
+   in single: a one-display device can serve as its screen. Read its README or
+   code for a single-screen layout or fallback before deciding it runs on one
+   display. Denials are owner decisions: say so prominently in the PR body so
+   the owner reviews it before merging.
 5. If it fails the bar, add a `config/deny.json` record with a reason instead.
    Denials are owner decisions: say so prominently in the PR body so the owner
    reviews it before merging.
-6. Build, verify and test as in section 3, then open a PR whose body links the
-   issue. The PR carries only the category and any denial; the nightly rebuilds the
-   packs and README. Do not close the issue: the next nightly build closes it when the
-   warning stops.
-
-Several uncategorized alerts open at once go into one PR. An issue already
-closed, or a family already categorized on main, needs nothing.
-
+6. Build, verify and test as in section 3, then open the PR. Besides a
+   proposal's catalog commit it carries only the categories, overlay records
+   and denials; the nightly rebuilds the packs and README.
