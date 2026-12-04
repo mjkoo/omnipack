@@ -445,26 +445,6 @@
     "categories": ["Decomps/Recomps"]
   },
   {
-    "id": "org.citron.citron_emu",
-    "url": "https://git.mythrax-rs.org/Citron-NEO/CI",
-    "name": "Citron Neo",
-    "author": "Citron-NEO",
-    "categories": ["Emulator"],
-    "overrideSource": "Codeberg",
-    "additionalSettings": {
-      "includePrereleases": true,
-      "fallbackToOlderReleases": true,
-      "filterReleaseTitlesByRegEx": "^Citron nightly .*\\(android\\)$",
-      "verifyLatestTag": false,
-      "useLatestAssetDateAsReleaseDate": true,
-      "releaseDateAsVersion": true,
-      "apkFilterRegEx": "^(?!.*-8elite[.]apk$).*[.]apk$",
-      "versionDetection": false,
-      "trackOnly": false,
-      "about": "Nintendo Switch emulator"
-    }
-  },
-  {
     "id": "com.retroarch.aarch64",
     "url": "https://buildbot.libretro.com/nightly/android/",
     "name": "RetroArch (AArch64, Nightly)",
