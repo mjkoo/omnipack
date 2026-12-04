@@ -153,6 +153,11 @@ record sets `includeZips` and names that zip, as Halo does. It sets
 as a 7z or not at all, and `versionDetection: false`, because the APK's version
 name does not follow the release tags.
 
+Thor XIV Companion and Legacy Trilogy (LegacyTrilogy-Thor) set only
+`versionDetection: false` in their overlay records: Thor XIV Companion's APK
+carries its own version line apart from the plugin-driven release tags, and
+Legacy Trilogy's APK version name does not match its release tag.
+
 Candidates that do not yet meet the bar for addition are recorded in the
 [watchlist](watchlist.md) with what would promote them.
 
