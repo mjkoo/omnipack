@@ -166,8 +166,8 @@ writes nothing and prints the error.
 
 Automated source PRs contain only the selected source's accepted catalog. Generated
 packs and README are checked diagnostics, not proposed files or retained artifacts;
-nightly rebuilds outputs after merge. Manual catalog PRs include their accepted
-catalog and changed outputs under the
+nightly rebuilds outputs after merge. Manual catalog PRs likewise carry their
+accepted catalog and no outputs, under the
 [manual review convention](development.md#manual-review-and-pr-contents).
 
 The **Reviewed source catalog** Actions workflow runs daily at 04:17 UTC and can
@@ -258,6 +258,25 @@ block. When the catalog's bytes changed but no entry was added, removed or
 changed, the block says `Catalog bytes changed without entry changes`. Long
 diagnostic bodies end with an omission count; the uploaded generation report
 remains available for review.
+
+### Triaging arrivals before merge
+
+A proposal that adds entries brings in apps nobody has reviewed. Its entries
+carry no category and a generated id, so merging it alone publishes those apps
+at the next nightly without a category and under a placeholder package id, and
+before any single-screen denial is decided. The nightly then raises an
+[uncategorized-family alert](alerts.md) for each.
+
+To avoid that window, triage the arrivals on top of the proposal: a branch cut
+from the proposal's head commit adds each arrival's category, its overlay
+record and any denial, and its PR is merged in place of the proposal. The
+workflow closes the superseded proposal on its next run, when the candidate
+equals main's catalog. A proposal that changes while its triage PR is open
+leaves that PR as it is: after the merge, the workflow rebuilds the proposal
+with what remains. A proposal that only removes or changes entries needs no
+triage and merges as it is. The
+[vet-candidates skill](../.claude/skills/vet-candidates/SKILL.md) describes the
+triage itself; the alert remains the backstop for a proposal merged without it.
 
 ### Stage summary lines
 
