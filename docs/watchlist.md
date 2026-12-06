@@ -381,3 +381,5 @@ they are not re-proposed unless something material changes.
   Music), ThorStream (Twitch), Bluejay (a Grayjay fork), Thor Reader, Giraffic
   and ThorSport. The packs do not carry general media clients, even dual-screen
   ones.
+- **ThorTracker** - https://github.com/esko997/thortracker. A chiptune tracker
+  for making music, not a game, emulator or handheld utility.
