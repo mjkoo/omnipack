@@ -159,8 +159,8 @@ they are not re-proposed unless something material changes.
   contributors, but a young, AI-assisted history. It requests all-files storage
   for its game folder; its update checker only links to its own releases. The
   same author's Black-Android, on the same Android host, is in the packs;
-  ShaolinMonks-Android shares the host and has not been vetted. Promote when it has a sustained history and
-  releases keep installing over one another.
+  ShaolinMonks-Android shares the host and has not been vetted. Promote when it
+  has a sustained history and releases keep installing over one another.
 - **Zelda: Breath of the Wild (BOTWRecompAndroid)** - https://github.com/mamcjr/BOTWRecompAndroid.
   An MIT recomp on Peiikai's LASRecomp engine, from an established account
   with outside contributors and wide outside use, with one APK per release.
@@ -234,7 +234,7 @@ they are not re-proposed unless something material changes.
   committed to the public repository with its well-known password, so anyone
   can build an APK that installs over it. It requests all-files storage, and
   its online play signs in to a GeneralsOnline account. Promote when releases
-  are signed with a private key and keep installing over one another.
+  keep installing over one another.
 - **Naruto: The Broken Bond (Android Port)** - https://github.com/1nsec/Naruto-The-Broken-Bond-Android-Port.
   A GPL Android port of the broken-bond Xbox 360 recomp on the ReXGlue SDK, for
   Adreno GPUs, requesting only vibrate, from a brand-new, almost entirely
@@ -385,14 +385,16 @@ they are not re-proposed unless something material changes.
   online play, run from the user's own disc. It is a personal fork whose
   release builds are signed with a debug certificate, and prerelease test
   builds share the repository. The game is already covered by KartPad. Promote
-  when it signs releases with a release key and has a sustained history.
+  when it has a sustained history and releases keep installing over one
+  another.
 - **PPSSPP Duo** - https://github.com/mkaflowski/PPSSPP-Duo.
   A GPL fork of PPSSPP from the MultiShot author that adds per-game
   second-screen mods, with its own package id and one APK per release.
   Releases are signed with the debug keystore committed to the public
   repository, so anyone can build an APK that installs over it. On one screen
   it duplicates PPSSPP, so it would also need a single-scoped denial. Promote
-  when releases are signed with a private key.
+  when it has a sustained history and releases keep installing over one
+  another.
 - **Final Fantasy VI (AtmaRecomp)** - https://github.com/GeigeeTech/AtmaRecomp.
   A GPL static recomp of the Steam release with a dual-screen companion and mod
   launcher, from a brand-new history of rapid releases with prerelease variants
