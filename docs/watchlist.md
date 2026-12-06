@@ -477,3 +477,6 @@ they are not re-proposed unless something material changes.
   or use.
 - **SMZ3 Universe** - https://github.com/doctor-utsugi/smz3-universe. A ROM
   randomizer and tracker; ROM patching is out of scope.
+- **Recompa** - https://github.com/kalasyan/recompa. A port store that installs
+  and deletes third-party apps from a catalog its author controls; port stores
+  are out of scope, since they duplicate what the packs do with broader reach.

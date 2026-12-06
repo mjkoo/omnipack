@@ -32,7 +32,8 @@ Before researching anything, drop what needs no research:
   earlier rejections, and `docs/watchlist.md` (waiting and declined entries). Note near matches (a dual-screen fork of the candidate, a
   sibling build) rather than silently dropping them.
 - **Obviously out of scope.** Paid store games, PC-only tools, ROM hacks or
-  patches, homebrew for other consoles. These get a one-line reason in the
+  patches, homebrew for other consoles, and port stores that install other
+  apps from their own catalog. These get a one-line reason in the
   report and nothing else.
 
 ## Discovery
