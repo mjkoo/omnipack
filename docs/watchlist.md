@@ -90,13 +90,6 @@ they are not re-proposed unless something material changes.
   app fetches, kept only when they match digests pinned in the APK. Release
   candidates are published as full releases rather than prereleases. Promote
   when it has a sustained history and outside use.
-- **Lightning Returns: Final Fantasy XIII (ff13-lr-recomp)** - https://github.com/Lazaer-YZY/ff13-lr-recomp.
-  An Xbox 360 recomp from a brand-new pseudonymous account whose history is
-  release snapshot commits, with little outside use. Releases carry one APK
-  under a stable asset name. It requests all-files storage, downloads GPU
-  drivers without a digest check and is debug-signed. A catalog lists it, so it
-  is denied meanwhile. Promote, by removing the denial and categorizing it, when
-  it has a sustained history and outside use.
 - **Need for Speed: Underground 2 (NFSU2-Revived-Android)** - https://github.com/mininxd/NFSU2-Revived-Android.
   A continuation of codepdbh's Underground 2 port, which is in the packs, by
   another author. It signs its releases with a keystore whose password is
