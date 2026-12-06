@@ -198,7 +198,7 @@
   },
   {
     "url": "https://gitlab.com/pokedaisy/pokedaisy",
-    "reason": "Extras tracks PokeDaisy through pokedaisy.com, the feed the project's own Obtainium link uses, which offers stable releases only; the GitLab releases also carry betas that default settings would install."
+    "reason": "RJNY tracks PokeDaisy through pokedaisy.com, the feed the project's own Obtainium link uses, which offers stable releases only; the GitLab releases also carry betas that default settings would install."
   },
   {
     "url": "https://github.com/am2r-android/AM2R-Autopatcher-Android",
