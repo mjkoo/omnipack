@@ -227,14 +227,6 @@ they are not re-proposed unless something material changes.
   little outside use, and an Android build its README describes as tested only
   on an emulator. Promote when Android is tested on real devices and the history
   is sustained.
-- **Command & Conquer: Generals and Zero Hour (GeneralsZH-Android-Port)** - https://github.com/MYSOREZ/GeneralsZH-Android-Port.
-  A GPL Android port built on EA's source release and the community engine
-  projects, with one APK per release, wide outside use and an almost entirely
-  AI-written Android history. Releases are signed with a debug keystore
-  committed to the public repository with its well-known password, so anyone
-  can build an APK that installs over it. It requests all-files storage, and
-  its online play signs in to a GeneralsOnline account. Promote when releases
-  keep installing over one another.
 - **Naruto: The Broken Bond (Android Port)** - https://github.com/1nsec/Naruto-The-Broken-Bond-Android-Port.
   A GPL Android port of the broken-bond Xbox 360 recomp on the ReXGlue SDK, for
   Adreno GPUs, requesting only vibrate, from a brand-new, almost entirely

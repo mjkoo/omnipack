@@ -715,6 +715,13 @@
     "categories": ["Decomps/Recomps"]
   },
   {
+    "id": "com.generalsx.zerohour",
+    "url": "https://github.com/MYSOREZ/GeneralsZH-Android-Port",
+    "name": "Command & Conquer: Generals and Zero Hour (GeneralsZH-Android-Port)",
+    "author": "MYSOREZ",
+    "categories": ["PC Ports"]
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
