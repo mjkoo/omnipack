@@ -722,6 +722,16 @@
     "categories": ["PC Ports"]
   },
   {
+    "id": "me.zhanghai.android.files",
+    "url": "https://github.com/zhanghai/MaterialFiles",
+    "name": "Material Files",
+    "author": "zhanghai",
+    "categories": ["Utilities"],
+    "additionalSettings": {
+      "apkFilterRegEx": "^(?!app-release-fdroid).*[.]apk$"
+    }
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
