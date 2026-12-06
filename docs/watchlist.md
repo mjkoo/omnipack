@@ -64,6 +64,10 @@ they are not re-proposed unless something material changes.
   A dual-screen libretro frontend for the AYN Thor from Darkaxt, whose work is
   in the packs, hosting DualDex in-process, with no releases yet. Promote when a
   release carries an Android APK.
+- **BoomDroid** - https://github.com/ItsRetroPup/BoomDroid.
+  A GPL Doom and Build engine launcher for handhelds from ItsRetroPup, whose
+  work is in the packs, with a bottom-screen dashboard on the AYN Thor and no
+  releases yet. Promote when a release carries an Android APK.
 
 ## Provenance or maturity
 
@@ -72,12 +76,6 @@ they are not re-proposed unless something material changes.
   for it: a smaller feature set, a short AI-written history, and accessibility
   service plus Shizuku access. Promote as an optional alternative to Wayfinder
   once it has a sustained release history and outside use.
-- **New Super Mario Bros. Wii (NSMBW Recompiled)** - https://github.com/WitherBlitz/NSMB-Wii-Recompilation.
-  A GPL static recomp on WiiCompiled and aurora with one APK per release and
-  outside contributors, but a young, almost entirely AI-written history in which
-  releases have been pulled for game-breaking bugs. Its install permission
-  serves a self-updater that checks its own release asset's digest.
-  Promote when releases have stayed stable, with none pulled, for about a month.
 - **MOTHER 3 (Mother3Recomp)** - https://github.com/josiahg2502-glitch/Mother3Recomp.
   A gbarecomp-based recomp with one APK per release under a stable asset name,
   from a brand-new account with many quick recomps. The repository sets a
@@ -89,8 +87,9 @@ they are not re-proposed unless something material changes.
   account with a burst of commits and releases. It requests all-files storage,
   and its install permission serves a self-updater that verifies its own
   signature. A separate prerelease holds mod files and native mod plugins the
-  app fetches, kept only when they match digests pinned in the APK. Promote when
-  it has a sustained history and outside use.
+  app fetches, kept only when they match digests pinned in the APK. Release
+  candidates are published as full releases rather than prereleases. Promote
+  when it has a sustained history and outside use.
 - **Lightning Returns: Final Fantasy XIII (ff13-lr-recomp)** - https://github.com/Lazaer-YZY/ff13-lr-recomp.
   An Xbox 360 recomp from a brand-new pseudonymous account whose history is
   release snapshot commits, with little outside use. Releases carry one APK
@@ -119,20 +118,22 @@ they are not re-proposed unless something material changes.
 - **God of War III (gow3_android)** - https://github.com/zFitness/gow3_android.
   A GPL fork of gow3_pc (now SpartanPort) on FEXCore and the shadPS4 renderer
   with wide outside use. Its standalone APK releases changed package id and
-  signing key repeatedly and have stopped; the port now ships as a package
-  imported into the author's nixport host app
-  (https://github.com/zFitness/nixport). nixport's alpha APK releases come from
-  a repository whose main branch carries only documentation and says the source
-  is not public yet; it keeps the package id `ro.cobrabm.fexdroid`, inherited
-  from an earlier FEX launcher, and requests all-files storage and package
-  installation. Promote when nixport publishes its source and its releases have
-  kept installing over one another for a sustained period.
+  signing key repeatedly and have stopped; its releases now carry only a
+  package for the author's nixport host app (https://github.com/zFitness/nixport).
+  nixport's alpha APK releases keep the package id `ro.cobrabm.fexdroid`,
+  inherited from an earlier FEX launcher, and request all-files storage and
+  package installation. Its main branch carries only documentation and says the
+  source is not public yet, although a release tag carries a GPL source
+  snapshot. Promote when nixport publishes its source openly and its releases
+  have kept installing over one another for a sustained period.
 - **wootbeer's other Android ports** - https://github.com/wootbeer.
   Descent-Android, Descent2-Android, gsrandroid and its DOS ports, and
   warecomp, from the snprecomp author, whose account has a rapid stream of
   almost entirely AI-written recomps and ports. snprecomp is in the packs; each
-  of these is vetted on its own when promoted. Promote when a port has a
-  sustained history of releases under a stable key.
+  of these is vetted on its own when promoted. The Descent ports ship per-ABI
+  APKs and have mixed debug-signed builds into their release stream, and
+  gsrandroid has changed its signing key between releases without notice.
+  Promote when a port has a sustained history of releases under a stable key.
 - **Pokemon Snap (Snap64Recomp)** - https://github.com/JackandBeans/Snap64Recomp.
   A GPL N64 recomp from a dedicated, heavily AI-assisted account, with one APK
   per release signed with a private key. It requests all-files storage, and its
@@ -157,8 +158,8 @@ they are not re-proposed unless something material changes.
   account, with one APK per release, wide outside use and outside
   contributors, but a young, AI-assisted history. It requests all-files storage
   for its game folder; its update checker only links to its own releases. The
-  same author's Black-Android and ShaolinMonks-Android ports share its Android
-  host and have not been vetted. Promote when it has a sustained history and
+  same author's Black-Android, on the same Android host, is in the packs;
+  ShaolinMonks-Android shares the host and has not been vetted. Promote when it has a sustained history and
   releases keep installing over one another.
 - **Zelda: Breath of the Wild (BOTWRecompAndroid)** - https://github.com/mamcjr/BOTWRecompAndroid.
   An MIT recomp on Peiikai's LASRecomp engine, from an established account
@@ -233,7 +234,7 @@ they are not re-proposed unless something material changes.
   committed to the public repository with its well-known password, so anyone
   can build an APK that installs over it. It requests all-files storage, and
   its online play signs in to a GeneralsOnline account. Promote when releases
-  keep installing over one another.
+  are signed with a private key and keep installing over one another.
 - **Naruto: The Broken Bond (Android Port)** - https://github.com/1nsec/Naruto-The-Broken-Bond-Android-Port.
   A GPL Android port of the broken-bond Xbox 360 recomp on the ReXGlue SDK, for
   Adreno GPUs, requesting only vibrate, from a brand-new, almost entirely
@@ -279,9 +280,10 @@ they are not re-proposed unless something material changes.
 - **Shadow of the Colossus (Colossus Recomp)** - https://github.com/GhostScitSMT/Shadow-of-the-Colossus-Android-Port.
   A closed-source port crediting the Celosia port and PS2Recomp, from a
   brand-new account, tested mainly on the AYN Thor. Releases carry one large APK
-  bundling a texture pack, the current one called a preview, and asset names
-  have changed between releases. Promote when source is published or the account
-  has a sustained history, and the asset name and package id hold.
+  bundling a texture pack, and asset names have changed between releases. An
+  in-app updater installs the full APK after checking its package, build number
+  and signing key. Promote when source is published or the account has a
+  sustained history, and the asset name and package id hold.
 - **Duo Launcher** - https://github.com/GenKnot/DuoLauncher.
   An MIT dual-screen 3DS-style launcher for the Retroid Pocket Duo from a new
   Android author, with one APK per release signed with a locally generated key.
@@ -326,6 +328,102 @@ they are not re-proposed unless something material changes.
   A modified Dolphin for RE2 with a map and inventory on the second screen,
   published as a single source dump with one release on an old Dolphin base.
   Promote on a second release that shows it is maintained.
+- **The House of the Dead (HOTD1 Android Evolved)** - https://github.com/codepdbh/hotd1-android-evolved.
+  A native port on the MIT ReWrithe project from codepdbh, whose ports are in
+  the packs, run from the user's arcade set and PC release, with one APK per
+  release under the author's distribution key and only the internet and
+  vibrate permissions. Its README calls it experimental, tested on a single
+  phone. Promote when the README no longer describes it as experimental.
+- **The House of the Dead III (HOTD3 Android Evolved)** - https://github.com/codepdbh/hotd3-android-evolved.
+  A PCRecomp static recomp of the PC game from codepdbh, whose ports are in the
+  packs, with one APK per release and only the vibrate permission. Its README
+  reports only the first chapter tested on a single phone, with sound and most
+  chapters unverified. Promote when the README reports the game playable
+  through.
+- **Borderlands 2 (borderlands-2-android-recomp)** - https://github.com/james2doyle/borderlands-2-android-recomp.
+  A BSD-licensed Xbox 360 static recomp from the FFTARecomp author, whose work
+  is in the packs, with one APK and a checksum file per release and no special
+  permissions. The signing key changed between its first releases, from the
+  author's own key to an Android debug key, and release builds are marked
+  debuggable. Promote when several releases have installed over one another
+  under one key.
+- **Super Mario Bros. 35 (bros35)** - https://github.com/gminustwo/bros35.
+  An MIT static recomp from the msr2ds author, with one Android APK per release
+  beside desktop builds, signed with an SDK debug key that has held across
+  releases. Its README says the Android build is experimental and untried on a
+  phone, and the game code is built on a computer and copied over. Promote when
+  the README reports Android tested on devices.
+- **Kiwi360** - https://github.com/Ghael-V/Kiwi360.
+  A source-available (PolyForm Shield) Xbox 360 emulator on Xenia Edge from
+  the Lemon team, whose emulator is in the packs. Its canonical host is
+  https://git.kiwi360.org/Kiwi360/Kiwi360; the GitHub mirror carries one APK per
+  release signed with the Lemon team's key. It requests all-files storage and
+  package installation, for a self-updater limited to its own releases without
+  a digest check, and its README describes an early testing stage. Promote when
+  it leaves early testing with continued releases on the mirror.
+- **dfdx047's other Android projects** - https://github.com/dfdx047.
+  Bonfire (Dark Souls and Dark Souls II), Xenolith (an AGPL Xbox 360 emulator
+  forked from Xendroid+ and XenDroid), Fractal (an MPL Cemu fork) and
+  Dragon-Burst, from the author of Dragon Rage. Their releases are beta
+  prereleases or they state no license. Each is vetted on its own when
+  promoted. Promote a project when a release that is not a prerelease carries
+  its APK and a license is stated.
+- **Moonwalker (Moon Dancer)** - https://github.com/sergiomanzur/MoonDancer.
+  An MIT from-scratch runtime for the System 18 arcade game from the
+  SymphonyRecomp author, whose work is in the packs, with one Android APK per
+  release beside a Windows build. Every release is a beta prerelease. Promote
+  when a release that is not a prerelease carries the APK.
+- **Cyberpunk 2077 (CyPort-Android)** - https://github.com/K1rAQu/CyPort-Android.
+  An MIT runtime that runs the macOS build natively on Android from the user's
+  own copy, from a brand-new repository in a single burst of releases, tested
+  on one phone. Each release carries a second APK under a benchmark app's
+  package name beside the main one. Releases are signed with a locally
+  generated debug key, and it requests all-files storage and downloads GPU
+  drivers. Promote when it has a sustained history and outside use.
+- **Mario Kart Wii (DriftDroid)** - https://github.com/dorPXP/driftdroid.
+  A GPL Android port of the WiiCompiled static recomp with Retro Rewind and
+  online play, run from the user's own disc. It is a personal fork whose
+  release builds are signed with a debug certificate, and prerelease test
+  builds share the repository. The game is already covered by KartPad. Promote
+  when it signs releases with a release key and has a sustained history.
+- **PPSSPP Duo** - https://github.com/mkaflowski/PPSSPP-Duo.
+  A GPL fork of PPSSPP from the MultiShot author that adds per-game
+  second-screen mods, with its own package id and one APK per release.
+  Releases are signed with the debug keystore committed to the public
+  repository, so anyone can build an APK that installs over it. On one screen
+  it duplicates PPSSPP, so it would also need a single-scoped denial. Promote
+  when releases are signed with a private key.
+- **Final Fantasy VI (AtmaRecomp)** - https://github.com/GeigeeTech/AtmaRecomp.
+  A GPL static recomp of the Steam release with a dual-screen companion and mod
+  launcher, from a brand-new history of rapid releases with prerelease variants
+  beside them. It requests all-files storage. Promote when the history is
+  sustained.
+- **OMORI (OmoriDS)** - https://github.com/Plus-Cloud/OmoriDS.
+  A native dual-screen port with no stated license and a brand-new history. It
+  signs in to Steam to download the game, requests all-files storage and
+  package installation, and updates itself. Promote when a license is stated
+  and the history is sustained.
+- **Tomb Raider I-III Remastered (Thor Raider)** - https://github.com/NiceKaleido/Thor-Raider-1-3.
+  A dual-screen port that translates the Steam build's x86-64 code on the
+  device, with no stated license and a brand-new history. It requests all-files
+  storage and package installation. Promote when a license is stated and the
+  history is sustained.
+- **Super Smash Bros. Brawl (BrawlRecompiled-Android)** - https://github.com/RenaeTheRaven/BrawlRecompiled-Android.
+  A WiiCompiled-based recomp whose released APK is an on-device builder that
+  compiles the game from the user's disc, with no license at the repository
+  root and a brand-new history; APKs from its PC builder are signed with a
+  different key. Promote when the history is sustained and the package id and
+  signing are settled.
+- **hakuX DS** - https://github.com/iosue-iulianus/hakux-ds.
+  A dual-screen fork of hakuX, which is in both packs, from the RetroDS author,
+  that puts ESPN NFL 2K5's playbook on the second screen, with its own package
+  id. Every release is a development prerelease. Being a one-game panel, it
+  would need a single-scoped denial. Promote when a release that is not a
+  prerelease carries the APK.
+- **Zakuroishi** - https://github.com/Sekyleky/Zakuroishi.
+  An MIT Android frontend for the Zakuro 3DS recompiler, with nightly
+  prereleases beside its versioned APK releases and little outside use.
+  Promote when it has outside use.
 
 ## Declined
 
@@ -383,3 +481,12 @@ they are not re-proposed unless something material changes.
   ones.
 - **ThorTracker** - https://github.com/esko997/thortracker. A chiptune tracker
   for making music, not a game, emulator or handheld utility.
+- **N.O.V.A. HD Reborn** - https://github.com/Retro-Recomp/N.O.V.A.-HD-Reborn.
+  A modified copy of the commercial APK bundling the game data, not a port.
+- **Recompia** - https://github.com/969981/Recompia. An unused copy of a
+  native port whose claimed parent repository is gone.
+- **Nine Sols Recomp** - https://github.com/nydal91/ninesolsrecomp. One of a
+  burst of quick recomp repositories from one account, mostly without license
+  or use.
+- **SMZ3 Universe** - https://github.com/doctor-utsugi/smz3-universe. A ROM
+  randomizer and tracker; ROM patching is out of scope.

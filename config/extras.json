@@ -644,6 +644,77 @@
     "additionalSettings": {}
   },
   {
+    "id": "com.wither.nsmbw",
+    "url": "https://github.com/WitherBlitz/NSMB-Wii-Recompilation",
+    "name": "New Super Mario Bros. Wii (NSMBW Recompiled)",
+    "author": "WitherBlitz",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "com.racas.black",
+    "url": "https://github.com/RanggaCasper/Black-Android",
+    "name": "Black (Black-Android)",
+    "author": "RanggaCasper",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "com.stfxbla.app",
+    "url": "https://github.com/ZinexDa/sonic-the-fighters-recomp",
+    "name": "Sonic the Fighters (sonic-the-fighters-recomp)",
+    "author": "ZinexDa",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "com.androidevolved.asphalt5",
+    "url": "https://github.com/codepdbh/asphalt5-revived",
+    "name": "Asphalt 5 HD (Asphalt 5 Revived)",
+    "author": "codepdbh",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "org.doometernal.port",
+    "url": "https://github.com/Desm0nt/doom-eternal-port",
+    "name": "DOOM Eternal (DOOM Eternal Mobile)",
+    "author": "Desm0nt",
+    "categories": ["Emulator"]
+  },
+  {
+    "id": "org.dos2.port",
+    "url": "https://github.com/Desm0nt/divinity-original-sin-2-port",
+    "name": "Divinity: Original Sin 2 (DOS2 Mobile)",
+    "author": "Desm0nt",
+    "categories": ["Emulator"],
+    "additionalSettings": {"apkFilterRegEx": "^(?!.*-android10[.]apk$).*[.]apk$"}
+  },
+  {
+    "id": "com.darhkfox.aladdincollection",
+    "url": "https://github.com/Darhkfox/AladdinCollection",
+    "name": "Aladdin (Aladdin Collection)",
+    "author": "Darhkfox",
+    "categories": ["Emulator"]
+  },
+  {
+    "id": "io.github.pocketnative",
+    "url": "https://github.com/whovian64/pocket-native",
+    "name": "Pocket Native",
+    "author": "whovian64",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "com.dfdx047.dragonblast",
+    "url": "https://github.com/dfdx047/DragonBlast",
+    "name": "Dragon Ball: Raging Blast 2 (Dragon Blast)",
+    "author": "dfdx047",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "com.dfdx047.zandatsu",
+    "url": "https://github.com/dfdx047/Zandatsu",
+    "name": "Metal Gear Rising: Revengeance (Zandatsu)",
+    "author": "dfdx047",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
