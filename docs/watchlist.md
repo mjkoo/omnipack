@@ -301,6 +301,32 @@ they are not re-proposed unless something material changes.
   it is denied meanwhile. Promote, by removing the denial and categorizing it,
   when it has a sustained history and outside use.
 
+- **Gameplay** - https://github.com/intercontinentalmassacre/Gameplay.
+  A GPL fork of GameNative, which the packs carry, with its own package id and
+  one APK per release, from a young account with no outside issues or
+  contributors. It signs in to Steam, GOG, Epic, Amazon and itch and requests
+  all-files storage and package installation. Promote when it has outside use
+  and a sustained history.
+- **WalkThor** - https://github.com/nerf-herder-29/WalkThor.
+  An MIT AYN Thor frontend and home screen from a single-repository account
+  created with the project, with no outside issues or contributors. It uses an
+  accessibility service, a notification listener and media projection, and
+  installs updates for other emulators as well as itself. Promote when the
+  author has a track record of outside use.
+- **Loki (Thor Launcher)** - https://github.com/Prof-Mags/Thor-Launcher.
+  A GPL AYN Thor launcher from a single-repository account built in one burst
+  of commits, with a broad accessibility service that dispatches gestures and
+  types into other apps. Promote on sustained releases and a longer history.
+- **ThorDirStat** - https://github.com/ajhockey88/ThorDirStat.
+  A storage analyzer with source but no license, written in one day by an
+  account whose handheld projects all started in one burst. It requests
+  all-files storage and, through Shizuku, deletes files and installs its own
+  updates. Promote when it has a sustained history and outside use.
+- **Resident Evil 2 (RE2DS)** - https://github.com/mesho3d/RE2DS.
+  A modified Dolphin for RE2 with a map and inventory on the second screen,
+  published as a single source dump with one release on an old Dolphin base.
+  Promote on a second release that shows it is maintained.
+
 ## Declined
 
 - **Jet Force Gemini recomp** - https://github.com/TK22-26/JetForceGemini-Recomp.
@@ -349,3 +375,11 @@ they are not re-proposed unless something material changes.
 - **Super Smash Bros. Ultimate DS (peanuts-native fork)** - https://github.com/elliott-groves/peanuts-native.
   A one-person fork of Peanuts Native, which the packs carry, whose releases are
   prerelease test builds for a third-party online service. Denied.
+- **ArmadaLive** - https://github.com/FabianZettl/armadalive. A Qt app for
+  Armada OS, Linux on the AYN Thor; no Android app.
+- **General media clients for the AYN Thor** - SquareDS (Spotify and YouTube
+  Music), ThorStream (Twitch), Bluejay (a Grayjay fork), Thor Reader, Giraffic
+  and ThorSport. The packs do not carry general media clients, even dual-screen
+  ones.
+- **ThorTracker** - https://github.com/esko997/thortracker. A chiptune tracker
+  for making music, not a game, emulator or handheld utility.
