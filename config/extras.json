@@ -583,6 +583,67 @@
     "additionalSettings": {}
   },
   {
+    "id": "com.androosio.thortune",
+    "url": "https://github.com/androosio/thortune",
+    "name": "ThorTune",
+    "author": "androosio",
+    "categories": ["Utilities"],
+    "additionalSettings": {}
+  },
+  {
+    "id": "com.stormpanda.betterdualscreenassistant",
+    "url": "https://github.com/stormpanda/better-dual-screen-assistant",
+    "name": "Better Dual Screen Assistant",
+    "author": "stormpanda",
+    "categories": ["Utilities"],
+    "dualScreen": true,
+    "additionalSettings": {}
+  },
+  {
+    "id": "dev.steinhorst.backbuttonhero",
+    "url": "https://github.com/denissteinhorst/thor-back-button-hero",
+    "name": "Thor Back Button Hero",
+    "author": "denissteinhorst",
+    "categories": ["Utilities"],
+    "dualScreen": true,
+    "additionalSettings": {}
+  },
+  {
+    "id": "pl.multishot",
+    "url": "https://github.com/mkaflowski/MultiShot",
+    "name": "MultiShot",
+    "author": "mkaflowski",
+    "categories": ["Utilities"],
+    "dualScreen": true,
+    "additionalSettings": {}
+  },
+  {
+    "id": "com.flycast.emulator.dualscreen",
+    "url": "https://github.com/ItsRetroPup/flycast",
+    "name": "Flycast Dual Screen",
+    "author": "ItsRetroPup",
+    "categories": ["Emulator"],
+    "dualScreen": true,
+    "additionalSettings": {}
+  },
+  {
+    "id": "com.thornotes",
+    "url": "https://github.com/xade93/thornote",
+    "name": "ThorNotes",
+    "author": "xade93",
+    "categories": ["Utilities"],
+    "dualScreen": true,
+    "additionalSettings": {}
+  },
+  {
+    "id": "com.fabianzettl.konsoru",
+    "url": "https://github.com/FabianZettl/konsoru-launcher-releases",
+    "name": "Konsoru",
+    "author": "FabianZettl",
+    "categories": ["Frontend"],
+    "additionalSettings": {}
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",

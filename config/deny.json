@@ -63,6 +63,31 @@
     "packs": ["single"]
   },
   {
+    "url": "https://github.com/stormpanda/better-dual-screen-assistant",
+    "reason": "Replaces the stock dual-screen assistant on the AYN Thor and Retroid Pocket Duo; it has no use on one display.",
+    "packs": ["single"]
+  },
+  {
+    "url": "https://github.com/denissteinhorst/thor-back-button-hero",
+    "reason": "An AYN Thor back-button and screen-switching tool; its FAQ says other devices install it but get little from it.",
+    "packs": ["single"]
+  },
+  {
+    "url": "https://github.com/mkaflowski/MultiShot",
+    "reason": "Captures several displays in one screenshot, which a one-display device does not need.",
+    "packs": ["single"]
+  },
+  {
+    "url": "https://github.com/ItsRetroPup/flycast",
+    "reason": "Adds a second-screen VMU view to Flycast; on one display it is plain Flycast, which the single pack already carries.",
+    "packs": ["single"]
+  },
+  {
+    "url": "https://github.com/xade93/thornote",
+    "reason": "A bottom-screen notebook that captures the top screen; on one display it loses that purpose.",
+    "packs": ["single"]
+  },
+  {
     "url": "https://github.com/Thor-Wayfinder/thor-wayfinder",
     "reason": "An AYN Thor second-screen tool with no use on one display.",
     "packs": ["single"]
