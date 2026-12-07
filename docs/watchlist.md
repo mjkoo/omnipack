@@ -411,6 +411,24 @@ they are not re-proposed unless something material changes.
   An MIT Android frontend for the Zakuro 3DS recompiler, with nightly
   prereleases beside its versioned APK releases and little outside use.
   Promote when it has outside use.
+- **Banners-Turnip** - https://github.com/The412Banner/Banners-Turnip.
+  Automated Mesa Turnip builds for Adreno GPUs in adrenotools zips, with public
+  build scripts, from an author with upstream Mesa commits. It tracks the
+  StevenMXZ builds already in the packs and publishes several releases a day,
+  so a track-only entry would notify constantly. Promote if it moves to
+  periodic or stable releases.
+- **TurnipZ (turnip-sd865-z)** - https://github.com/AlexSanz0902/turnip-sd865-z.
+  An AI-assisted Turnip build aimed at the Adreno 650 and 740, tested on the
+  Retroid Pocket 5 and AYN Thor, in adrenotools zips. The repository carries
+  only a README and the releases, not its patches or build script. Promote when
+  it publishes its patches or build script, or has a sustained history and
+  community recommendation.
+- **turnip-faux123-driver** - https://github.com/faux123/turnip-faux123-driver.
+  A Turnip build for the Adreno 830 (Odin 3) from a long-standing kernel
+  developer, in adrenotools zips. Its patches and build live in a private
+  companion repository, uptake is low, and the StevenMXZ builds already cover
+  the Adreno 8xx. Promote when its patches are public or it gains clear
+  community adoption.
 
 ## Declined
 
@@ -480,3 +498,15 @@ they are not re-proposed unless something material changes.
 - **Recompa** - https://github.com/kalasyan/recompa. A port store that installs
   and deletes third-party apps from a catalog its author controls; port stores
   are out of scope, since they duplicate what the packs do with broader reach.
+- **K11MCH1/AdrenoToolsDrivers** - https://github.com/K11MCH1/AdrenoToolsDrivers.
+  Releases have stopped and its build workflows were removed, and it bundles
+  Qualcomm driver blobs extracted from devices; the StevenMXZ builds replace it.
+- **Weab-chan/freedreno_turnip-CI** - https://github.com/Weab-chan/freedreno_turnip-CI.
+  A Turnip build script whose releases have stopped; the StevenMXZ and
+  whitebelyash builds in the packs continue it.
+- **Qualcomm 8 Elite driver repackagers** - https://github.com/crueter/GameHub-8Elite-Drivers,
+  https://github.com/zoerakk/qualcomm-adreno-driver. Proprietary driver blobs
+  pulled from GameHub's CDN, whose app is excluded on provenance.
+- **Balemunis-Aurora** - https://github.com/Balemuni/Balemunis-Aurora. A
+  Turnip build with unverifiable claims, no published source and no recent
+  releases.
