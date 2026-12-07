@@ -532,6 +532,13 @@
     }
   },
   {
+    "url": "https://github.com/Lazaer-YZY/ff13-lr-recomp",
+    "patch": {
+      "id": "com.lrrecomp.android",
+      "name": "Lightning Returns: Final Fantasy XIII (ff13-lr-recomp)"
+    }
+  },
+  {
     "url": "https://github.com/lucdubois/KnightOfLodisRecomp",
     "patch": {
       "id": "com.totkol.game"

@@ -195,10 +195,6 @@
     "reason": "A days-old project sharing FF7Recomp's unencrypted Steam token storage, undigested self-updater and third-party APK installer, plus all-files storage; revisit once it has a sustained history."
   },
   {
-    "url": "https://github.com/Lazaer-YZY/ff13-lr-recomp",
-    "reason": "A brand-new pseudonymous account publishing snapshot commits with little outside use, requesting all-files storage; revisit once it has a sustained history."
-  },
-  {
     "url": "https://github.com/SirTobyGirl/Chronicle-Dual-Screen",
     "reason": "Publishes no APK or release, only source to build yourself, so Obtainium has nothing to install."
   },
