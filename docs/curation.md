@@ -139,10 +139,12 @@ version name.
 
 Ratchet & Clank: A Crack in Time (RACiT) ships its APK inside
 `RACiT_Android_<version>.zip`, beside desktop launcher zips, so its overlay
-record sets `includeZips` and names that zip, as Halo does. It sets
-`fallbackToOlderReleases: false`, because older releases ship the Android build
-as a 7z or not at all, and `versionDetection: false`, because the APK's version
-name does not follow the release tags.
+record sets `includeZips` and names that zip, as Halo does. Many releases carry
+only the desktop launchers, so it keeps fallback to older releases on: Obtainium
+walks back to the newest release whose assets match the filter, which skips the
+early releases that ship the Android build as a 7z. It sets
+`versionDetection: false`, because the APK's version name does not follow the
+release tags.
 
 Thor XIV Companion and Legacy Trilogy (LegacyTrilogy-Thor) set only
 `versionDetection: false` in their overlay records: Thor XIV Companion's APK
