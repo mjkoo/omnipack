@@ -563,7 +563,6 @@
       "additionalSettings": {
         "apkFilterRegEx": "^RACiT_Android_.*[.]zip$",
         "includeZips": true,
-        "fallbackToOlderReleases": false,
         "versionDetection": false
       }
     }
