@@ -317,15 +317,6 @@
     "additionalSettings": {}
   },
   {
-    "id": "dev.nxnative.android.peanuts",
-    "url": "https://github.com/igawa6/peanuts-native",
-    "name": "Peanuts Native",
-    "author": "igawa6",
-    "categories": ["Emulator"],
-    "dualScreen": true,
-    "additionalSettings": {}
-  },
-  {
     "id": "io.github.sansnope.marathonrecomp.android",
     "url": "https://github.com/SansNope/MarathonRecomp-Android",
     "name": "Sonic the Hedgehog 2006 (Marathon Recompiled)",
