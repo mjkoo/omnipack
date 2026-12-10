@@ -747,6 +747,13 @@
     "additionalSettings": {"trackOnly": true}
   },
   {
+    "id": "org.supermetroid.rebirth",
+    "url": "https://github.com/MrJackSpade/SuperMetroidDecomp",
+    "name": "Super Metroid (Rebirth)",
+    "author": "MrJackSpade",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
