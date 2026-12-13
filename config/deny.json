@@ -88,6 +88,11 @@
     "packs": ["single"]
   },
   {
+    "url": "https://github.com/mrmushrooms11/RCTDS",
+    "reason": "An OpenRCT2 build that moves menus and construction tools to the second screen; on one display it duplicates OpenRCT2, which the single pack already carries.",
+    "packs": ["single"]
+  },
+  {
     "url": "https://github.com/Thor-Wayfinder/thor-wayfinder",
     "reason": "An AYN Thor second-screen tool with no use on one display.",
     "packs": ["single"]

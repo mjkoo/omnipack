@@ -754,6 +754,66 @@
     "categories": ["Decomps/Recomps"]
   },
   {
+    "id": "io.github.itsretropup.boomdroid",
+    "url": "https://github.com/ItsRetroPup/BoomDroid",
+    "name": "BoomDroid",
+    "author": "ItsRetroPup",
+    "categories": ["PC Ports"]
+  },
+  {
+    "id": "com.borderlands.recomp",
+    "url": "https://github.com/james2doyle/borderlands-2-android-recomp",
+    "name": "Borderlands 2 (borderlands-2-android-recomp)",
+    "author": "james2doyle",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "com.arkhamrecomp.port",
+    "url": "https://github.com/Plastiquewind/BatmanArkhamCityRecomp",
+    "name": "Batman: Arkham City (BatmanArkhamCityRecomp)",
+    "author": "Plastiquewind",
+    "categories": ["PC Ports"]
+  },
+  {
+    "id": "dev.thor.fn3",
+    "url": "https://github.com/Maddex712/fnaf3-redone",
+    "name": "Five Nights at Freddy's 3 (FNaF 3 Redone)",
+    "author": "Maddex712",
+    "categories": ["PC Emulation"],
+    "dualScreen": true
+  },
+  {
+    "id": "io.openrct2.thor",
+    "url": "https://github.com/mrmushrooms11/RCTDS",
+    "name": "RollerCoaster Tycoon (RCTDS)",
+    "author": "mrmushrooms11",
+    "categories": ["PC Ports"],
+    "dualScreen": true
+  },
+  {
+    "id": "com.lazaer.ds3",
+    "url": "https://github.com/Lazaer-YZY/ds3-recomp",
+    "name": "Dark Souls III (ds3-recomp)",
+    "author": "Lazaer-YZY",
+    "categories": ["Decomps/Recomps"],
+    "dualScreen": true
+  },
+  {
+    "id": "org.torchlight2.port",
+    "url": "https://github.com/Desm0nt/torchlight2-port",
+    "name": "Torchlight II (Torchlight II Mobile)",
+    "author": "Desm0nt",
+    "categories": ["Emulator"],
+    "additionalSettings": {"apkFilterRegEx": "^(?!.*-android10[.]apk$).*[.]apk$"}
+  },
+  {
+    "id": "org.pillars.mobile",
+    "url": "https://github.com/Desm0nt/pillars-of-eternity-port",
+    "name": "Pillars of Eternity (Pillars of Eternity Mobile)",
+    "author": "Desm0nt",
+    "categories": ["Emulator"]
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
