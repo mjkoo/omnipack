@@ -267,8 +267,9 @@ they are not re-proposed unless something material changes.
   brand-new account, tested mainly on the AYN Thor. Releases carry one large APK
   bundling a texture pack, and asset names have changed between releases. An
   in-app updater installs the full APK after checking its package, build number
-  and signing key. Promote when source is published or the account has a
-  sustained history, and the asset name and package id hold.
+  and signing key. A catalog lists it, so it is denied meanwhile. Promote, by
+  removing the denial and categorizing it, when source is published or the
+  account has a sustained history, and the asset name and package id hold.
 - **Duo Launcher** - https://github.com/GenKnot/DuoLauncher.
   An MIT dual-screen 3DS-style launcher for the Retroid Pocket Duo from a new
   Android author, with one APK per release signed with a locally generated key.
@@ -383,24 +384,28 @@ they are not re-proposed unless something material changes.
 - **Final Fantasy VI (AtmaRecomp)** - https://github.com/GeigeeTech/AtmaRecomp.
   A GPL static recomp of the Steam release with a dual-screen companion and mod
   launcher, from a brand-new history of rapid releases with prerelease variants
-  beside them. It requests all-files storage. Promote when the history is
-  sustained.
+  beside them. It requests all-files storage. A catalog lists it, so it is
+  denied meanwhile. Promote, by removing the denial and categorizing it, when
+  the history is sustained.
 - **OMORI (OmoriDS)** - https://github.com/Plus-Cloud/OmoriDS.
   A native dual-screen port with no stated license and a brand-new history. It
   signs in to Steam to download the game, requests all-files storage and
-  package installation, and updates itself. Promote when a license is stated
-  and the history is sustained.
+  package installation, and updates itself. A catalog lists it, so it is denied
+  meanwhile. Promote, by removing the denial and categorizing it, when a license
+  is stated and the history is sustained.
 - **Tomb Raider I-III Remastered (Thor Raider)** - https://github.com/NiceKaleido/Thor-Raider-1-3.
   A dual-screen port that translates the Steam build's x86-64 code on the
   device, with no stated license and a brand-new history. It requests all-files
-  storage and package installation. Promote when a license is stated and the
-  history is sustained.
+  storage and package installation. A catalog lists it, so it is denied
+  meanwhile. Promote, by removing the denial and categorizing it, when a license
+  is stated and the history is sustained.
 - **Super Smash Bros. Brawl (BrawlRecompiled-Android)** - https://github.com/RenaeTheRaven/BrawlRecompiled-Android.
   A WiiCompiled-based recomp whose released APK is an on-device builder that
   compiles the game from the user's disc, with no license at the repository
   root and a brand-new history; APKs from its PC builder are signed with a
-  different key. Promote when the history is sustained and the package id and
-  signing are settled.
+  different key. A catalog lists it, so it is denied meanwhile. Promote, by
+  removing the denial and categorizing it, when the history is sustained and
+  the package id and signing are settled.
 - **hakuX DS** - https://github.com/iosue-iulianus/hakux-ds.
   A dual-screen fork of hakuX, which is in both packs, from the RetroDS author,
   that puts ESPN NFL 2K5's playbook on the second screen, with its own package

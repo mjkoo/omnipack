@@ -246,5 +246,25 @@
   {
     "url": "https://github.com/elliott-groves/peanuts-native",
     "reason": "A one-person fork of Peanuts Native, which both packs carry, whose releases are all prerelease test builds for a third-party online service."
+  },
+  {
+    "url": "https://github.com/GhostScitSMT/Shadow-of-the-Colossus-Android-Port",
+    "reason": "A closed-source port from a brand-new account whose release asset names have changed between releases; revisit once source is published or the account has a sustained history."
+  },
+  {
+    "url": "https://github.com/GeigeeTech/AtmaRecomp",
+    "reason": "A days-old recomp with rapid releases, prerelease variants and all-files storage; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/Plus-Cloud/OmoriDS",
+    "reason": "A days-old port with no stated license that signs in to Steam and requests all-files storage and package installation for a self-updater; revisit once a license is stated and the history is sustained."
+  },
+  {
+    "url": "https://github.com/NiceKaleido/Thor-Raider-1-3",
+    "reason": "A days-old port with no stated license that requests all-files storage and package installation; revisit once a license is stated and the history is sustained."
+  },
+  {
+    "url": "https://github.com/RenaeTheRaven/BrawlRecompiled-Android",
+    "reason": "A days-old on-device builder with no stated license whose package id and signing are not settled; revisit once the history is sustained and both hold."
   }
 ]
