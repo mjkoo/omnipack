@@ -791,14 +791,6 @@
     "dualScreen": true
   },
   {
-    "id": "com.lazaer.ds3",
-    "url": "https://github.com/Lazaer-YZY/ds3-recomp",
-    "name": "Dark Souls III (ds3-recomp)",
-    "author": "Lazaer-YZY",
-    "categories": ["Decomps/Recomps"],
-    "dualScreen": true
-  },
-  {
     "id": "org.torchlight2.port",
     "url": "https://github.com/Desm0nt/torchlight2-port",
     "name": "Torchlight II (Torchlight II Mobile)",
