@@ -596,5 +596,41 @@
     "patch": {
       "id": "com.ebthor.app"
     }
+  },
+  {
+    "url": "https://github.com/CHADALAK1/FFX-Dual",
+    "patch": {
+      "id": "com.ps2native.ffx"
+    }
+  },
+  {
+    "url": "https://github.com/ausnick2001/OpenFF3-Enhanced",
+    "patch": {
+      "id": "com.openff.ff3enhanced"
+    }
+  },
+  {
+    "url": "https://github.com/Lazaer-YZY/ds3-recomp",
+    "patch": {
+      "id": "com.lazaer.ds3"
+    }
+  },
+  {
+    "url": "https://github.com/minic00pers/TwiceBaked",
+    "patch": {
+      "id": "com.twicebaked.launcher"
+    }
+  },
+  {
+    "url": "https://github.com/RetroWave64/re2-recomp",
+    "patch": {
+      "id": "com.re2thor.game.ondevice"
+    }
+  },
+  {
+    "url": "https://github.com/RetroWave64/re3-recomp",
+    "patch": {
+      "id": "com.re3thor.game.ondevice"
+    }
   }
 ]
