@@ -8,6 +8,10 @@
     "reason": "Replace the legacy Ghostship Android fork with the maintained official release."
   },
   {
+    "url": "https://github.com/gabew100/GR2port-android",
+    "reason": "An archived Android fork of GR2port; extras track the official Android build from the upstream project instead."
+  },
+  {
     "url": "https://github.com/Raekwon1603/super_metroid-android",
     "reason": "Retire the reviewed old Super Metroid builds from BBoi and codm; dual-screen devices use MetroidArch."
   },

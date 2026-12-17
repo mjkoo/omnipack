@@ -146,6 +146,13 @@ early releases that ship the Android build as a 7z. It sets
 `versionDetection: false`, because the APK's version name does not follow the
 release tags.
 
+Gravity Rush 2 (GR2port) ships its APK inside a zip whose name ends in
+`.Android.zip`, beside one zip per desktop system, so it sets `includeZips` and
+names that ending, as Ghostship does. Early releases carry no Android zip, and
+fallback to older releases, left at its default, skips them. It sets
+`versionDetection: false`, because the APK's version name is a build date and
+commit, not the release tag.
+
 Thor XIV Companion and Legacy Trilogy (LegacyTrilogy-Thor) set only
 `versionDetection: false` in their overlay records: Thor XIV Companion's APK
 carries its own version line apart from the plugin-driven release tags, and

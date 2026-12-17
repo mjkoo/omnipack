@@ -568,12 +568,6 @@
     }
   },
   {
-    "url": "https://github.com/gabew100/GR2port-android",
-    "patch": {
-      "id": "org.gr2port.android"
-    }
-  },
-  {
     "url": "https://github.com/PhyroPhyro/thor-xiv-companion",
     "patch": {
       "id": "com.phyro.thorxiv",

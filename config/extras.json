@@ -797,6 +797,18 @@
     "categories": ["Emulator"]
   },
   {
+    "id": "io.github.junminlee2004.gr2port",
+    "url": "https://github.com/junminlee2004/GR2port",
+    "name": "Gravity Rush 2 (GR2port)",
+    "author": "junminlee2004",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "apkFilterRegEx": "[.]Android[.]zip$",
+      "includeZips": true,
+      "versionDetection": false
+    }
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
