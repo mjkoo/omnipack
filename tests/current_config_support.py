@@ -16,7 +16,7 @@ from omnipack.source_catalog import render_catalog
 from omnipack.source_registry import GENERATED
 from omnipack.sources import bboi, generated, rjny
 from omnipack.sources.extras import fetch as fetch_extras
-from tests.http_support import FakeHttp
+from tests.http_support import FakeHttp, branch_archive
 
 ROOT = Path(__file__).parents[1]
 CAPTURED = ROOT / "tests/fixtures/reconciliation"
@@ -54,15 +54,19 @@ def build_current_configuration() -> CurrentConfiguration:
         f"{sources['bboi']['codeberg_repo']}/releases/latest"
     )
     rjny_url = (
-        f"https://raw.githubusercontent.com/{sources['rjny']['repo']}/"
-        f"{sources['rjny']['branch']}/{sources['rjny']['path']}"
+        f"https://codeload.github.com/{sources['rjny']['repo']}/tar.gz/"
+        f"refs/heads/{sources['rjny']['branch']}"
     )
+    rjny_files = {
+        f"{sources['rjny']['path']}/{index:03}.json": record
+        for index, record in enumerate(load_json(CAPTURED / "rjny.json")["apps"])
+    }
     http = FakeHttp(
         {
             bboi_api: json.dumps(release),
             standard_url: (CAPTURED / "bboi-standard.json").read_text(),
             dual_url: (CAPTURED / "bboi-dual.json").read_text(),
-            rjny_url: (CAPTURED / "rjny.json").read_text(),
+            rjny_url: branch_archive(rjny_files),
         }
     )
     extras = load_json(ROOT / "config/extras.json")

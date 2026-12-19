@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import json
 import shutil
-from collections.abc import Callable
+from collections.abc import Callable, Mapping, Sequence
 from email.message import Message
 from pathlib import Path
 from typing import Any
@@ -31,7 +31,7 @@ from omnipack.sources import (
 )
 from omnipack.sources.generated import fetch_generated
 from omnipack.urls import normalize_project_url
-from tests.http_support import FakeHttp
+from tests.http_support import FakeHttp, branch_archive
 
 FIXTURES = Path(__file__).parent / "fixtures"
 
@@ -40,16 +40,25 @@ def fixture(name: str) -> str:
     return (FIXTURES / name).read_text(encoding="utf-8")
 
 
-def test_rjny_applies_export_flags_and_ignores_presentation_overrides() -> None:
-    url = "https://raw.githubusercontent.com/RJNY/Obtainium-Emulation-Pack/main/src/applications.json"
-    apps = rjny.fetch(
-        FakeHttp({url: fixture("rjny-applications.json")}),
-        {
-            "repo": "RJNY/Obtainium-Emulation-Pack",
-            "branch": "main",
-            "path": "src/applications.json",
-        },
+RJNY_URL = "https://codeload.github.com/o/r/tar.gz/refs/heads/main"
+
+
+def _fetch_rjny(records: Sequence[Mapping[str, object]]) -> list[App]:
+    archive = branch_archive(
+        {f"src/apps/{index:03}.json": record for index, record in enumerate(records)}
     )
+    return rjny.fetch(
+        FakeHttp({RJNY_URL: archive}),
+        {"repo": "o/r", "branch": "main", "path": "src/apps"},
+    )
+
+
+def _rjny_fixture() -> list[dict[str, object]]:
+    return json.loads(fixture("rjny-applications.json"))["apps"]
+
+
+def test_rjny_applies_export_flags_and_ignores_presentation_overrides() -> None:
+    apps = _fetch_rjny(_rjny_fixture())
     cemu = [app for app in apps if app.id == "info.cemu.cemu"]
     assert {(app.dual_screen, app.url) for app in cemu} == {
         (False, "https://github.com/SSimco/Cemu"),
@@ -61,15 +70,7 @@ def test_rjny_applies_export_flags_and_ignores_presentation_overrides() -> None:
 
 
 def test_rjny_cemu_builds_at_two_urls_form_two_url_families_in_both_packs() -> None:
-    url = "https://raw.githubusercontent.com/RJNY/Obtainium-Emulation-Pack/main/src/applications.json"
-    apps = rjny.fetch(
-        FakeHttp({url: fixture("rjny-applications.json")}),
-        {
-            "repo": "RJNY/Obtainium-Emulation-Pack",
-            "branch": "main",
-            "path": "src/applications.json",
-        },
-    )
+    apps = _fetch_rjny(_rjny_fixture())
     cemu = [app for app in apps if app.id == "info.cemu.cemu"]
     result = compose(
         cemu,
@@ -95,7 +96,6 @@ def test_rjny_cemu_builds_at_two_urls_form_two_url_families_in_both_packs() -> N
 
 
 def test_rjny_standard_only_and_dual_only_builds_at_one_url_split_by_kind() -> None:
-    url = "https://raw.githubusercontent.com/fixture/rjny/main/apps.json"
     project = "https://github.com/example/app"
 
     def record(package_id: str, meta: dict[str, object]) -> dict[str, object]:
@@ -109,15 +109,11 @@ def test_rjny_standard_only_and_dual_only_builds_at_one_url_split_by_kind() -> N
             "meta": meta,
         }
 
-    catalog = {
-        "apps": [
+    apps = _fetch_rjny(
+        [
             record("org.example.app", {"includeInDualScreen": False}),
             record("org.example.app.dual", {"includeInStandard": False}),
         ]
-    }
-    apps = rjny.fetch(
-        FakeHttp({url: json.dumps(catalog)}),
-        {"repo": "fixture/rjny", "branch": "main", "path": "apps.json"},
     )
     assert {(app.id, app.dual_screen) for app in apps} == {
         ("org.example.app", False),
@@ -142,7 +138,6 @@ def test_rjny_standard_only_and_dual_only_builds_at_one_url_split_by_kind() -> N
 def test_rjny_standard_only_build_reaches_dual_when_its_family_has_no_dual_build() -> (
     None
 ):
-    url = "https://raw.githubusercontent.com/fixture/rjny/main/apps.json"
     record = {
         "id": "org.example.app",
         "url": "https://github.com/example/app",
@@ -152,10 +147,7 @@ def test_rjny_standard_only_build_reaches_dual_when_its_family_has_no_dual_build
         "additionalSettings": {},
         "meta": {"includeInDualScreen": False},
     }
-    apps = rjny.fetch(
-        FakeHttp({url: json.dumps({"apps": [record]})}),
-        {"repo": "fixture/rjny", "branch": "main", "path": "apps.json"},
-    )
+    apps = _fetch_rjny([record])
     result = compose(
         apps,
         [],
@@ -173,15 +165,7 @@ def test_rjny_standard_only_build_reaches_dual_when_its_family_has_no_dual_build
 
 
 def test_rjny_matches_both_upstream_exports() -> None:
-    catalog_url = "https://raw.githubusercontent.com/RJNY/Obtainium-Emulation-Pack/main/src/applications.json"
-    apps = rjny.fetch(
-        FakeHttp({catalog_url: fixture("rjny-applications.json")}),
-        {
-            "repo": "RJNY/Obtainium-Emulation-Pack",
-            "branch": "main",
-            "path": "src/applications.json",
-        },
-    )
+    apps = _fetch_rjny(_rjny_fixture())
     single, dual = (
         {(entry["id"], entry["url"]) for entry in json.loads(fixture(name))["apps"]}
         for name in ("rjny-single.json", "rjny-dual.json")
@@ -196,29 +180,29 @@ def test_rjny_matches_both_upstream_exports() -> None:
 def test_rjny_rejects_empty_location_and_malformed_source_type() -> None:
     with pytest.raises(SourceError, match="rjny"):
         rjny.fetch(FakeHttp({}), {"repo": "", "branch": "main", "path": "x"})
-    record = json.loads(fixture("rjny-applications.json"))
-    record["apps"][0]["overrideSource"] = ["GitHub"]
-    url = "https://raw.githubusercontent.com/r/main/p"
+    records = _rjny_fixture()
+    records[0]["overrideSource"] = ["GitHub"]
     with pytest.raises(SourceError, match=r"rjny.*malformed source type \['GitHub'\]"):
+        _fetch_rjny(records)
+    moved = branch_archive(
+        {"src/applications.json": {"apps": records}, "src/apps/nested/a.json": {}}
+    )
+    with pytest.raises(SourceError, match="rjny: no app files under src/apps"):
         rjny.fetch(
-            FakeHttp({url: json.dumps(record)}),
-            {"repo": "r", "branch": "main", "path": "p"},
+            FakeHttp({RJNY_URL: moved}),
+            {"repo": "o/r", "branch": "main", "path": "src/apps"},
         )
 
 
 def test_upstream_record_keeps_a_source_type_without_defaults() -> None:
     declared = "Codeberg"
-    url = "https://raw.githubusercontent.com/r/main/p"
     record = {
         "id": "app.test",
         "name": "Example",
         "url": "https://codeberg.org/owner/repo",
         "overrideSource": declared,
     }
-    [app] = rjny.fetch(
-        FakeHttp({url: json.dumps({"apps": [record]})}),
-        {"repo": "r", "branch": "main", "path": "p"},
-    )
+    [app] = _fetch_rjny([record])
     assert app.source_type == declared
 
 
@@ -261,14 +245,6 @@ def _record_with(field: str, value: object) -> dict[str, object]:
         "overrideSource": "GitHub",
         field: value,
     }
-
-
-def _fetch_rjny(records: list[dict[str, object]]) -> list[App]:
-    url = "https://raw.githubusercontent.com/r/main/p"
-    return rjny.fetch(
-        FakeHttp({url: json.dumps({"apps": records})}),
-        {"repo": "r", "branch": "main", "path": "p"},
-    )
 
 
 def _fetch_bboi(
@@ -985,7 +961,7 @@ def test_build_ingestion_failure_leaves_existing_outputs_untouched(
     assert cli.main(["build"]) == 1
     assert "rjny" in capsys.readouterr().err
     assert requests and set(requests) == {
-        "https://raw.githubusercontent.com/RJNY/Obtainium-Emulation-Pack/main/src/applications.json"
+        "https://codeload.github.com/RJNY/Obtainium-Emulation-Pack/tar.gz/refs/heads/main"
     }
     assert {path.name: path.read_bytes() for path in dist.iterdir()} == before
     report = json.loads((tmp_path / ".build/report.json").read_text())
@@ -999,7 +975,7 @@ def test_build_ingestion_failure_leaves_existing_outputs_untouched(
     assert report["changes"] is None
     assert "rjny" in report["error"]
     assert (
-        "failed after" if failure == "unreachable" else "Expecting value"
+        "failed after" if failure == "unreachable" else "not a gzip file"
     ) in report["error"]
 
 
@@ -1037,17 +1013,13 @@ def test_extras_derives_only_unambiguous_source_types(
 
 @pytest.mark.parametrize("declared", [SourceType.GITHUB, SourceType.HTML])
 def test_upstream_declared_source_type_is_preserved(declared: SourceType) -> None:
-    url = "https://raw.githubusercontent.com/r/main/p"
     record = {
         "id": "app.test",
         "name": "Example",
         "url": "https://github.com/owner/repo",
         "overrideSource": declared.value,
     }
-    apps = rjny.fetch(
-        FakeHttp({url: json.dumps({"apps": [record]})}),
-        {"repo": "r", "branch": "main", "path": "p"},
-    )
+    apps = _fetch_rjny([record])
     assert len(apps) == 1
     assert all(app.source_type == declared for app in apps)
 
