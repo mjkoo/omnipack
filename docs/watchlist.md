@@ -450,13 +450,6 @@ they are not re-proposed unless something material changes.
   only the all-files storage and vibrate permissions. Its README describes it
   as a test version, with the in-game APK still in progress. Promote when the
   README no longer describes it as a test version.
-- **Super Mario 3D Land (3DNewLand)** - https://github.com/gminustwo/3DNewLand.
-  A GPL static recomp of the 3DS game from the msr2ds author, whose work is in
-  the packs, with one Android APK per release beside desktop builds under a key
-  that has held across releases, and only the vibrate and internet
-  permissions. The game code is built on a computer and copied over, and its
-  release notes call the Android app experimental with very little testing on
-  devices. Promote when the releases report Android tested on devices.
 
 ## Declined
 
