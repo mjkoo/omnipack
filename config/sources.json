@@ -2,7 +2,7 @@
   "rjny": {
     "repo": "RJNY/Obtainium-Emulation-Pack",
     "branch": "main",
-    "path": "src/applications.json"
+    "path": "src/apps"
   },
   "bboi": {
     "codeberg_repo": "BBoi34/Obtainium-Recomp-Decomp",
