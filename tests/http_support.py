@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import io
 import json
+import tarfile
 import urllib.error
 import urllib.request
 from email.message import Message
@@ -58,3 +60,16 @@ class RoutedTransport:
         else:
             body = json.dumps(answer).encode()
         return HttpResponse(request.full_url, 200, Message(), body)
+
+
+def branch_archive(files: dict[str, object], top: str = "repo-main") -> bytes:
+    """Pack JSON-serializable `files`, keyed by repository path, as a
+    codeload-style gzipped tarball nested under one `top` folder."""
+    buffer = io.BytesIO()
+    with tarfile.open(fileobj=buffer, mode="w:gz") as tar:
+        for path, value in files.items():
+            data = json.dumps(value).encode()
+            member = tarfile.TarInfo(f"{top}/{path}")
+            member.size = len(data)
+            tar.addfile(member, io.BytesIO(data))
+    return buffer.getvalue()

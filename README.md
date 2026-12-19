@@ -372,7 +372,7 @@ in place.
 
 ## Sources and credits
 
-- [RJNY's source JSON](https://github.com/RJNY/Obtainium-Emulation-Pack/blob/main/src/applications.json).
+- [RJNY's per-app source JSON](https://github.com/RJNY/Obtainium-Emulation-Pack/tree/main/src/apps).
 - BBoi34's standard and dual-screen release JSON, from the
   [latest Obtainium-Recomp-Decomp release](https://codeberg.org/BBoi34/Obtainium-Recomp-Decomp/releases/latest).
 - [codm2000's project catalog](https://github.com/codm2000/Dual-Screen-Games).

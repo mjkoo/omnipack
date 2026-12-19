@@ -18,7 +18,7 @@ from omnipack.model import App, Provenance, Source, SourceType, Variant
 from omnipack.overlay import ComposedApp
 from omnipack.report_model import Status
 from omnipack.sources import IngestionReport
-from tests.http_support import RoutedTransport
+from tests.http_support import RoutedTransport, branch_archive
 from tests.test_build import write_config
 from tests.test_composition_policy import candidate as policy_candidate
 from tests.test_composition_policy import policy, rule
@@ -40,7 +40,7 @@ def test_verify_missing_inputs_fails_and_report_displays_failure(
     assert main(["report"]) == 0
 
 
-def write_fixture_pipeline(root: Path) -> dict[str, str]:
+def write_fixture_pipeline(root: Path) -> dict[str, str | bytes]:
     """Write a fixture configuration and return the upstream responses it needs."""
     (root / "README.md").write_bytes(
         b"<!-- omnipack:catalog:start -->\n<!-- omnipack:catalog:end -->\n"
@@ -48,7 +48,7 @@ def write_fixture_pipeline(root: Path) -> dict[str, str]:
     config = root / "config"
     config.mkdir()
     source_config = {
-        "rjny": {"repo": "fixture/rjny", "branch": "main", "path": "apps.json"},
+        "rjny": {"repo": "fixture/rjny", "branch": "main", "path": "src/apps"},
         "bboi": {
             "codeberg_repo": "fixture/bboi",
             "single_asset_pattern": "single-*.json",
@@ -95,8 +95,8 @@ def write_fixture_pipeline(root: Path) -> dict[str, str]:
         "overrideSource": "HTML",
     }
     return {
-        "https://raw.githubusercontent.com/fixture/rjny/main/apps.json": json.dumps(
-            {"apps": [record]}
+        "https://codeload.github.com/fixture/rjny/tar.gz/refs/heads/main": (
+            branch_archive({"src/apps/fixture.json": record})
         ),
         "https://codeberg.org/api/v1/repos/fixture/bboi/releases/latest": json.dumps(
             {
@@ -128,13 +128,17 @@ def changed(*ids: str) -> list[dict[str, str]]:
     return [{"id": id_, "url": FIXTURE_URLS[id_]} for id_ in ids]
 
 
+def _body(value: str | bytes) -> bytes:
+    return value if isinstance(value, bytes) else value.encode()
+
+
 def fixture_transport(
-    responses: dict[str, str],
+    responses: dict[str, str | bytes],
 ) -> Callable[[HttpClient, Request, float], HttpResponse]:
     def transport(
         _client: HttpClient, request: Request, _timeout: float
     ) -> HttpResponse:
-        body = responses[request.full_url].encode()
+        body = _body(responses[request.full_url])
         return HttpResponse(request.full_url, 200, Message(), body)
 
     return transport
@@ -222,7 +226,7 @@ def test_build_runs_the_real_pipeline_with_transport_only_fixtures(
         _client: HttpClient, request: Request, _timeout: float
     ) -> HttpResponse:
         requested.append(request.full_url)
-        body = responses[request.full_url].encode()
+        body = _body(responses[request.full_url])
         return HttpResponse(request.full_url, 200, Message(), body)
 
     if invalid_gate:
@@ -324,7 +328,7 @@ def test_guarded_extras_field_fails_build_and_preserves_outputs(
     def transport(
         _client: HttpClient, request: Request, _timeout: float
     ) -> HttpResponse:
-        body = responses[request.full_url].encode()
+        body = _body(responses[request.full_url])
         return HttpResponse(request.full_url, 200, Message(), body)
 
     monkeypatch.setattr(HttpClient, "_urllib_transport", transport)
@@ -1183,7 +1187,7 @@ def test_build_fetches_catalogs_without_credentials(
         _client: HttpClient, request: Request, _timeout: float
     ) -> HttpResponse:
         requests.append(request)
-        body = responses[request.full_url].encode()
+        body = _body(responses[request.full_url])
         return HttpResponse(request.full_url, 200, Message(), body)
 
     monkeypatch.setattr(HttpClient, "_urllib_transport", transport)
@@ -1325,7 +1329,7 @@ def test_failed_upstream_fetch_fails_build_and_keeps_published_outputs(
         tmp_path / "README.md",
     ]
     before = [path.read_bytes() for path in published]
-    failing = "https://raw.githubusercontent.com/fixture/rjny/main/apps.json"
+    failing = "https://codeload.github.com/fixture/rjny/tar.gz/refs/heads/main"
     serve = fixture_transport(responses)
 
     def transport(client: HttpClient, request: Request, timeout: float) -> HttpResponse:
