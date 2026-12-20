@@ -723,13 +723,6 @@
     }
   },
   {
-    "id": "io.github.rfandango.azahar",
-    "url": "https://github.com/rfandango/azahar-rf",
-    "name": "Azahar RF",
-    "author": "rfandango",
-    "categories": ["Emulator"]
-  },
-  {
     "id": "1132895025",
     "url": "https://github.com/whitebelyash/AdrenoToolsDrivers",
     "name": "whitebelyash Turnip Drivers",
