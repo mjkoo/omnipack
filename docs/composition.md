@@ -162,9 +162,9 @@ whether the app adds a second screen:
 
 - **Emulator**: an emulator core runs the original binary, including a fork
   built around one game.
-- **Decomps/Recomps**: native code rebuilt from a console or handheld version
-  of a game, by decompilation, static recompilation or reverse-engineered
-  reimplementation.
+- **Decomps/Recomps**: native code rebuilt from a console, handheld or mobile
+  version of a game, by decompilation, static recompilation or
+  reverse-engineered reimplementation.
 - **PC Ports**: native code for a game whose port is built from its PC version:
   source ports, engine reimplementations, wrappers, and decompilations or
   recompilations of a PC executable.
