@@ -414,12 +414,14 @@ they are not re-proposed unless something material changes.
   different key. A catalog lists it, so it is denied meanwhile. Promote, by
   removing the denial and categorizing it, when the history is sustained and
   the package id and signing are settled.
-- **RetroDX (hakuX DS)** - https://github.com/iosue-iulianus/retrodx.
+- **RetroDX (formerly hakuX DS)** - https://github.com/iosue-iulianus/retrodx.
   A dual-screen fork of hakuX, which is in both packs, from the RetroDS author,
-  that puts ESPN NFL 2K5's playbook on the second screen, with its own package
-  id. Every release is a development prerelease. Being a one-game panel, it
-  would need a single-scoped denial. Promote when a release that is not a
-  prerelease carries the APK.
+  that puts ESPN NFL 2K5's playbook on the second screen. Its package id changed
+  with the rename, and releases are signed with a debug certificate that has
+  held across them. RetroDS hands games to it and installs it for that game, but
+  it runs on its own. Every release is a development prerelease. On one display
+  it behaves as hakuX, so it would need a single-scoped denial. Promote when a
+  release that is not a prerelease carries the APK.
 - **Zakuroishi** - https://github.com/Sekyleky/Zakuroishi.
   An Android frontend for the Zakuro 3DS recompiler whose emulator is MIT but
   whose interface in the published APKs is closed source, with nightly
@@ -482,8 +484,8 @@ they are not re-proposed unless something material changes.
   provenance is established.
 - **Max Payne 2 (mp2-androidevolved)** - https://github.com/codepdbh/mp2-androidevolved.
   A PC recomp from codepdbh, whose ports are in the packs, with an arm64 APK and
-  an experimental armv7 APK per release (so it would need an exclude filter)
-  and all-files storage for the user's PC game data. Its README calls it
+  an experimental armv7 APK per release and all-files storage for the user's PC
+  game data. Its README calls it
   experimental, played on one device only, with most of the campaign untested.
   Promote when the README reports the campaign playable.
 - **Hitman 2: Silent Assassin (hitman2-android-evolved)** - https://github.com/codepdbh/hitman2-android-evolved.

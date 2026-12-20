@@ -859,8 +859,7 @@
     "url": "https://github.com/codepdbh/nfsmwpc-recompiled",
     "name": "Need for Speed: Most Wanted (nfsmwpc-recompiled)",
     "author": "codepdbh",
-    "categories": ["PC Ports"],
-    "additionalSettings": {"apkFilterRegEx": "^(?!.*-armeabi-v7a[.]apk$).*[.]apk$"}
+    "categories": ["PC Ports"]
   },
   {
     "id": "com.dfdx047.bonfire",
