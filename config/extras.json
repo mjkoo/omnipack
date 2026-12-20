@@ -817,6 +817,59 @@
     "additionalSettings": {}
   },
   {
+    "id": "org.recompia.pkp",
+    "url": "https://github.com/Dittobyte/Recompia",
+    "name": "Pokémon Pokopia (Recompia)",
+    "author": "Dittobyte",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "com.arkhamoriginsrecomp.port",
+    "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp",
+    "name": "Batman: Arkham Origins (BatmanArkhamOriginsRecomp)",
+    "author": "Plastiquewind",
+    "categories": ["PC Ports"]
+  },
+  {
+    "id": "com.arkhamasylumrecomp.port",
+    "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp",
+    "name": "Batman: Arkham Asylum (BatmanArkhamAsylumRecomp)",
+    "author": "Plastiquewind",
+    "categories": ["PC Ports"]
+  },
+  {
+    "id": "com.ffdimensions.recomp",
+    "url": "https://github.com/ogdanimal/FFDimensions-Recomp",
+    "name": "Final Fantasy Dimensions: Recompiled",
+    "author": "ogdanimal",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "includePrereleases": true
+    }
+  },
+  {
+    "id": "com.nfscarbon.androidevolved",
+    "url": "https://github.com/codepdbh/nfscarbonpc-androidevolved",
+    "name": "Need for Speed: Carbon (nfscarbonpc-androidevolved)",
+    "author": "codepdbh",
+    "categories": ["PC Ports"]
+  },
+  {
+    "id": "com.nfsmw.androidevolved",
+    "url": "https://github.com/codepdbh/nfsmwpc-recompiled",
+    "name": "Need for Speed: Most Wanted (nfsmwpc-recompiled)",
+    "author": "codepdbh",
+    "categories": ["PC Ports"],
+    "additionalSettings": {"apkFilterRegEx": "^(?!.*-armeabi-v7a[.]apk$).*[.]apk$"}
+  },
+  {
+    "id": "com.dfdx047.bonfire",
+    "url": "https://github.com/dfdx047/Bonfire",
+    "name": "Dark Souls and Dark Souls II (Bonfire)",
+    "author": "dfdx047",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
