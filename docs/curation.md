@@ -120,9 +120,10 @@ declare their own packages), GameNative keeps the non-XR build, and GT3
 Revisited keeps the phone build rather than the Meta Quest build, which
 declares the same package. Paper Cut publishes one APK per disc region, each
 declaring its own package, so its filter excludes the EU and JP builds and its
-id is the US build's. Terraduo Companion and Skies of Arcadia Legends:
-Recompiled flag every release as a prerelease, so their entries opt into
-prereleases. Releases
+id is the US build's. Terraduo Companion, Skies of Arcadia Legends: Recompiled,
+Final Fantasy Dimensions: Recompiled and the PSPRecomp Vice City Stories and
+Liberty City Stories builds flag every release as a prerelease, so their
+entries opt into prereleases. Releases
 whose APKs are alternative builds of one app for different Android versions,
 regions or preferences, such as ARMSX2 and Simpsons Hit and Run,
 keep every alternative, so Obtainium asks which one to install. Filters exclude

@@ -129,6 +129,18 @@ inferring it. Each candidate needs:
   that already happened, such as a repository blocked by a DMCA notice, is fine.
 - No requirement may exceed what Obtainium itself requires: no host, signing or
   agreement prerequisites of our own.
+- A project's own maturity labels do not hold it back: "experimental", "alpha"
+  or "preview" in a README or release notes, and the prerelease flag. A project
+  whose every release is a prerelease gets an entry that opts into prereleases
+  (`docs/curation.md` lists them); one that also publishes regular releases
+  keeps the default and tracks those.
+- A sustained history means releases that install over one another (one package
+  id and one signing key) spanning at least eight weeks, with the latest within
+  the last eight weeks. Check the key on the first and latest release in that
+  span. Count from release dates, not from when the repository was created.
+- Another project for a game the packs already carry is vetted on its own and
+  sits beside the existing entry when its package id differs. It is declined
+  only when it fails the bar or is a copy of the existing project.
 
 Verdicts: **ADD**, **WAIT** (would pass but is not trackable or mature yet;
 state what would promote it), or **SKIP** (out of scope or rejected; one line).
