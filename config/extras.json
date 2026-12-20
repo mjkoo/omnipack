@@ -869,6 +869,49 @@
     "categories": ["Decomps/Recomps"]
   },
   {
+    "id": "dev.thor.fnaf2",
+    "url": "https://github.com/Maddex712/fnaf2-redone",
+    "name": "Five Nights at Freddy's 2 (FNaF 2 Redone)",
+    "author": "Maddex712",
+    "categories": ["PC Ports"],
+    "dualScreen": true
+  },
+  {
+    "id": "io.github.them3dium.mareshine",
+    "url": "https://github.com/TheM3dium/mareshine",
+    "name": "Super Mario Sunshine (Mareshine)",
+    "author": "TheM3dium",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "org.ppsspp.ppssppduo",
+    "url": "https://github.com/mkaflowski/PPSSPP-Duo",
+    "name": "PPSSPP Duo",
+    "author": "mkaflowski",
+    "categories": ["Emulator"],
+    "dualScreen": true
+  },
+  {
+    "id": "com.psprecomp.vcs",
+    "url": "https://github.com/codepdbh/PSPRecomp-VCS-Android",
+    "name": "GTA: Vice City Stories (PSPRecomp-VCS-Android)",
+    "author": "codepdbh",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "includePrereleases": true
+    }
+  },
+  {
+    "id": "com.psprecomp.lcs",
+    "url": "https://github.com/codepdbh/PSPRecomp-LCS-Android",
+    "name": "GTA: Liberty City Stories (PSPRecomp-LCS-Android)",
+    "author": "codepdbh",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "includePrereleases": true
+    }
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",

@@ -176,6 +176,11 @@
     "packs": ["single"]
   },
   {
+    "url": "https://github.com/mkaflowski/PPSSPP-Duo",
+    "reason": "Exists for its per-game second-screen mods; on one display it duplicates PPSSPP, which the single-screen pack already carries.",
+    "packs": ["single"]
+  },
+  {
     "url": "https://github.com/SibiryakovSA/SephiriaCompanion",
     "reason": "A second-screen companion that does not run the game, so it has no use on one display.",
     "packs": ["single"]

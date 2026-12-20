@@ -78,15 +78,6 @@ they are not re-proposed unless something material changes.
   from a brand-new account with many quick recomps. The repository sets a
   development-suffixed package id and signs releases with a debug certificate.
   Promote when the account has a sustained history and the package id is final.
-- **Super Mario Sunshine (Mareshine)** - https://github.com/TheM3dium/mareshine.
-  A Sunshine port now built on chasem-dev's MIT-licensed PC port (earlier
-  versions forked jbcgames/sms-android), from a brand-new single-repository
-  account with a burst of commits and releases. It requests all-files storage,
-  and its install permission serves a self-updater that verifies its own
-  signature. A separate prerelease holds mod files and native mod plugins the
-  app fetches, kept only when they match digests pinned in the APK. Release
-  candidates are published as full releases rather than prereleases. It now
-  has wide outside use. Promote when it has a sustained history.
 - **Need for Speed: Underground 2 (NFSU2-Revived-Android)** - https://github.com/mininxd/NFSU2-Revived-Android.
   A continuation of codepdbh's Underground 2 port, which is in the packs, by
   another author. It signs its releases with a keystore whose password is
@@ -378,14 +369,6 @@ they are not re-proposed unless something material changes.
   builds share the repository. The game is already covered by KartPad. Promote
   when it has a sustained history and releases keep installing over one
   another.
-- **PPSSPP Duo** - https://github.com/mkaflowski/PPSSPP-Duo.
-  A GPL fork of PPSSPP from the MultiShot author that adds per-game
-  second-screen mods, with its own package id and one APK per release.
-  Releases are signed with the debug keystore committed to the public
-  repository, so anyone can build an APK that installs over it. On one screen
-  it duplicates PPSSPP, so it would also need a single-scoped denial. Promote
-  when it has a sustained history and releases keep installing over one
-  another.
 - **Final Fantasy VI (AtmaRecomp)** - https://github.com/GeigeeTech/AtmaRecomp.
   A GPL static recomp of the Steam release with a dual-screen companion and mod
   launcher, from a brand-new history of rapid releases. It requests all-files
@@ -493,26 +476,12 @@ they are not re-proposed unless something material changes.
   signed with the public debug key. Its README verifies only the menus and the
   tutorial mission. Promote when the README reports it playable and releases
   leave preview.
-- **GTA: Vice City Stories and Liberty City Stories (PSPRecomp-VCS-Android, PSPRecomp-LCS-Android)** - https://github.com/codepdbh/PSPRecomp-VCS-Android.
-  MIT PSP recomps from codepdbh on PSPRecomp, with an arm64 and an armv7 APK per
-  release, debug-signed, and only all-files storage. Every release is a beta
-  prerelease; LCS (https://github.com/codepdbh/PSPRecomp-LCS-Android) is still
-  in early development. The packs already carry both games through the
-  PS2-based GTA Stories Recompiled, so a second build is the owner's call.
-  Promote when a release that is not a prerelease carries the APK and the
-  owner wants the PSP builds.
 - **Five Nights at Freddy's (FNaF Redone)** - https://github.com/Maddex712/fnaf-redone-again.
   An MIT port from Maddex712, whose FNaF 3 Redone is in the packs, with single-
   and dual-screen play, one APK per Android release beside Windows
   prereleases, and a self-updater that checks GitHub's digest. Its package id
   carries a `.preview` suffix. Promote when a release ships under a final
   package id.
-- **Five Nights at Freddy's 2 (FNaF 2 Redone)** - https://github.com/Maddex712/fnaf2-redone.
-  A port from Maddex712, whose FNaF 3 Redone is in the packs, with one APK per
-  release under a stable key and no permissions. It is built for the AYN Thor
-  with the cameras on the second display, which it drops when there is none,
-  and calls itself alpha quality. Promote, as a dual-screen entry, once the
-  owner decides whether it needs a single-scoped denial.
 - **Catherine: Full Body (catherine-recomp)** - https://github.com/IamWilmar/catherine-recomp.
   A GPL native port of the Switch game with one APK per release, all-files
   storage, limited to Adreno 650 devices and played only into the first stages,
@@ -575,8 +544,6 @@ they are not re-proposed unless something material changes.
   ones.
 - **ThorTracker** - https://github.com/esko997/thortracker. A chiptune tracker
   for making music, not a game, emulator or handheld utility.
-- **N.O.V.A. HD Reborn** - https://github.com/Retro-Recomp/N.O.V.A.-HD-Reborn.
-  A modified copy of the commercial APK bundling the game data, not a port.
 - **Recompia (969981)** - https://github.com/969981/Recompia. An unused sync
   copy of Dittobyte/Recompia, which is in the packs.
 - **Nine Sols Recomp** - https://github.com/nydal91/ninesolsrecomp. One of a
