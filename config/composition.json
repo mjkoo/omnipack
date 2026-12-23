@@ -219,17 +219,6 @@
   ],
   "pins": [
     {
-      "family": "github.com/rexmont/pixel-guide-android",
-      "variant": "dual",
-      "match": {
-        "source": "rjny",
-        "origin": "rjny-catalog",
-        "id": "app.nanostack.pixelguide",
-        "url": "https://github.com/rexmont/Pixel-Guide-Android"
-      },
-      "rationale": "Keep RJNY's Pixel Guide rendering in dual when the codm build is also admitted."
-    },
-    {
       "family": "github.com/emulnk/emulnk",
       "variant": "dual",
       "match": {
