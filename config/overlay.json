@@ -626,5 +626,23 @@
     "patch": {
       "id": "com.re3thor.game.ondevice"
     }
+  },
+  {
+    "url": "https://github.com/GreenSwampDweller/torchlight-rekindled",
+    "patch": {
+      "id": "io.github.greenswampdweller.rekindled"
+    }
+  },
+  {
+    "url": "https://github.com/SirTobyGirl/Chronicle2-Dual-Screen",
+    "patch": {
+      "id": "org.themoonpeople.chronicletwo"
+    }
+  },
+  {
+    "url": "https://github.com/alpha-minus/game-twin",
+    "patch": {
+      "id": "com.twinlore.app"
+    }
   }
 ]
