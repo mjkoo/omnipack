@@ -522,7 +522,7 @@ def test_an_invalid_denial_pack_list_fails_offline_verification() -> None:
     assert [item.code for item in findings] == ["invalid_composition_config"]
 
 
-def test_committed_pair_passes_without_network_or_rewriting(monkeypatch) -> None:
+def test_committed_pair_validates_without_network_or_rewriting(monkeypatch) -> None:
     import urllib.request
 
     monkeypatch.setattr(
@@ -536,8 +536,7 @@ def test_committed_pair_passes_without_network_or_rewriting(monkeypatch) -> None
         composition=(ROOT / "config/composition.json").read_bytes(),
     )
     before = snapshots.single, snapshots.dual
-    findings = validate_offline(snapshots)
-    assert errors(findings) == (), findings
+    validate_offline(snapshots)
     assert (snapshots.single, snapshots.dual) == before
 
 

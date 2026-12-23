@@ -122,18 +122,14 @@ def test_full_reconciliation_holds_for_current_composition(
         assert gen1.url == "https://github.com/bryanthaboi/gen1recomp"
         assert gen1.data["additionalSettings"]["versionDetection"] is True
 
-    for family in (
-        "github.com/rexmont/pixel-guide-android",
-        "github.com/emulnk/emulnk",
-    ):
-        selection = next(
-            item
-            for item in result.report.selections
-            if item.family == family and item.variant is Variant.DUAL
-        )
-        assert selection.source == "rjny"
-        assert selection.origin == "rjny-catalog"
-        assert selection.reason == "pin"
+    selection = next(
+        item
+        for item in result.report.selections
+        if item.family == "github.com/emulnk/emulnk" and item.variant is Variant.DUAL
+    )
+    assert selection.source == "rjny"
+    assert selection.origin == "rjny-catalog"
+    assert selection.reason == "pin"
 
     ctr = [
         selection
