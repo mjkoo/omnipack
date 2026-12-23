@@ -280,5 +280,9 @@
   {
     "url": "https://github.com/RenaeTheRaven/BrawlRecompiled-Android",
     "reason": "A days-old on-device builder with no stated license whose package id and signing are not settled; revisit once the history is sustained and both hold."
+  },
+  {
+    "url": "https://github.com/Mr-Lucid-01/mistria-journal-thor",
+    "reason": "A closed-source companion whose only release is a zip to extract and set up by hand, from an account created the day it was published; revisit once source or a direct APK is published and the account has a sustained history."
   }
 ]
