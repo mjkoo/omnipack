@@ -802,6 +802,13 @@
     }
   },
   {
+    "id": "com.ubercharged.driverdriver",
+    "url": "https://github.com/chosen-man/driver-driver",
+    "name": "Driver Driver",
+    "author": "chosen-man",
+    "categories": ["Utilities"]
+  },
+  {
     "id": "io.github.gminustwo.newland",
     "url": "https://github.com/gminustwo/3DNewLand",
     "name": "Super Mario 3D Land (3DNewLand)",
