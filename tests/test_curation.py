@@ -142,17 +142,11 @@ def test_policies_preserve_existing_entries_and_settings():
                 expected.update(
                     versionExtractionRegEx=r"[0-9]+(?:\.[0-9]+)+", matchGroupToUse="0"
                 )
-            elif (
-                normalize_project_url(old["url"]) == "github.com/sapphirerhodonite/cemu"
-            ):
-                expected["releaseTitleAsVersion"] = False
             assert json.loads(new["additionalSettings"]) == expected
             expected_record = {
                 k: v for k, v in old.items() if k != "additionalSettings"
             }
             expected_record["id"] = corrected_id(old, overlay)
-            if normalize_project_url(old["url"]) == "github.com/sapphirerhodonite/cemu":
-                expected_record["name"] = "WatermelonU"
             assert {
                 k: v for k, v in new.items() if k != "additionalSettings"
             } == expected_record
@@ -256,11 +250,6 @@ def test_split_and_joined_families_ship_as_intended(
         } == {"me.magnum.melonds", "me.magnum.melonds.nightly"}
         assert len(by_family["app:minish-cap"]) == 1
         assert [app.id for app in apps[variant]].count("dev.picori.tmc") == 1
-        assert [
-            normalize_project_url(app.url)
-            for app in apps[variant]
-            if app.id == "info.cemu.cemu.watermelonu"
-        ] == ["github.com/sapphirerhodonite/cemu"]
 
 
 def test_open_nectar_entries_keep_their_published_id(

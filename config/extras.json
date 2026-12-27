@@ -574,14 +574,6 @@
     "additionalSettings": {}
   },
   {
-    "id": "com.androosio.thortune",
-    "url": "https://github.com/androosio/thortune",
-    "name": "ThorTune",
-    "author": "androosio",
-    "categories": ["Utilities"],
-    "additionalSettings": {}
-  },
-  {
     "id": "com.stormpanda.betterdualscreenassistant",
     "url": "https://github.com/stormpanda/better-dual-screen-assistant",
     "name": "Better Dual Screen Assistant",
