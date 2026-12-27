@@ -89,9 +89,7 @@ from release tags. Obtainium evaluates this extraction; a missing match does
 not block structural pack verification or nightly publication. Symphony's observed tags yield distinct 0.9, 0.9.1, 0.10 and
 0.10.1 versions. This treats trailing `b` as a channel label; a future
 stable/beta pair sharing a numeric version requires revisiting the policy.
-WatermelonU, published from the repository that shipped its predecessor Cemu DS,
-uses its release tag rather than its release title, retaining its source URL and
-asset selection. RPCSX retains v20250425 unchanged.
+RPCSX retains v20250425 unchanged.
 
 CTR, Shipwright, Vita3K, XenDroid, Ludashi, Cmod, Mjolnir and Spore (spore-re)
 explicitly set only `versionDetection: false`. Their complete source versions
