@@ -497,6 +497,16 @@ they are not re-proposed unless something material changes.
   self-updater that checks the release's SHA-256. A catalog lists it, so it is
   denied meanwhile. Promote, by removing the denial, categorizing it and opting
   into prereleases, when the release stream has a sustained history.
+- **Cherry Native** - https://github.com/skoghostz/cherry-native.
+  A GPL app that runs Switch and Switch 2 games, joining Peanuts Native and
+  Asterwake code under one interface, from a single-repository account with no
+  earlier track record. Its history has diverged far from the Peanuts Native
+  repository it forks. Releases are debuggable builds signed with a debug
+  certificate that has held across them, and it requests all-files storage; its
+  install permission serves a self-updater that checks the release's SHA-256.
+  Each release carries Standard, Legacy and Mali APKs under one package id, so
+  an entry needs a filter that excludes the other two. Promote when the release
+  stream has a sustained history.
 - **OMORI (Omori Dual Space) and In Stars and Time (ISAT-android)** - https://github.com/jvdwijk/Omori-Dual-Space
   and https://github.com/jvdwijk/ISAT-android. MIT ports by one author that run
   the PC game files in a WebView with a dual-screen companion, with one APK per

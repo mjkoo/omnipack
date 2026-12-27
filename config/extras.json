@@ -905,6 +905,14 @@
     }
   },
   {
+    "id": "dev.asterwake.android",
+    "url": "https://github.com/Link-248/asterwake",
+    "name": "Asterwake",
+    "author": "Link-248",
+    "categories": ["Emulator"],
+    "dualScreen": true
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
