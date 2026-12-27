@@ -300,6 +300,8 @@
   {
     "url": "https://github.com/sapphirerhodonite/cemu",
     "patch": {
+      "id": "info.cemu.cemu.watermelonu",
+      "name": "WatermelonU",
       "additionalSettings": {
         "releaseTitleAsVersion": false
       }
