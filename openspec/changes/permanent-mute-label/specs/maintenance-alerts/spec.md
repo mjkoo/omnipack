@@ -45,14 +45,15 @@ and does not raise it, the issue SHALL be marked closed as completed with a
 comment naming that run, so that a later recurrence reopens it; a run that did
 not re-check the key SHALL leave the mute in place. An issue closed as
 completed whose finding is raised again SHALL be reopened. Issues carrying the
-label but identifying no valid key SHALL be left alone.
+`omnipack-alert` label but identifying no valid key SHALL be left alone.
 
 A closed issue that also carries the `permanent-mute` label SHALL be left
 unchanged by every run, whether its finding is raised, persists or clears, and
 whatever reason it was closed with; this takes precedence over the reopening
-and mute-clearing rules above. An open issue carrying the label SHALL follow
-the same rules as one without it. The label SHALL affect only its own issue's
-key. Alerting SHALL NOT add the label to an issue or remove it from one.
+and mute-clearing rules above. An open issue carrying the `permanent-mute`
+label SHALL follow the same rules as one without it. The `permanent-mute` label
+SHALL affect only its own issue's key, and alerting SHALL NOT add it to an issue
+or remove it from one.
 
 #### Scenario: A finding appears and clears
 

@@ -6,10 +6,10 @@
   an issue labels, `omnipack-alert` alone by default, in the listing's shape (a
   list of objects with a `name`). Verify `tests/test_alerts.py` still passes.
 - [x] 1.2 Add one parametrized test to `tests/test_alerts.py`: a closed issue
-  carrying `permanent-mute` gets no write and no replacement issue, over the
-  finding being raised or cleared and the issue being closed as not planned or
-  completed. Verify the not-planned cleared row and the completed raised row
-  fail before 1.4.
+  carrying `permanent-mute` gets no write and no replacement issue, when its
+  finding is raised after a completed closure and when it clears after a
+  not-planned closure. The other two combinations are already silent without the
+  label and have their own tests. Verify both rows fail before 1.4.
 - [x] 1.3 Cover an open issue carrying the label: a run that clears its finding
   closes it as completed. Prefer a row in or a stronger assertion on the
   existing closing test. Verify it fails if the skip in 1.4 ignores whether the
