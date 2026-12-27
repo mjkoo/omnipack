@@ -256,7 +256,15 @@ and does not raise it, the issue SHALL be marked closed as completed with a
 comment naming that run, so that a later recurrence reopens it; a run that did
 not re-check the key SHALL leave the mute in place. An issue closed as
 completed whose finding is raised again SHALL be reopened. Issues carrying the
-label but identifying no valid key SHALL be left alone.
+`omnipack-alert` label but identifying no valid key SHALL be left alone.
+
+A closed issue that also carries the `permanent-mute` label SHALL be left
+unchanged by every run, whether its finding is raised, persists or clears, and
+whatever reason it was closed with; this takes precedence over the reopening
+and mute-clearing rules above. An open issue carrying the `permanent-mute`
+label SHALL follow the same rules as one without it. The `permanent-mute` label
+SHALL affect only its own issue's key, and alerting SHALL NOT add it to an issue
+or remove it from one.
 
 #### Scenario: A finding appears and clears
 
@@ -378,6 +386,32 @@ label but identifying no valid key SHALL be left alone.
 - **WHEN** a URL's stale issue is open and the next live check's health lookup
   for it is rate limited
 - **THEN** the issue is left open and unchanged
+
+#### Scenario: A permanently muted finding comes and goes
+
+- **WHEN** the owner closes a URL's HTTP 403 issue and gives it the
+  `permanent-mute` label, a later live check gets a successful answer from the
+  URL, and the one after that receives HTTP 403 again
+- **THEN** neither run reopens, edits, closes or comments on the issue, and no
+  other issue is opened for that finding
+
+#### Scenario: A permanently muted issue was closed as completed
+
+- **WHEN** an issue closed as completed carries the `permanent-mute` label and
+  a run raises its finding
+- **THEN** the issue stays closed and unchanged
+
+#### Scenario: An open issue carries the permanent mute label
+
+- **WHEN** an open issue carries the `permanent-mute` label and a run
+  re-checks its key without raising it
+- **THEN** the issue is closed as completed, and later runs leave it unchanged
+
+#### Scenario: The owner removes the permanent mute label
+
+- **WHEN** the owner removes the `permanent-mute` label from an issue closed as
+  completed and a later run raises its finding
+- **THEN** the issue is reopened
 
 ### Requirement: Alerting holds only issue access and treats findings as data
 

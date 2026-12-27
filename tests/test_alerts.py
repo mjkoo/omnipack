@@ -63,6 +63,8 @@ QUIVER_CHECK = Owner("check", "quiver")
 QUIVER_PUBLISH = Owner("publish", "quiver")
 CODM_STEP = "codm/check/verify"
 NIGHTLY_STAGE = "nightly/prepare/build"
+ALERT_ONLY = ("omnipack-alert",)
+PERMANENTLY_MUTED = ("omnipack-alert", "permanent-mute")
 
 
 def _file(
@@ -295,20 +297,28 @@ def test_new_finding_opens_an_issue_with_label_title_and_body(tmp_path: Path) ->
     assert summary.opened == 1
 
 
-def test_finding_clears_closing_its_issue_as_completed(tmp_path: Path) -> None:
+@pytest.mark.parametrize(
+    "labels", [ALERT_ONLY, PERMANENTLY_MUTED], ids=["alert-only", "permanent-mute"]
+)
+def test_finding_clears_closing_its_issue_as_completed(
+    tmp_path: Path, labels: tuple[str, ...]
+) -> None:
     path = _file(tmp_path, NIGHTLY_PREPARE, scope=(NIGHTLY_STAGE,))
-    gh = alert_gh([alert_issue(7, NIGHTLY_STAGE)])
+    gh = alert_gh([alert_issue(7, NIGHTLY_STAGE, labels=labels)])
 
     _run(gh, _nightly(path))
 
+    assert issue_writes(gh) == [("close", "7")]
     close = next(call for call in gh.calls if call[:2] == ("issue", "close"))
-    assert close[2] == "7"
     assert close[close.index("--reason") + 1] == "completed"
     assert close[close.index("--comment") + 1] == f"Not seen in run {RUN_2}"
 
 
+@pytest.mark.parametrize(
+    "labels", [ALERT_ONLY, PERMANENTLY_MUTED], ids=["alert-only", "permanent-mute"]
+)
 def test_persisting_finding_with_new_details_edits_the_same_issue(
-    tmp_path: Path,
+    tmp_path: Path, labels: tuple[str, ...]
 ) -> None:
     path = _file(
         tmp_path,
@@ -316,7 +326,13 @@ def test_persisting_finding_with_new_details_edits_the_same_issue(
         scope=(NIGHTLY_STAGE,),
         findings=(Finding(NIGHTLY_STAGE, "t", ("new message",)),),
     )
-    gh = alert_gh([alert_issue(7, NIGHTLY_STAGE, title="t", details=("old message",))])
+    gh = alert_gh(
+        [
+            alert_issue(
+                7, NIGHTLY_STAGE, title="t", details=("old message",), labels=labels
+            )
+        ]
+    )
 
     _run(gh, _nightly(path))
 
@@ -402,6 +418,32 @@ def test_muted_issue_that_clears_is_marked_completed_and_then_recurs_reopened(
     _run(gh, _nightly(raise_again))
 
     assert issue_writes(gh) == [("reopen", "7"), ("edit", "7")]
+
+
+@pytest.mark.parametrize(
+    ("findings", "reason"),
+    [((Finding(NIGHTLY_STAGE, "t", ("boom",)),), "completed"), ((), "not_planned")],
+    ids=["raised-completed", "clear-not-planned"],
+)
+def test_permanently_muted_closed_issue_is_never_written(
+    tmp_path: Path, findings: tuple[Finding, ...], reason: str
+) -> None:
+    path = _file(tmp_path, NIGHTLY_PREPARE, scope=(NIGHTLY_STAGE,), findings=findings)
+    gh = alert_gh(
+        [
+            alert_issue(
+                7,
+                NIGHTLY_STAGE,
+                state="closed",
+                reason=reason,
+                labels=PERMANENTLY_MUTED,
+            )
+        ]
+    )
+
+    _run(gh, _nightly(path))
+
+    assert issue_writes(gh) == []
 
 
 def test_mute_survives_a_run_that_did_not_re_check_the_key(tmp_path: Path) -> None:
@@ -2241,15 +2283,7 @@ def test_query_bearing_url_and_family_key_validly_and_round_trip_to_one_issue(
     _run(first, Producer(LIVE_CHECK, path, "success"), url=RUN_1)
     (body,) = _bodies(first, "create")
     second = alert_gh(
-        [
-            {
-                "number": 4,
-                "title": live.findings[0].title,
-                "body": body,
-                "state": "open",
-                "state_reason": None,
-            }
-        ]
+        [alert_issue(4, live.findings[0].key, title=live.findings[0].title, body=body)]
     )
     _run(second, Producer(LIVE_CHECK, path, "success"), url=RUN_2)
     assert issue_writes(second) == []
