@@ -189,13 +189,14 @@ never create, add or remove the label, so create it once in the repository with
 The label covers only its own issue's key, and everything that key covers. A
 permanently muted 403 does not hide a later 404 or 410 for the same URL, but it
 does hide any other error status there, such as a 401, since those share one
-key. A key that names a job, stage or step, such as `codm/check/build`, covers
-every failure of it whatever the cause, so a permanent mute there also hides
-unrelated later failures.
+key. A key that names a stage or step, such as `codm/check/build`, covers every
+failure of it whatever the cause, so a permanent mute there also hides unrelated
+later failures. A `run` key likewise covers every early failure of its job, but
+not the failures reported under the job's other keys.
 
-To undo a permanent mute, remove the label: a later run that raises the finding reopens the issue if
-it was closed as completed, while one closed as not planned keeps the
-one-occurrence mute above.
+To undo a permanent mute, remove the label: a later run that raises the finding
+reopens the issue if it was closed as completed, while one closed as not planned
+keeps the one-occurrence mute above.
 
 ## Residual risks
 
