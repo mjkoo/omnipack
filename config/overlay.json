@@ -646,5 +646,17 @@
     "patch": {
       "id": "com.twinlore.app"
     }
+  },
+  {
+    "url": "https://github.com/Jreese702/Warp-Star-Native",
+    "patch": {
+      "id": "org.nxnative.android"
+    }
+  },
+  {
+    "url": "https://github.com/SomeComputerGuy/paintsplash",
+    "patch": {
+      "id": "io.github.somecomputerguy.paintsplash"
+    }
   }
 ]

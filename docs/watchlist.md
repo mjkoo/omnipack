@@ -488,6 +488,37 @@ they are not re-proposed unless something material changes.
   from an account that published ten similar early ports at once. Promote
   when it reports full playthroughs and has a sustained history.
 
+- **Alpine** - https://github.com/AlpineBuilds/alpine-releases.
+  A GPL app that runs Switch and Switch 2 games on nxnative and Banana Native
+  code, with a companion per game and its source attached to each release. It
+  comes from an account with no earlier track record, and every release is a
+  prerelease test build signed with a debug certificate that has held across
+  them. It requests all-files storage, and its install permission serves a
+  self-updater that checks the release's SHA-256. A catalog lists it, so it is
+  denied meanwhile. Promote, by removing the denial, categorizing it and opting
+  into prereleases, when the release stream has a sustained history.
+- **OMORI (Omori Dual Space) and In Stars and Time (ISAT-android)** - https://github.com/jvdwijk/Omori-Dual-Space
+  and https://github.com/jvdwijk/ISAT-android. MIT ports by one author that run
+  the PC game files in a WebView with a dual-screen companion, with one APK per
+  release and brand-new release histories. Both offer a Steam sign-in, whose
+  token they encrypt with an Android Keystore key, and request all-files storage
+  and package installation, the latter for a self-updater that checks the
+  signing key. A catalog lists them, so they are denied meanwhile. Promote, by
+  removing the denials and categorizing them, when the history is sustained.
+- **Metroid Prime Trilogy (Prime Recomp)** - https://github.com/linkfromhyrule/prime-recomp.
+  A GPL recomp that translates the Wii disc's code on the device and runs it on
+  Dolphin and PrimeHack, with a live map on the second screen and no storage,
+  network or install permission. It comes from a brand-new single-repository
+  account. A catalog lists it, so it is denied meanwhile. Promote, by removing
+  the denial and categorizing it, when the account and releases have a sustained
+  history.
+- **Cairn (Cairn for Android)** - https://github.com/saardude/cairn-android.
+  An MIT recomp of the Steam version, built on the device, with a second-screen
+  companion and all-files storage, from an account with no earlier track record.
+  Its README reports play through the opening only. A catalog lists it, so it is
+  denied meanwhile. Promote, by removing the denial and categorizing it, when
+  the history is sustained.
+
 ## Declined
 
 - **Jet Force Gemini recomp** - https://github.com/TK22-26/JetForceGemini-Recomp.
