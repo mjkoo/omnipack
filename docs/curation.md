@@ -89,8 +89,9 @@ from release tags. Obtainium evaluates this extraction; a missing match does
 not block structural pack verification or nightly publication. Symphony's observed tags yield distinct 0.9, 0.9.1, 0.10 and
 0.10.1 versions. This treats trailing `b` as a channel label; a future
 stable/beta pair sharing a numeric version requires revisiting the policy.
-Cemu uses its release tag rather than its release title, retaining its source
-URL and asset selection. RPCSX retains v20250425 unchanged.
+WatermelonU, published from the repository that shipped its predecessor Cemu DS,
+uses its release tag rather than its release title, retaining its source URL and
+asset selection. RPCSX retains v20250425 unchanged.
 
 CTR, Shipwright, Vita3K, XenDroid, Ludashi, Cmod, Mjolnir and Spore (spore-re)
 explicitly set only `versionDetection: false`. Their complete source versions
@@ -238,6 +239,7 @@ patch on that project URL.
 | `com.winlator.ludashi` | `v4.1` | `com.winlator.vanilla` | `4.1` | 20 | [APK](https://github.com/StevenMXZ/Winlator-Ludashi/releases/download/v4.1/vanilla-build.apk) |
 | `com.winlator.cmod` | `cmod_v13.1` | `com.winlator.cmod` | `Cmod-v13.1` | 20 | [APK](https://github.com/coffincolors/winlator/releases/download/cmod_v13.1/Winlator-Cmod-v13.1.1.apk) |
 | `info.cemu.cemu` | `CEMU Android v0.5.2: Graphic Packs Custom Root Fix` | `info.cemu.cemu` | `0.5.2` | 52 | [APK](https://github.com/SapphireRhodonite/Cemu/releases/download/0.5.2/Cemu.DualScreen.0.5.2.apk) |
+| `info.cemu.cemu` | `2.6.097020d-0.0.1` | `info.cemu.cemu.watermelonu` | `2.6.097020d-0.0.1` | 100 | [APK](https://github.com/SapphireRhodonite/Cemu/releases/download/2.6.097020d-0.0.1/WatermelonU-2.6.097020d-0.0.1.apk) |
 | `xyz.blacksheep.mjolnir` | `v0.2.7a-hotfix` | `xyz.blacksheep.mjolnir` | `0.2.7a` | 20 | [APK](https://github.com/blacksheepmvp/mjolnir/releases/download/v0.2.7a-hotfix/Mjolnir-v0.2.7a-hotfix.apk) |
 | `com.game.cinderbox` | `0.8.1` | `com.game.cinderbox` | `0.8.1` | 113 | [APK](https://github.com/Ekyso/Cinderbox/releases/download/0.8.1/Cinderbox-v0.8.1.apk) |
 | `xendroid.compose` | `XenDroid-c4f6863` | `xendroid.compose` | `c4f6863` | 1 | [APK](https://github.com/rfandango/XenDroid/releases/download/XenDroid-c4f6863/XenDroid_Release_c4f6863.apk) |
