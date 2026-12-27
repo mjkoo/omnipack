@@ -175,8 +175,8 @@ the issue stays closed and silent. The mute lasts one occurrence. The first run
 that re-checks the key and does not raise it reopens the issue and closes it as
 completed with the comment "Cleared in run <url>"; a later recurrence then
 reopens it as usual. A run that did not re-check the key leaves the mute in
-place. Any other closure, as completed or as a duplicate, does not mute: a
-recurrence reopens the issue.
+place. Without the label described next, any other closure, as completed or as a
+duplicate, does not mute: a recurrence reopens the issue.
 
 To mute a finding for good, such as a URL that answers 403 only now and then,
 close its issue and add the `permanent-mute` label. While the issue is closed
@@ -186,11 +186,14 @@ an open issue the label changes nothing until the issue closes. The workflows
 never create, add or remove the label, so create it once in the repository with
 `gh label create permanent-mute`.
 
-The label covers only its own issue's key: a permanently muted 403 does not hide
-a later 404 for the same URL. A key that names a workflow stage or step, such as
-`codm/check/build`, covers every failure of that step whatever its cause, so a
-permanent mute there also hides unrelated later failures. To undo a permanent
-mute, remove the label: a later run that raises the finding reopens the issue if
+The label covers only its own issue's key, and everything that key covers. A
+permanently muted 403 does not hide a later 404 or 410 for the same URL, but it
+does hide any other error status there, such as a 401, since those share one
+key. A key that names a job, stage or step, such as `codm/check/build`, covers
+every failure of it whatever the cause, so a permanent mute there also hides
+unrelated later failures.
+
+To undo a permanent mute, remove the label: a later run that raises the finding reopens the issue if
 it was closed as completed, while one closed as not planned keeps the
 one-occurrence mute above.
 

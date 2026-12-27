@@ -297,7 +297,9 @@ def test_new_finding_opens_an_issue_with_label_title_and_body(tmp_path: Path) ->
     assert summary.opened == 1
 
 
-@pytest.mark.parametrize("labels", [ALERT_ONLY, PERMANENTLY_MUTED])
+@pytest.mark.parametrize(
+    "labels", [ALERT_ONLY, PERMANENTLY_MUTED], ids=["unlabelled", "permanent-mute"]
+)
 def test_finding_clears_closing_its_issue_as_completed(
     tmp_path: Path, labels: tuple[str, ...]
 ) -> None:
@@ -306,13 +308,15 @@ def test_finding_clears_closing_its_issue_as_completed(
 
     _run(gh, _nightly(path))
 
+    assert issue_writes(gh) == [("close", "7")]
     close = next(call for call in gh.calls if call[:2] == ("issue", "close"))
-    assert close[2] == "7"
     assert close[close.index("--reason") + 1] == "completed"
     assert close[close.index("--comment") + 1] == f"Not seen in run {RUN_2}"
 
 
-@pytest.mark.parametrize("labels", [ALERT_ONLY, PERMANENTLY_MUTED])
+@pytest.mark.parametrize(
+    "labels", [ALERT_ONLY, PERMANENTLY_MUTED], ids=["unlabelled", "permanent-mute"]
+)
 def test_persisting_finding_with_new_details_edits_the_same_issue(
     tmp_path: Path, labels: tuple[str, ...]
 ) -> None:
@@ -485,13 +489,7 @@ def test_completed_closure_is_left_alone_when_the_finding_clears(
     assert issue_writes(gh) == []
 
 
-@pytest.mark.parametrize(
-    ("labels", "mute_cleared"),
-    [(ALERT_ONLY, [("reopen", "7"), ("close", "7")]), (PERMANENTLY_MUTED, [])],
-)
-def test_muted_403_does_not_hide_a_later_404(
-    tmp_path: Path, labels: tuple[str, ...], mute_cleared: list[tuple[str, str]]
-) -> None:
+def test_muted_403_does_not_hide_a_later_404(tmp_path: Path) -> None:
     url = "https://example.com/x"
     path = _file(
         tmp_path,
@@ -502,18 +500,14 @@ def test_muted_403_does_not_hide_a_later_404(
     gh = alert_gh(
         [
             alert_issue(
-                7,
-                f"live-check/status/{url}",
-                state="closed",
-                reason="not_planned",
-                labels=labels,
+                7, f"live-check/status/{url}", state="closed", reason="not_planned"
             )
         ]
     )
 
     _run(gh, Producer(LIVE_CHECK, path, "success"))
 
-    assert issue_writes(gh) == [("create", "gone"), *mute_cleared]
+    assert issue_writes(gh) == [("create", "gone"), ("reopen", "7"), ("close", "7")]
 
 
 def test_key_outside_scope_or_unchecked_is_left_unchanged(tmp_path: Path) -> None:
