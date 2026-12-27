@@ -913,6 +913,176 @@
     "dualScreen": true
   },
   {
+    "id": "com.xmenoriginswolverinerecomp.port",
+    "url": "https://github.com/Plastiquewind/XMenOriginsWolverineRecomp",
+    "name": "X-Men Origins: Wolverine (XMenOriginsWolverineRecomp)",
+    "author": "Plastiquewind",
+    "categories": ["PC Ports"]
+  },
+  {
+    "id": "com.risenrecomp.port",
+    "url": "https://github.com/Plastiquewind/RisenRecomp",
+    "name": "Risen (RisenRecomp)",
+    "author": "Plastiquewind",
+    "categories": ["PC Ports"]
+  },
+  {
+    "id": "io.github.gminustwo.replumbed",
+    "url": "https://github.com/gminustwo/replumbed",
+    "name": "New Super Mario Bros. (Replumbed)",
+    "author": "gminustwo",
+    "categories": ["Decomps/Recomps"]
+  },
+  {
+    "id": "com.sonofskywalker3.khdays358",
+    "url": "https://github.com/sonofskywalker3/khdays-358-android",
+    "name": "Kingdom Hearts 358/2 Days (khdays-358-android)",
+    "author": "sonofskywalker3",
+    "categories": ["Decomps/Recomps"],
+    "dualScreen": true,
+    "additionalSettings": {
+      "includePrereleases": true,
+      "versionExtractionRegEx": "[0-9].*$",
+      "matchGroupToUse": "0"
+    }
+  },
+  {
+    "id": "dev.horrible.chupathingyce",
+    "url": "https://github.com/ChupathingyCE/chupathingyce",
+    "name": "Halo: Combat Evolved (Chupathingy)",
+    "author": "ChupathingyCE",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "apkFilterRegEx": "^(?!.*debug).*[Aa]ndroid.*[.](?:apk|zip)$",
+      "includeZips": true
+    }
+  },
+  {
+    "id": "com.pateeerq.mhfu",
+    "url": "https://github.com/PateeerQ/FreedomUniteRecomp",
+    "name": "Monster Hunter Freedom Unite (FreedomUniteRecomp)",
+    "author": "PateeerQ",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "apkFilterRegEx": "^(?!.*-armv7-).*[.]apk$"
+    }
+  },
+  {
+    "id": "com.mp6.game",
+    "url": "https://github.com/iirg4x/mp6-native-port",
+    "name": "Mario Party 6 (Starlit Party)",
+    "author": "iirg4x",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "versionDetection": false
+    }
+  },
+  {
+    "id": "com.botwrecomp.android",
+    "url": "https://github.com/mamcjr/BOTWRecompAndroid",
+    "name": "Zelda: Breath of the Wild (BOTWRecompAndroid)",
+    "author": "mamcjr",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "includePrereleases": true,
+      "apkFilterRegEx": "^(?!.*-antutu[.]apk$).*[.]apk$"
+    }
+  },
+  {
+    "id": "com.totkrecompandroid",
+    "url": "https://github.com/mamcjr/TOTKDroid",
+    "name": "Zelda: Tears of the Kingdom (TOTKDroid)",
+    "author": "mamcjr",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "includePrereleases": true
+    }
+  },
+  {
+    "id": "dev.igawa6.raitchi",
+    "url": "https://github.com/igawa6/Raitchi",
+    "name": "Raitchi",
+    "author": "igawa6",
+    "categories": ["Emulator"],
+    "additionalSettings": {
+      "includePrereleases": true
+    }
+  },
+  {
+    "id": "org.resa.evolved",
+    "url": "https://github.com/codepdbh/resa-android-evolved",
+    "name": "Grand Theft Auto: San Andreas (reSA Android Evolved)",
+    "author": "codepdbh",
+    "categories": ["PC Ports"],
+    "additionalSettings": {
+      "apkFilterRegEx": "^(?!.*-armv7-EXPERIMENTAL[.]apk$).*[.]apk$"
+    }
+  },
+  {
+    "id": "com.codepdbh.hotd1evolved",
+    "url": "https://github.com/codepdbh/hotd1-android-evolved",
+    "name": "The House of the Dead (HOTD1 Android Evolved)",
+    "author": "codepdbh",
+    "categories": ["PC Ports"]
+  },
+  {
+    "id": "com.codepdbh.hotd3evolved",
+    "url": "https://github.com/codepdbh/hotd3-android-evolved",
+    "name": "The House of the Dead III (HOTD3 Android Evolved)",
+    "author": "codepdbh",
+    "categories": ["PC Ports"]
+  },
+  {
+    "id": "dev.kiwi360",
+    "url": "https://github.com/Ghael-V/Kiwi360",
+    "name": "Kiwi360",
+    "author": "Ghael-V",
+    "categories": ["Emulator"]
+  },
+  {
+    "id": "dev.dfd.xenolith",
+    "url": "https://github.com/dfdx047/Xenolith",
+    "name": "Xenolith",
+    "author": "dfdx047",
+    "categories": ["Emulator"],
+    "additionalSettings": {
+      "includePrereleases": true
+    }
+  },
+  {
+    "id": "dev.dfd.fractal",
+    "url": "https://github.com/dfdx047/Fractal",
+    "name": "Fractal",
+    "author": "dfdx047",
+    "categories": ["Emulator"],
+    "dualScreen": true,
+    "additionalSettings": {
+      "includePrereleases": true
+    }
+  },
+  {
+    "id": "com.moondancer.recomp",
+    "url": "https://github.com/sergiomanzur/MoonDancer",
+    "name": "Moonwalker (Moon Dancer)",
+    "author": "sergiomanzur",
+    "categories": ["Decomps/Recomps"],
+    "additionalSettings": {
+      "includePrereleases": true
+    }
+  },
+  {
+    "id": "io.github.iosue_iulianus.retrodx",
+    "url": "https://github.com/iosue-iulianus/retrodx",
+    "name": "RetroDX",
+    "author": "iosue-iulianus",
+    "categories": ["Emulator"],
+    "dualScreen": true,
+    "additionalSettings": {
+      "includePrereleases": true,
+      "versionDetection": false
+    }
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",

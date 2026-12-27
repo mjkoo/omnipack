@@ -122,9 +122,13 @@ Revisited keeps the phone build rather than the Meta Quest build, which
 declares the same package. Paper Cut publishes one APK per disc region, each
 declaring its own package, so its filter excludes the EU and JP builds and its
 id is the US build's. Terraduo Companion, Skies of Arcadia Legends: Recompiled,
-Final Fantasy Dimensions: Recompiled and the PSPRecomp Vice City Stories and
-Liberty City Stories builds flag every release as a prerelease, so their
-entries opt into prereleases. Releases
+Final Fantasy Dimensions: Recompiled, the PSPRecomp Vice City Stories and
+Liberty City Stories builds, Kingdom Hearts 358/2 Days (khdays-358-android),
+BOTWRecompAndroid, TOTKDroid, Raitchi, Xenolith, Fractal, Moon Dancer and RetroDX
+flag every release as a prerelease, so their entries opt into prereleases.
+BOTWRecompAndroid also excludes the variant built under a benchmark app's
+package name, and reSA Android Evolved and FreedomUniteRecomp exclude their
+32-bit ARM builds, which share the arm64 build's package. Releases
 whose APKs are alternative builds of one app for different Android versions,
 regions or preferences, such as ARMSX2 and Simpsons Hit and Run,
 keep every alternative, so Obtainium asks which one to install. Filters exclude
@@ -154,6 +158,19 @@ names that ending, as Ghostship does. Early releases carry no Android zip, and
 fallback to older releases, left at its default, skips them. It sets
 `versionDetection: false`, because the APK's version name is a build date and
 commit, not the release tag.
+
+Halo: Combat Evolved (Chupathingy) ships its APK inside
+`chupathingyce-android64-release.zip`, beside zips for desktop systems and
+servers, and its install guide announces a bare APK named
+`Chupathingy-<version>-Android-arm64.apk` for later releases. It sets
+`includeZips`, and its filter accepts either form by the word Android while
+excluding debug builds.
+
+Kingdom Hearts 358/2 Days (khdays-358-android) prefixes its tags with
+`android-`, so it extracts the version from the first digit on, which equals the
+APK's version name. Mario Party 6 (Starlit Party) and RetroDX set
+`versionDetection: false`: Starlit Party's APK version name appends a commit to
+the tag, and RetroDX's does not follow its `dev-N` tags.
 
 Thor XIV Companion and Legacy Trilogy (LegacyTrilogy-Thor) set only
 `versionDetection: false` in their overlay records: Thor XIV Companion's APK
