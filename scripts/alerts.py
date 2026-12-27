@@ -48,6 +48,7 @@ from scripts.workflow_support import (
 LABEL = "omnipack-alert"
 LABEL_COLOR = "D93F0B"
 LABEL_DESCRIPTION = "Raised by a scheduled omnipack workflow"
+PERMANENT_MUTE_LABEL = "permanent-mute"
 BODY_LIMIT = 65536
 KEY_LIMIT = 1024
 TITLE_LIMIT = 255
@@ -388,6 +389,7 @@ class Issue:
     body: str
     open: bool
     muted: bool
+    permanently_muted: bool
 
 
 @dataclass
@@ -454,6 +456,9 @@ def _parse_issues(text: str) -> list[Issue]:
                     body=raw.get("body") or "",
                     open=raw["state"] == "open",
                     muted=raw.get("state_reason") in _MUTE_REASONS,
+                    permanently_muted=any(
+                        label["name"] == PERMANENT_MUTE_LABEL for label in raw["labels"]
+                    ),
                 )
             )
 
@@ -584,7 +589,7 @@ def reconcile(
             issues.create(title, body)
             summary.opened += 1
         elif not issue.open:
-            if issue.muted:
+            if issue.muted or issue.permanently_muted:
                 continue
             issues.reopen(issue.number)
             issues.edit(issue.number, title, body)
@@ -601,7 +606,7 @@ def reconcile(
         if issue.open:
             issues.close(issue.number, f"Not seen in run {url}")
             summary.closed += 1
-        elif issue.muted:
+        elif issue.muted and not issue.permanently_muted:
             issues.reopen(issue.number)
             issues.close(issue.number, f"Cleared in run {url}")
             summary.cleared += 1

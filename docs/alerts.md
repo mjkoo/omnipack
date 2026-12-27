@@ -85,7 +85,7 @@ labelled issues, open and closed:
 - **Closes.** An open issue whose key was re-checked and not raised is closed
   as completed with the comment "Not seen in run <url>".
 - **Reopens.** A finding whose issue was closed as completed reopens it and
-  refreshes its body.
+  refreshes its body, unless the issue is [permanently muted](#muting-an-issue).
 
 A run closes only what it re-checked. Each key is in scope only when the stage
 or step it names actually ran: a failed `prepare` does not close a release
@@ -177,6 +177,22 @@ completed with the comment "Cleared in run <url>"; a later recurrence then
 reopens it as usual. A run that did not re-check the key leaves the mute in
 place. Any other closure, as completed or as a duplicate, does not mute: a
 recurrence reopens the issue.
+
+To mute a finding for good, such as a URL that answers 403 only now and then,
+close its issue and add the `permanent-mute` label. While the issue is closed
+and carries the label, no run reopens, edits, closes or comments on it, whether
+the finding recurs or clears and whatever reason the issue was closed with. On
+an open issue the label changes nothing until the issue closes. The workflows
+never create, add or remove the label, so create it once in the repository with
+`gh label create permanent-mute`.
+
+The label covers only its own issue's key: a permanently muted 403 does not hide
+a later 404 for the same URL. A key that names a workflow stage or step, such as
+`codm/check/build`, covers every failure of that step whatever its cause, so a
+permanent mute there also hides unrelated later failures. To undo a permanent
+mute, remove the label: a later run that raises the finding reopens the issue if
+it was closed as completed, while one closed as not planned keeps the
+one-occurrence mute above.
 
 ## Residual risks
 

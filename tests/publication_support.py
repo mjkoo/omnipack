@@ -174,6 +174,7 @@ def alert_issue(
     reason: str | None = None,
     run: str = RUN_1,
     body: str | None = None,
+    labels: tuple[str, ...] = ("omnipack-alert",),
 ) -> dict:
     """One labelled issue as the listing returns it, keyed `key`."""
     return {
@@ -184,6 +185,7 @@ def alert_issue(
         else build_body(Finding(key, "t", details), run),
         "state": state,
         "state_reason": reason,
+        "labels": [{"name": name} for name in labels],
     }
 
 
