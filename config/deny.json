@@ -279,7 +279,7 @@
   },
   {
     "url": "https://github.com/RenaeTheRaven/BrawlRecompiled-Android",
-    "reason": "A days-old on-device builder with no stated license whose package id and signing are not settled; revisit once the history is sustained and both hold."
+    "reason": "A young on-device builder that only recently moved from a debug key to its own release key; revisit once it has a sustained history under that key."
   },
   {
     "url": "https://github.com/Mr-Lucid-01/mistria-journal-thor",
@@ -311,6 +311,11 @@
   },
   {
     "url": "https://github.com/SomeComputerGuy/paintsplash",
-    "reason": "A days-old recomp with all-files storage, and package installation for a self-updater in its prereleases, from an account with no earlier track record; revisit once it has a sustained history."
+    "reason": "A days-old recomp with all-files storage, and package installation for a self-updater, from an account with no earlier track record; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/iosue-iulianus/retrodx",
+    "reason": "On one display it behaves as standard hakuX, which the single-screen pack already carries; its addition is a second-screen playbook for one game.",
+    "packs": ["single"]
   }
 ]
