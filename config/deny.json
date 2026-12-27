@@ -284,5 +284,33 @@
   {
     "url": "https://github.com/Mr-Lucid-01/mistria-journal-thor",
     "reason": "A closed-source companion whose only release is a zip to extract and set up by hand, from an account created the day it was published; revisit once source or a direct APK is published and the account has a sustained history."
+  },
+  {
+    "url": "https://github.com/TheCDJohnson/DroidDeck-Companions",
+    "reason": "Publishes DroidDeck companion packages, not an Android app; no release carries an APK, so Obtainium has nothing to install."
+  },
+  {
+    "url": "https://github.com/AlpineBuilds/alpine-releases",
+    "reason": "A weeks-old project from an account with no earlier track record, with several debug-signed prerelease test builds a day, all-files storage and package installation; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/jvdwijk/ISAT-android",
+    "reason": "A days-old port that signs in to Steam and requests all-files storage and package installation for a self-updater; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/jvdwijk/Omori-Dual-Space",
+    "reason": "A days-old port that signs in to Steam and requests all-files storage and package installation for a self-updater; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/linkfromhyrule/prime-recomp",
+    "reason": "A days-old recomp with a single release from a brand-new single-repository account; revisit once the account and releases have a sustained history."
+  },
+  {
+    "url": "https://github.com/saardude/cairn-android",
+    "reason": "A days-old recomp with all-files storage from an account with no earlier track record; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/SomeComputerGuy/paintsplash",
+    "reason": "A days-old recomp with all-files storage, and package installation for a self-updater in its prereleases, from an account with no earlier track record; revisit once it has a sustained history."
   }
 ]

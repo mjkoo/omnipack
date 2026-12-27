@@ -646,5 +646,12 @@
     "patch": {
       "id": "com.twinlore.app"
     }
+  },
+  {
+    "url": "https://github.com/Jreese702/Warp-Star-Native",
+    "patch": {
+      "id": "org.nxnative.android",
+      "name": "Kirby Air Riders (Warp Star Native)"
+    }
   }
 ]
