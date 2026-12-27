@@ -518,6 +518,13 @@ they are not re-proposed unless something material changes.
   Its README reports play through the opening only. A catalog lists it, so it is
   denied meanwhile. Promote, by removing the denial and categorizing it, when
   the history is sustained.
+- **Paper Mario: Color Splash (Paint Splash)** - https://github.com/SomeComputerGuy/paintsplash.
+  An MPL-2.0 recomp that plays on one or two screens, from an account with no
+  earlier track record. It requests all-files storage, and its prereleases add
+  network access and package installation for a self-updater that checks the
+  release's SHA-256, package name and signing key. A catalog lists it, so it is
+  denied meanwhile. Promote, by removing the denial and categorizing it, when
+  the history is sustained.
 
 ## Declined
 

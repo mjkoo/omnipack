@@ -308,5 +308,9 @@
   {
     "url": "https://github.com/saardude/cairn-android",
     "reason": "A days-old recomp with all-files storage from an account with no earlier track record; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/SomeComputerGuy/paintsplash",
+    "reason": "A days-old recomp with all-files storage, and package installation for a self-updater in its prereleases, from an account with no earlier track record; revisit once it has a sustained history."
   }
 ]
