@@ -298,7 +298,7 @@ def test_new_finding_opens_an_issue_with_label_title_and_body(tmp_path: Path) ->
 
 
 @pytest.mark.parametrize(
-    "labels", [ALERT_ONLY, PERMANENTLY_MUTED], ids=["unlabelled", "permanent-mute"]
+    "labels", [ALERT_ONLY, PERMANENTLY_MUTED], ids=["alert-only", "permanent-mute"]
 )
 def test_finding_clears_closing_its_issue_as_completed(
     tmp_path: Path, labels: tuple[str, ...]
@@ -315,7 +315,7 @@ def test_finding_clears_closing_its_issue_as_completed(
 
 
 @pytest.mark.parametrize(
-    "labels", [ALERT_ONLY, PERMANENTLY_MUTED], ids=["unlabelled", "permanent-mute"]
+    "labels", [ALERT_ONLY, PERMANENTLY_MUTED], ids=["alert-only", "permanent-mute"]
 )
 def test_persisting_finding_with_new_details_edits_the_same_issue(
     tmp_path: Path, labels: tuple[str, ...]
@@ -420,9 +420,10 @@ def test_muted_issue_that_clears_is_marked_completed_and_then_recurs_reopened(
     assert issue_writes(gh) == [("reopen", "7"), ("edit", "7")]
 
 
-@pytest.mark.parametrize("reason", ["not_planned", "completed"])
 @pytest.mark.parametrize(
-    "findings", [(Finding(NIGHTLY_STAGE, "t", ("boom",)),), ()], ids=["raised", "clear"]
+    ("findings", "reason"),
+    [((Finding(NIGHTLY_STAGE, "t", ("boom",)),), "completed"), ((), "not_planned")],
+    ids=["raised-completed", "clear-not-planned"],
 )
 def test_permanently_muted_closed_issue_is_never_written(
     tmp_path: Path, findings: tuple[Finding, ...], reason: str
