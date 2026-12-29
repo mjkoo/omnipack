@@ -643,5 +643,42 @@
       "id": "org.nxnative.android",
       "name": "Kirby Air Riders (Warp Star Native)"
     }
+  },
+  {
+    "url": "https://github.com/HighDrexler/Persona-3-Reload-for-Android-W-Dual-Screen-mod",
+    "patch": {
+      "id": "com.nxnative.p3r",
+      "name": "Persona 3 Reload (P3Reload-DS)",
+      "additionalSettings": {
+        "includeZips": true
+      }
+    }
+  },
+  {
+    "url": "https://github.com/ilhamagustiawan/sts2-dualscreen",
+    "patch": {
+      "id": "dev.sts2ds",
+      "name": "Slay the Spire 2 (sts2-dualscreen)"
+    }
+  },
+  {
+    "url": "https://github.com/kalasyan/metroid-fs-recomp",
+    "patch": {
+      "id": "dev.mf.android",
+      "name": "Metroid Fusion (metroid-fs-recomp)",
+      "additionalSettings": {
+        "apkFilterRegEx": "^(?!.*-eu[.]apk$).*[.]apk$"
+      }
+    }
+  },
+  {
+    "url": "https://github.com/kalasyan/metroid-zm-recomp",
+    "patch": {
+      "id": "dev.mzm.android",
+      "name": "Metroid: Zero Mission (metroid-zm-recomp)",
+      "additionalSettings": {
+        "apkFilterRegEx": "^(?!.*-(eu|jp)[.]apk$).*[.]apk$"
+      }
+    }
   }
 ]
