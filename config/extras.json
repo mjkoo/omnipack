@@ -193,14 +193,6 @@
     "additionalSettings": {}
   },
   {
-    "id": "com.seedlessds.app",
-    "url": "https://github.com/SapphireRhodonite/SeedlessDS",
-    "name": "SeedlessDS",
-    "author": "SapphireRhodonite",
-    "categories": ["Emulator"],
-    "additionalSettings": {}
-  },
-  {
     "id": "org.dolphinemu.primehack",
     "url": "https://github.com/Starlightbotanist/PrimeHack-Android",
     "name": "PrimeHack",
@@ -730,13 +722,6 @@
     "categories": ["Decomps/Recomps"]
   },
   {
-    "id": "io.github.itsretropup.boomdroid",
-    "url": "https://github.com/ItsRetroPup/BoomDroid",
-    "name": "BoomDroid",
-    "author": "ItsRetroPup",
-    "categories": ["PC Ports"]
-  },
-  {
     "id": "com.borderlands.recomp",
     "url": "https://github.com/james2doyle/borderlands-2-android-recomp",
     "name": "Borderlands 2 (borderlands-2-android-recomp)",
@@ -1072,6 +1057,17 @@
     "additionalSettings": {
       "includePrereleases": true,
       "versionDetection": false
+    }
+  },
+  {
+    "id": "com.droiddeck.launcher",
+    "url": "https://gitlab.com/droiddeck/DroidDeck",
+    "name": "DroidDeck",
+    "author": "droiddeck",
+    "categories": ["PC Emulation"],
+    "overrideSource": "GitLab",
+    "additionalSettings": {
+      "apkFilterRegEx": "^(?!.*-(antutu|ludashi|pubg)[.]apk$).*[.]apk$"
     }
   },
   {

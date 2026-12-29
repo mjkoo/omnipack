@@ -317,5 +317,9 @@
     "url": "https://github.com/iosue-iulianus/retrodx",
     "reason": "On one display it behaves as standard hakuX, which the single-screen pack already carries; its addition is a second-screen playbook for one game.",
     "packs": ["single"]
+  },
+  {
+    "url": "https://github.com/Droid-Deck/DroidDeck",
+    "reason": "The project moved to gitlab.com/droiddeck/DroidDeck, which extras lists until the catalogs follow; the GitHub organization is gone."
   }
 ]
