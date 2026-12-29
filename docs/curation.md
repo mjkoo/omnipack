@@ -120,19 +120,22 @@ DroidDeck excludes the variants built under other apps' package names, and GT3
 Revisited keeps the phone build rather than the Meta Quest build, which
 declares the same package. Paper Cut publishes one APK per disc region, each
 declaring its own package, so its filter excludes the EU and JP builds and its
-id is the US build's. Terraduo Companion, Skies of Arcadia Legends: Recompiled,
-Final Fantasy Dimensions: Recompiled, the PSPRecomp Vice City Stories and
-Liberty City Stories builds, Kingdom Hearts 358/2 Days (khdays-358-android),
-BOTWRecompAndroid, TOTKDroid, Raitchi, Xenolith, Fractal, Moon Dancer and RetroDX
-flag every release as a prerelease, so their entries opt into prereleases.
+id is the US build's. Metroid Fusion (metroid-fs-recomp) and Metroid: Zero
+Mission (metroid-zm-recomp) publish one APK per ROM region in the same way, so
+their filters exclude the other regions and their ids are the US builds'.
+Terraduo Companion, Skies of Arcadia Legends: Recompiled, Final Fantasy
+Dimensions: Recompiled, the PSPRecomp Vice City Stories and Liberty City Stories
+builds, Kingdom Hearts 358/2 Days (khdays-358-android), BOTWRecompAndroid,
+TOTKDroid, Raitchi, Xenolith, Fractal, Moon Dancer and RetroDX flag every
+release as a prerelease, so their entries opt into prereleases.
 BOTWRecompAndroid also excludes the variant built under a benchmark app's
 package name, and reSA Android Evolved and FreedomUniteRecomp exclude their
-32-bit ARM builds, which share the arm64 build's package. Releases
-whose APKs are alternative builds of one app for different Android versions,
-regions or preferences, such as ARMSX2 and Simpsons Hit and Run,
-keep every alternative, so Obtainium asks which one to install. Filters exclude
-the unwanted asset rather than spell out the wanted name, so an upstream rename
-surfaces as an install prompt instead of a silent fallback to an older release.
+32-bit ARM builds, which share the arm64 build's package. Releases whose APKs
+are alternative builds of one app for different Android versions, regions or
+preferences, such as ARMSX2 and Simpsons Hit and Run, keep every alternative, so
+Obtainium asks which one to install. Filters exclude the unwanted asset rather
+than spell out the wanted name, so an upstream rename surfaces as an install
+prompt instead of a silent fallback to an older release.
 
 Halo: Combat Evolved (OpenCE) ships its APK inside `halo-android-release.zip`,
 beside debug and other platforms' zips, so it sets `includeZips` and names that
@@ -157,6 +160,9 @@ names that ending, as Ghostship does. Early releases carry no Android zip, and
 fallback to older releases, left at its default, skips them. It sets
 `versionDetection: false`, because the APK's version name is a build date and
 commit, not the release tag.
+
+Persona 3 Reload (P3Reload-DS) ships its APK inside a zip that is the release's
+only asset, so its overlay record sets `includeZips` and needs no filter.
 
 Halo: Combat Evolved (Chupathingy) ships its APK inside
 `chupathingyce-android64-release.zip`, beside zips for desktop systems and
