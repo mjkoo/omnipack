@@ -115,7 +115,8 @@ intended asset by name.
 Skate 3 Mobile's filter `^(?!.*-debug[.]apk$).*[.]apk$` excludes the debug
 build, which is listed first. Moonlight keeps the non-root build, X360 Mobile
 and SleepManager keep the main app rather than their companion apps (which
-declare their own packages), GameNative keeps the non-XR build, and GT3
+declare their own packages), GameNative keeps the non-XR build,
+DroidDeck excludes the variants built under other apps' package names, and GT3
 Revisited keeps the phone build rather than the Meta Quest build, which
 declares the same package. Paper Cut publishes one APK per disc region, each
 declaring its own package, so its filter excludes the EU and JP builds and its
