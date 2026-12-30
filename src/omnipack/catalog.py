@@ -7,7 +7,7 @@ import re
 from dataclasses import dataclass
 from html import escape
 from typing import Any
-from urllib.parse import quote, urlencode, urlsplit
+from urllib.parse import quote, urlsplit
 
 from omnipack.composition_policy import (
     CompositionPolicy,
@@ -197,8 +197,11 @@ def _cell(record: dict[str, Any] | None) -> str:
         raise CatalogError(
             f"app {record.get('id')!r} is not valid JSON data"
         ) from error
-    deep_link = "obtainium://app/" + quote(compact, safe="")
-    redirect = REDIRECT_URL + "?" + urlencode({"r": deep_link})
+    # The payload is encoded once for the deep link and again for the redirect,
+    # so ":" and ",", legal in both, are left bare to keep the README small. A
+    # bare "/" would let URL parsers collapse dot segments inside the payload.
+    deep_link = "obtainium://app/" + quote(compact, safe=":,")
+    redirect = REDIRECT_URL + "?r=" + quote(deep_link, safe=":/,")
     redirect_url = escape(redirect, quote=True)
     return (
         f'<a href="{source_url}">{_inline_html_text(source)}</a> · '
