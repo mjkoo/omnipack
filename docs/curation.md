@@ -164,6 +164,17 @@ commit, not the release tag.
 Persona 3 Reload (P3Reload-DS) ships its APK inside a zip that is the release's
 only asset, so its overlay record sets `includeZips` and needs no filter.
 
+Final Fantasy X/X-2 HD Remaster (Recomp) flags every release as a prerelease, so
+its overlay record opts into prereleases. Its `foldertest` releases are test
+builds under another package id, so a release title filter excludes them.
+
+RJNY and codm both list ARMSX2, and the dual-screen pack prefers codm's entry,
+which carries only defaults. Its overlay record repeats RJNY's id, name and
+nightly settings, so both packs track the same nightly build.
+
+ICO (ICO Dual Screen) sets `versionDetection: false`, because its
+`thor-build-N` tags do not match the APK's version name.
+
 Halo: Combat Evolved (Chupathingy) ships its APK inside
 `chupathingyce-android64-release.zip`, beside zips for desktop systems and
 servers, and its install guide announces a bare APK named
