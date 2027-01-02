@@ -680,5 +680,118 @@
         "apkFilterRegEx": "^(?!.*-(eu|jp)[.]apk$).*[.]apk$"
       }
     }
+  },
+  {
+    "url": "https://github.com/ElKiro1311/ffpr-recompiled",
+    "patch": {
+      "id": "org.ffpr.android",
+      "name": "Final Fantasy I-VI Pixel Remaster (FFPR Recomp)"
+    }
+  },
+  {
+    "url": "https://github.com/MildRain479/PokePark-Wiicompiled",
+    "patch": {
+      "id": "io.github.pokeparkrecomp",
+      "name": "PokePark Wii: Pikachu's Adventure (PokePark Wiicompiled)"
+    }
+  },
+  {
+    "url": "https://github.com/MildRain479/PokePark-2-Wiicompiled",
+    "patch": {
+      "id": "io.github.pokeparkrecomp2",
+      "name": "PokePark 2: Wonders Beyond (PokePark 2 Wiicompiled)"
+    }
+  },
+  {
+    "url": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
+    "patch": {
+      "id": "com.ffxthor.game.ondevice",
+      "name": "Final Fantasy X/X-2 HD Remaster (Recomp)",
+      "additionalSettings": {
+        "includePrereleases": true,
+        "filterReleaseTitlesByRegEx": "^(?!.*foldertest).*$"
+      }
+    }
+  },
+  {
+    "url": "https://github.com/SirTobyGirl/ICO-Dual-Screen",
+    "patch": {
+      "id": "io.github.sirtobygirl.ico",
+      "name": "ICO (ICO Dual Screen)",
+      "additionalSettings": {
+        "versionDetection": false
+      }
+    }
+  },
+  {
+    "url": "https://github.com/TheCDJohnson/emerald-garden",
+    "patch": {
+      "id": "app.emeraldgarden",
+      "name": "Emerald Garden"
+    }
+  },
+  {
+    "url": "https://github.com/aziib/SoSAWL-androidport",
+    "patch": {
+      "id": "com.rama.sosawl",
+      "name": "Story of Seasons: A Wonderful Life (SoSAWL-androidport)"
+    }
+  },
+  {
+    "url": "https://github.com/aziib/runefactory3special-androidport",
+    "patch": {
+      "id": "com.rama.rf3s",
+      "name": "Rune Factory 3 Special (runefactory3special-androidport)"
+    }
+  },
+  {
+    "url": "https://github.com/aziib/runefactory4special-androidport",
+    "patch": {
+      "id": "com.rama.rf4s",
+      "name": "Rune Factory 4 Special (runefactory4special-androidport)"
+    }
+  },
+  {
+    "url": "https://github.com/basvroegop/holmcross",
+    "patch": {
+      "id": "app.holmcross",
+      "name": "Wild Arms (Holmcross)"
+    }
+  },
+  {
+    "url": "https://github.com/coreyschulz/xenogears-ds",
+    "patch": {
+      "id": "com.xenogearsds.app",
+      "name": "Xenogears (Xenogears DS)"
+    }
+  },
+  {
+    "url": "https://github.com/ducvd89/metaphor-android",
+    "patch": {
+      "id": "com.ducvd89.metaphor",
+      "name": "Metaphor: ReFantazio (Metaphor-Android)"
+    }
+  },
+  {
+    "url": "https://github.com/espi0207/tboidroid-duo",
+    "patch": {
+      "id": "io.github.espi0207.tboidroidduo",
+      "name": "The Binding of Isaac: Repentance+ (TboiDroid Duo)"
+    }
+  },
+  {
+    "url": "https://github.com/ARMSX2/ARMSX2",
+    "patch": {
+      "id": "com.armsx2.nightly",
+      "name": "ARMSX2 Nightly",
+      "additionalSettings": {
+        "includePrereleases": true,
+        "fallbackToOlderReleases": false,
+        "filterReleaseTitlesByRegEx": "nightly",
+        "apkFilterRegEx": "Android-arm64\\.apk$",
+        "appName": "ARMSX2 Nightly",
+        "about": "PlayStation 2 emulator (nightly builds)"
+      }
+    }
   }
 ]

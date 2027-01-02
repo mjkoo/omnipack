@@ -509,6 +509,33 @@ they are not re-proposed unless something material changes.
   and only the internet permission. Its APKs span a few days, and its newest
   release carries only tools that build an APK on a computer. Promote when
   releases carry APKs again and the history is sustained.
+- **Elden Ring (Elden DS)** - https://github.com/Hargels/elden-DS.
+  An MIT fork of Elden Native, which waits above, that adds a map, quick slots
+  and checklists on the second screen, under its own package id, from an account
+  with little earlier work. Its releases are debuggable and test-signed under
+  one key, and it requests all-files storage and package installation. A catalog
+  lists it, so it is denied meanwhile. Promote, by removing the denial and
+  categorizing it, when it has a sustained history and keeps pace with Elden
+  Native.
+- **Tales of Symphonia (Competing Worlds)** - https://github.com/MolotovMan1263/competingworlds-recomp.
+  A GPL recomp on a Dolphin-based runtime, built on the device from the user's
+  own discs, with one APK per release beside a Windows build under one key, from
+  a single-repository account with no earlier track record. It requests neither
+  all-files storage nor package installation. A catalog lists it, so it is
+  denied meanwhile. Promote, by removing the denial and categorizing it, when
+  the history is sustained.
+- **RimWorld (RimDroid Dual)** - https://github.com/TomLucas1996/RimDroidDual.
+  A GPL fork of RimDroid that moves the game's interface to the second screen,
+  under its own package id, from an account with no earlier track record. It
+  signs in to Steam and GOG to download the game and requests all-files storage
+  and the microphone. A catalog lists it, so it is denied meanwhile. Promote, by
+  removing the denial and categorizing it, when the history is sustained.
+- **NieR:Automata (Nier Duo)** - https://github.com/permanentperegrine/nier-automata-duo.
+  An MIT fork of nier-android, whose author stopped maintaining it, that adds a
+  companion screen and performance work, with one APK per release under one key,
+  from an account with no earlier track record. It requests all-files storage
+  but no network access. A catalog lists it, so it is denied meanwhile. Promote,
+  by removing the denial and categorizing it, when the history is sustained.
 
 ## Declined
 

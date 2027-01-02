@@ -321,5 +321,26 @@
   {
     "url": "https://github.com/Droid-Deck/DroidDeck",
     "reason": "The project moved to gitlab.com/droiddeck/DroidDeck, which extras lists until the catalogs follow; the GitHub organization is gone."
+  },
+  {
+    "url": "https://github.com/Hargels/elden-DS",
+    "reason": "A weeks-old fork of Elden Native, itself on the watchlist, with debuggable test-signed builds, all-files storage and package installation; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/MolotovMan1263/competingworlds-recomp",
+    "reason": "A days-old recomp from a single-repository account with no earlier track record and little outside use; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/TomLucas1996/RimDroidDual",
+    "reason": "A days-old fork that signs in to Steam and GOG and requests all-files storage and the microphone, from an account with no earlier track record; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/permanentperegrine/nier-automata-duo",
+    "reason": "A days-old fork of a port its author stopped maintaining, with all-files storage, from an account with no earlier track record; revisit once it has a sustained history."
+  },
+  {
+    "url": "https://github.com/SirTobyGirl/ICO-Dual-Screen",
+    "reason": "Made for the AYN Thor and its second screen; on one display it duplicates ico-pc, which the single-screen pack already carries.",
+    "packs": ["single"]
   }
 ]
